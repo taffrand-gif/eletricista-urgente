@@ -66,3 +66,6 @@ blog/*.md
 # publicDir sur ce site : le dossier n'est jamais servi. Les URL ayant un équivalent
 # réel sont redirigées en 301 dans vercel.json ; les autres répondent 404.
 /public/
+
+# 2026-12-01 : docs/archive = historique de mission, jamais servi.
+/docs
