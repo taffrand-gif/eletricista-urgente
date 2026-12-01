@@ -1,7 +1,7 @@
 # GATES.md — EU : retrait du bleed plomberie site-wide (2026-12-01)
 
 BASE: 3d60dabfee7c8757b07d1384a8ca4ee796f6453f
-HEAD: f56ed1db08ded1cb40e1dd62acdbba5550c16050
+HEAD: 842979d222e60c80118afbcfd1de802698774f05
 FILES_SHA256: 90fb83cab20819bc4e0e35b3b84fafebf2fea08b6d0a76b0de504b1fa1b0671f
 POPULATION: 2428
 BRANCH: fix/eu-bleed-sitewide-20261201
