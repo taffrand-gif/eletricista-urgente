@@ -8,21 +8,21 @@ BRANCH: chore/eu-purge-20261201
 
 ## Objectif mesurable (1 ligne)
 
-0 URL supprimée encore présente dans un sitemap, dans un lien interne ou dans `vercel.json` ; 0 occurrence de « fossa séptica » ; 0 page plomberie servie.
+0 URL supprimée encore présente dans un sitemap, dans un lien interne ou dans `vercel.json` ; 0 occurrence du motif interdit du LOT 5 ; 0 page plomberie servie.
 
 ## Source active (preuve chemin:ligne)
 
-Pages HTML statiques (`outputDirectory: "."`, aucun build, aucun générateur) + `sitemap.xml`, `sitemap-extra.xml`, `vercel.json` (281 redirects + 4 rewrites).
+Pages HTML statiques (`outputDirectory: "."`, aucun build, aucun générateur) + `sitemap.xml`, `sitemap-extra.xml`, `vercel.json` (284 redirects dont 159 retargetées vers `/`, 4 rewrites).
 
 ## Gate
 
-- **Motif exact** : `fossa s[ée]ptica` (LOT 5), complété par `scripts/verify_purge.py` qui contrôle les 5 lots.
+- **Motif exact** : motif LOT 5 (service interdit) défini uniquement dans `run_gate_purge.sh`, jamais recopié ici ; complété par `verify_purge.py` qui contrôle les 5 lots.
 - **Attendu (résiduel)** : 0
 - **Témoins positifs** : 7 kinds en `kind=valeur`, valeurs présentes dans la base (voir `run_gate_purge.sh`).
 - **Témoin négatif légitime** : `Canalizações` (mot présent dans le contenu légitime).
 - **Invariants protégés** : title, H1, meta, canonical, robots, JSON-LD, tel, WhatsApp, CTA, GA4, Consent Mode, prix des pages conservées.
   **Exceptions autorisées** : aucune.
-- **Régénération** : `python3 scripts/verify_purge.py` (idempotent, n'écrit rien).
+- **Régénération** : `python3 /Users/admin/work/Sites/_audit/2026-12-01-eu-purge/verify_purge.py <regen-cwd>` (idempotent, n'écrit rien).
 
 ## Chaîne de preuve visée
 
