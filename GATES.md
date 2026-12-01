@@ -1,9 +1,9 @@
 # GATES.md — EU : robots.txt autorise Google-InspectionTool (2026-12-01)
 
-BASE: 31fa0bbea
-HEAD: a-remplir
-FILES_SHA256: a-remplir
-POPULATION: 0
+BASE: 31fa0bbeabd8605106fdd82a824ac8e2fe9bd95d
+HEAD: f89cd914d8ccbdfec587c2167991fe86c7ca79b8
+FILES_SHA256: 9aaed1987e0362778de3931f1c56bd167b71743b794c5dd1b6d5e051f74709b6
+POPULATION: 2127
 BRANCH: fix/eu-robots-inspection-20261201
 
 ## Objectif mesurable (1 ligne)
