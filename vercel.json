@@ -1460,123 +1460,153 @@
   "redirects": [
     {
       "source": "/distritos/guarda",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-abacas",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-acoreira",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-agrochao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-agua-reves",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-aguas-frias",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-aguas-vivas",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-alfaiao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-alvacoes-do-corgo",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-andraes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-arcosso",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-ardaos",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-avinho",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-azevo",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-bacal",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-bairro-do-fundo-de-fomento-a-habitacao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-beca",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-bilho",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-bouca",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-boucas",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-boucoaes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-brinco",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-bruco",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-cabacos",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-cacarelhos",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-cachao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-calvao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-campo-de-viboras",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-carcao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-carcaozinho",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-carlao",
@@ -1585,171 +1615,213 @@
     },
     {
       "source": "/eletricista-urgente-carrazedo-do-alvao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-carvicais",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-castainco",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-castelaos",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-castelo-de-balsamao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-castro-de-avelas",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-cedaes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-chaos",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-chas",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-chavaes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-cidoes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-corrica",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-corticos",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-coucos",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-custoias",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-deilao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-ervoes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-escalhao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-failde",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-faioes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-fermentaos",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-fiaes-do-tamega",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-fiaes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-fontao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-franca",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-freixeda-do-torrao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-frioes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-gandaricas",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-genisio",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-gorgoco",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-gouvaes-da-serra",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-gouvaes-do-douro",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-gradissimo",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-gralhos",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-grijo-de-parada",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-grijo",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-guiaes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-horta-da-vilarica",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-jerusalem-do-romeu",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-lagoaca",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-lamas-de-orelhao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-lancao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-lebucao",
@@ -1758,47 +1830,58 @@
     },
     {
       "source": "/eletricista-urgente-limaos",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-limoes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-lixa-do-alvao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-lodoes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-macores",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-marzagao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-milhao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-mograo",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-mondroes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-mos-de-celas",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-mos",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-mourao",
@@ -1807,307 +1890,383 @@
     },
     {
       "source": "/eletricista-urgente-murcos",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-murias",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-negroes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-numao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-ousilhao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-paco-de-sortes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-pacos",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-padua-freixo",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-palacoulo",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-parada-do-pinhao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-paradela-de-guiaes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-paramio",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-penha-de-aguia",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-poco-do-canto",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-populo",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-povoa-de-agracoes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-povoa-de-lila",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-povoa-de-penela",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-presandaes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-quinta-de-pero-martins",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-quinta-de-sao-pedro",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-quintela-de-lampacas",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-rebordaos",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-samaioes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-samoes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-santa-comba-de-vilarica",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-santa-eugenia",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-santa-leocadia",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-santa-maria-de-emeres",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-santo-adriao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-santo-aleixo-de-alem-tamega",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-santo-andre",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-santo-antonio-de-monforte",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-santulhao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sao-cibrao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sao-cristovao-do-douro",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sao-joao-da-corveira",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sao-jomil",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sao-juliao-de-montenegro",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sao-juliao-de-palacios",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sao-lourenco-de-ribapinhao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sao-mamede-de-ribatua",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sao-martinho-de-angueira",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sao-martinho-do-peso",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sao-miguel-de-lobrigos",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sao-pedro-de-agostem",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sao-pedro-de-sarracenos",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sao-pedro-de-vale-do-conde",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sao-pedro-de-veiga-de-lila",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sao-pedro-velho",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sao-salvador",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sao-tome-do-castelo",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sao-vicente",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sapiaos",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sardao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-seixo-de-ansiaes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-senhora-da-penha-de-franca",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-sucaes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-tavora",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-tazem",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-teloes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-to",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-torre-do-pinhao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-touca",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-urros",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-valenca-do-douro",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-varzea-de-trevoes",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-vila-boa-de-ousilhao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-vila-cha-de-braciosa",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-vilar-chao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-vilares-da-vilarica",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-vilarinho-de-agrochao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-vilarinho-de-samarda",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-vilarinho-de-sao-romao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/eletricista-urgente-vilela-do-tamega",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/guia-canalizacao",
-      "statusCode": 410
+      "statusCode": 410,
+      "destination": "/"
     },
     {
       "source": "/(.*)\\.md",
