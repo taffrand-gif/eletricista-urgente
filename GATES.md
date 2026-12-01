@@ -1,6 +1,6 @@
 # GATES.md — EU : audit global 2026-12-01 (garantie, PT-PT, SEO, rendu, cookies)
 BASE: de13d2ccd9164bdd0dc62f947f1472e63d9d9d95
-HEAD: a3dbcf855b46390e98f71d2f99b94eeb72c837f3
+HEAD: 66ffc781b43a9c4c4d76f9dff8810f3d4a2ebc9e
 FILES_SHA256: 64062e2da5e58f9e61b58ff956c1a8d0cd644f1f67268ce1d227f173c6f402b2
 POPULATION: 2393
 BRANCH: fix/eu-audit-global-20261201
