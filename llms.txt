@@ -1,7 +1,7 @@
 # Norte Reparos — Eletricista Urgente em Trás-os-Montes
 
 > Serviço de eletricista urgente 24h/7d em Trás-os-Montes, pela nossa equipa (Filipe Bragança, Técnico Responsável de Instalações Elétricas), com equipamento profissional (instrumentos de medição Fluke, câmara térmica FLIR E96).
-> Última atualização: 2026-10-07 · Grelha oficial: 70 €/h + 30 € · 100 €/h + 50 € após as 18h
+> Última atualização: 2026-12-01 · Grelha oficial: 70 €/h + 30 € · 100 €/h + 50 € após as 18h
 
 Site: https://eletricista-urgente.pt/
 Telefone e WhatsApp: +351 932 321 892
@@ -14,7 +14,16 @@ Idioma: português europeu (pt-PT)
 - [Quadro / disjuntor a disparar](https://eletricista-urgente.pt/quadro-disjuntor-dispara.html)
 - [Tomada queimada](https://eletricista-urgente.pt/tomada-queimada.html)
 - [Tabela de preços](https://eletricista-urgente.pt/precos.html)
+- [Carregador de veículo elétrico (wallbox)](https://eletricista-urgente.pt/carregador-veiculo-eletrico.html)
+- [Aumento de potência contratada](https://eletricista-urgente.pt/aumento-de-potencia.html)
+- [Diagnóstico elétrico instrumentado](https://eletricista-urgente.pt/diagnostico-eletrico-instrumentado.html)
+- [Pesquisa de fuga elétrica](https://eletricista-urgente.pt/pesquisa-fuga-eletrica.html)
+- [Ficha eletrotécnica](https://eletricista-urgente.pt/ficha-eletrotecnica.html)
+- [Termo de responsabilidade](https://eletricista-urgente.pt/termo-de-responsabilidade.html)
+- [Certiel / DGEG](https://eletricista-urgente.pt/certiel-dgeg.html)
 
+## Zona de intervenção
+Trás-os-Montes, num raio de 130 km em torno de Macedo de Cavaleiros (por estrada). Detalhe e limites: https://eletricista-urgente.pt/zona-intervencao
 ## Transparência de preços (regra oficial)
 
 | Período | Mão de obra | Deslocação |

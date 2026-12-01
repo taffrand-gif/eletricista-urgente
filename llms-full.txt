@@ -1,7 +1,7 @@
 # Norte Reparos — Eletricista Urgente (documento completo)
 
 > Informação estruturada sobre o serviço de eletricidade urgente publicado em eletricista-urgente.pt.
-> Última atualização: 2026-10-07 · Idioma: português europeu (pt-PT)
+> Última atualização: 2026-12-01 · Idioma: português europeu (pt-PT)
 
 Site: https://eletricista-urgente.pt
 Telefone e WhatsApp: +351 932 321 892
@@ -12,7 +12,7 @@ A Norte Reparos presta serviços de eletricidade em Trás-os-Montes. Este domín
 
 - Telefone e WhatsApp: +351 932 321 892
 - Sede operacional: Macedo de Cavaleiros, Trás-os-Montes
-- Zona de atuação: Trás-os-Montes e Douro; a disponibilidade é confirmada conforme a localização e a situação operacional.
+- Zona de atuação: Trás-os-Montes, num raio de 130 km em torno de Macedo de Cavaleiros (por estrada); a disponibilidade é confirmada conforme a localização e a situação operacional.
 
 ## 2. Preços (regra oficial)
 
@@ -42,6 +42,14 @@ A janela de chegada é confirmada por telefone e depende da situação operacion
 - Tomada ou quadro a fumegar / cheiro a queimado
 - Disparos de proteção sem causa aparente
 - Falha de terra ou diferencial
+### Serviços planeados e conformidade
+- [Carregador de veículo elétrico (wallbox)](https://eletricista-urgente.pt/carregador-veiculo-eletrico.html)
+- [Aumento de potência contratada](https://eletricista-urgente.pt/aumento-de-potencia.html)
+- [Diagnóstico elétrico instrumentado](https://eletricista-urgente.pt/diagnostico-eletrico-instrumentado.html)
+- [Pesquisa de fuga elétrica](https://eletricista-urgente.pt/pesquisa-fuga-eletrica.html)
+- [Ficha eletrotécnica](https://eletricista-urgente.pt/ficha-eletrotecnica.html)
+- [Termo de responsabilidade](https://eletricista-urgente.pt/termo-de-responsabilidade.html)
+- [Certiel / DGEG](https://eletricista-urgente.pt/certiel-dgeg.html)
 
 ## 5. Equipamento profissional
 
