@@ -1,9 +1,9 @@
 # GATES.md — EU : doublon /eletricista-mirandela → 301 directe (2026-12-01)
 
-BASE: 31fa0bbea
-HEAD: a-remplir
-FILES_SHA256: a-remplir
-POPULATION: 0
+BASE: 31fa0bbeabd8605106fdd82a824ac8e2fe9bd95d
+HEAD: fdb2c624fb57b540297b61615f211b89158a0434
+FILES_SHA256: 5f268f1f3c8c274746731d1903abef5eee3fcdfc9cfd40ae4ab479df4f77aa2a
+POPULATION: 2126
 BRANCH: fix/eu-mirandela-301-20261201
 
 ## Objectif mesurable (1 ligne)
