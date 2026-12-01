@@ -1,7 +1,7 @@
 # GATES.md — EU : purge des pages thin et du bleed plomberie (2026-12-01)
 
 BASE: d7bb283259aee23c960043833bb3d9fba7548ea5
-HEAD: 2ac55ae281f897fcc555555535ad95ee91b8765c
+HEAD: 2f8fab7d5ff75dbb3a142f2bff667ca32ff0b74e
 FILES_SHA256: 70897b53e4f0d54b64ab01d2822efa7fa899988a10324c7bb3788ef90e412776
 POPULATION: 2127
 BRANCH: chore/eu-purge-20261201
