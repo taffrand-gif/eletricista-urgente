@@ -2191,18 +2191,20 @@
  {
  "name": "Gosende",
  "km": 12.8
- },
- {
- "name": "Mezio",
- "km": 14.4
- },
+ }
+ ],
+ "castro-daire": [
  {
  "name": "Colo de Pito",
- "km": 16.5
+ "km": 8.8
  },
  {
  "name": "Monteiras",
- "km": 17.1
+ "km": 9.7
+ },
+ {
+ "name": "Mezio",
+ "km": 12.0
  }
  ],
  "armamar": [
@@ -2425,34 +2427,84 @@
  {
  "name": "Candemil",
  "km": 11.7
+ }
+ ],
+ "amarante": [
+ {
+ "name": "Gatão",
+ "km": 3.2
  },
  {
- "name": "Carvalho de Rei",
- "km": 13.0
- },
- {
- "name": "Gouveia (São Simão)",
- "km": 15.4
- },
- {
- "name": "Jazente",
- "km": 16.5
- },
- {
- "name": "Folhada",
- "km": 16.6
+ "name": "Lufrei",
+ "km": 3.7
  },
  {
  "name": "Padronelo",
- "km": 17.0
- },
- {
- "name": "Salvador do Monte",
- "km": 19.1
+ "km": 4.3
  },
  {
  "name": "Cepelos",
- "km": 19.3
+ "km": 4.7
+ },
+ {
+ "name": "Fregim",
+ "km": 5.1
+ },
+ {
+ "name": "Freixo de Baixo",
+ "km": 5.5
+ },
+ {
+ "name": "Salvador do Monte",
+ "km": 6.8
+ },
+ {
+ "name": "Jazente",
+ "km": 7.2
+ },
+ {
+ "name": "Vila Chã do Marão",
+ "km": 7.6
+ },
+ {
+ "name": "Freixo de Cima",
+ "km": 9.1
+ },
+ {
+ "name": "Chapa",
+ "km": 9.3
+ },
+ {
+ "name": "Gouveia (São Simão)",
+ "km": 9.5
+ },
+ {
+ "name": "Fridão",
+ "km": 9.5
+ },
+ {
+ "name": "Sanche",
+ "km": 10.8
+ },
+ {
+ "name": "Olo",
+ "km": 10.9
+ },
+ {
+ "name": "Carvalho de Rei",
+ "km": 11.0
+ },
+ {
+ "name": "Folhada",
+ "km": 11.1
+ },
+ {
+ "name": "Mancelos",
+ "km": 11.3
+ },
+ {
+ "name": "Canadelo",
+ "km": 16.9
  }
  ],
  "sernancelhe": [
@@ -2485,10 +2537,6 @@
  "km": 8.8
  },
  {
- "name": "Aguiar da Beira",
- "km": 10.1
- },
- {
  "name": "Palhais",
  "km": 10.8
  },
@@ -2497,84 +2545,92 @@
  "km": 10.8
  },
  {
- "name": "Baldos",
- "km": 11.7
- },
- {
- "name": "Torre do Terrenho",
- "km": 11.8
- },
- {
- "name": "Terrenho",
- "km": 12.3
- },
- {
- "name": "Rio de Mel",
- "km": 13.1
- },
- {
- "name": "Eirado",
- "km": 14.1
- },
- {
- "name": "Castaíde",
- "km": 15.0
- },
- {
- "name": "Moreira de Rei",
- "km": 16.5
- },
- {
- "name": "Casal do Monte",
- "km": 18.2
- },
- {
  "name": "Moreira",
  "km": 18.2
  },
  {
- "name": "Queiriz",
- "km": 18.6
+ "name": "Sobral Pichorro",
+ "km": 23.4
+ }
+ ],
+ "aguiar-da-beira": [
+ {
+ "name": "Aguiar da Beira",
+ "km": 0.0
  },
  {
- "name": "Valdujo",
- "km": 19.1
+ "name": "Eirado",
+ "km": 8.4
  },
  {
  "name": "Pena Verde",
- "km": 19.3
- },
+ "km": 13.1
+ }
+ ],
+ "moimenta-da-beira": [
  {
- "name": "Ribeira do Freixo",
- "km": 21.0
+ "name": "Baldos",
+ "km": 8.4
+ }
+ ],
+ "trancoso": [
+ {
+ "name": "Castaíde",
+ "km": 3.8
  },
  {
  "name": "Tamanhos",
- "km": 21.6
+ "km": 6.2
  },
  {
- "name": "Cogula",
- "km": 22.0
+ "name": "Moreira de Rei",
+ "km": 6.7
  },
  {
- "name": "Vale do Seixo",
- "km": 22.1
+ "name": "Ribeira do Freixo",
+ "km": 7.4
  },
  {
- "name": "Freches",
- "km": 22.8
- },
- {
- "name": "Vila Garcia",
- "km": 23.3
- },
- {
- "name": "Sobral Pichorro",
- "km": 23.4
+ "name": "Rio de Mel",
+ "km": 8.2
  },
  {
  "name": "Carnicães",
- "km": 23.8
+ "km": 8.9
+ },
+ {
+ "name": "Vale do Seixo",
+ "km": 9.1
+ },
+ {
+ "name": "Freches",
+ "km": 10.0
+ },
+ {
+ "name": "Terrenho",
+ "km": 10.9
+ },
+ {
+ "name": "Valdujo",
+ "km": 11.9
+ },
+ {
+ "name": "Torre do Terrenho",
+ "km": 12.9
+ },
+ {
+ "name": "Cogula",
+ "km": 13.3
+ }
+ ],
+ "fornos-de-algodres": [
+ {
+ "name": "Queiriz",
+ "km": 10.3
+ },
+ {
+ "name": "Casal do Monte",
+ "km": 11.5
  }
  ],
  "ribeira-de-pena": [
@@ -2629,64 +2685,32 @@
  "km": 9.8
  },
  {
- "name": "Canadelo",
- "km": 9.8
- },
- {
  "name": "Campanhó",
  "km": 9.9
  },
  {
  "name": "Moreira do Castelo",
  "km": 11.4
- },
- {
- "name": "Olo",
- "km": 12.9
- },
- {
- "name": "Fridão",
- "km": 13.1
- },
- {
- "name": "Chapa",
- "km": 13.2
- },
- {
- "name": "Vila Chã do Marão",
- "km": 15.1
- },
- {
- "name": "Sanche",
- "km": 15.5
- },
- {
- "name": "Gatão",
- "km": 16.4
- },
- {
- "name": "Lufrei",
- "km": 17.1
- },
- {
- "name": "Freixo de Baixo",
- "km": 18.2
- },
+ }
+ ],
+ "felgueiras": [
  {
  "name": "Borba de Godim",
- "km": 18.6
- },
- {
- "name": "Freixo de Cima",
- "km": 18.7
- },
- {
- "name": "Fregim",
- "km": 20.7
- },
- {
- "name": "Mancelos",
- "km": 22.7
+ "km": 8.0
  }
+ ],
+ "almeida": [
+ ],
+ "celorico-da-beira": [
+ ],
+ "figueira-de-castelo-rodrigo": [
+ ],
+ "guarda": [
+ ],
+ "meda": [
+ ],
+ "pinhel": [
+ ],
+ "tarouca": [
  ]
-}
+ }

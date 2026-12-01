@@ -1458,6 +1458,8 @@
     }
   ],
   "redirects": [
+    {"source": "/eletricista-felgueiras", "statusCode": 410, "destination": "/"},
+    {"source": "/eletricista-vila-garcia", "statusCode": 410, "destination": "/"},
     {
       "source": "/distritos/guarda",
       "statusCode": 410,
