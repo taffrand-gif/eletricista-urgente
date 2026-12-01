@@ -1,9 +1,9 @@
 # GATES.md — EU : llms.txt cite l'URL du site irmão (2026-12-01)
 
-BASE: 31fa0bbea
-HEAD: a-remplir
-FILES_SHA256: a-remplir
-POPULATION: 0
+BASE: 31fa0bbeabd8605106fdd82a824ac8e2fe9bd95d
+HEAD: 140bb3667d0adb9fefeb32174c68866a2f6faa8b
+FILES_SHA256: 734af844ae1b8cab31bebd273023978f8d859e5198e9dc3d358f24834b81038a
+POPULATION: 2127
 BRANCH: fix/eu-llms-irmao-20261201
 
 ## Objectif mesurable (1 ligne)
