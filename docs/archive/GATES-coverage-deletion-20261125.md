@@ -1,7 +1,7 @@
 # GATES.md — EU : conformité périmètre + canoniques (2026-12-01)
 
 BASE: 3d60dabfee7c8757b07d1384a8ca4ee796f6453f
-HEAD: 0d02d25726bf4fbdaf42b8b351c7d7db585801fa
+HEAD: ffafc3ae507f0d5894b2296116685775e814aacb
 FILES_SHA256: 2d47d4de0a96d4759f3275c2a6c9cfb87cf31109c264bdea5ef4efcc3b405a17
 POPULATION: 2429
 BRANCH: fix/eu-menage-conformite-20261201
