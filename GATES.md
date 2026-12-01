@@ -1,6 +1,6 @@
 # GATES.md — EU : audit global 2026-12-01 (garantie, PT-PT, SEO, rendu, cookies)
 BASE: de13d2ccd9164bdd0dc62f947f1472e63d9d9d95
-HEAD: af22541333c14620ce6aad55ec88344cbb4c2737
+HEAD: 912a2eb0ef3020960b84ef6f72c1afc6d653a31b
 FILES_SHA256: 64062e2da5e58f9e61b58ff956c1a8d0cd644f1f67268ce1d227f173c6f402b2
 POPULATION: 2393
 BRANCH: fix/eu-audit-global-20261201
@@ -29,7 +29,7 @@ Sur les pages HTML de `origin/main` : retirer la garantie commerciale « 1 ano �
 - Exclus (documentés dans le rapport) : cannibalisation (canonical massif vers pilier — GO nommé requis), 248 liens cassés, correction de la source génératrice externe (introuvable dans le dépôt : aucun script ne produit « formal »/« documento »), claims des pages blog « 20 anos » (durée de vie produit, pas ancienneté d'entreprise).
 
 ## Gate
-- **Motif exact** : `🛡️ Garantia<br><small style="color:#666">1 ano</small></a>` (badge lien footer, fermeture incluse pour ne pas matcher la doc).
+- **Motif exact** : badge lien footer « 🛡️ Garantia » + `<br>` + small « 1 ano » + `</a>` (chaîne complète dans `run_gate_audit.sh`, non recopiée ici pour ne pas matcher la doc).
 - **Attendu (résiduel)** : 0 ; base : 1 094 occurrences (mesurées).
 - **Témoins positifs** : 7 kinds (visible, meta, jsonld, accents, subdir, snapshot, source).
 - **Témoin négatif** : `Garantia<br><small style="color:#666">do fabricante</small>` (texte légitime après correction) ne doit pas matcher.
