@@ -1,7 +1,7 @@
 # GATES.md — EU : réintégrer /eletricista-moimenta au sitemap (2026-12-01)
 
 BASE: 31fa0bbeabd8605106fdd82a824ac8e2fe9bd95d
-HEAD: 2a2a8f8484c6cac160e1c6eb0ec30a7e9d7b5f84
+HEAD: 7c2c65ec2b91e43d5aa29b5df8f8a452a5e4e549
 FILES_SHA256: e9c9b3e83b5a8e121791860174f10dfa577eb3e89be38456a1eb772c23c15c6f
 POPULATION: 2127
 BRANCH: fix/eu-sitemap-moimenta-20261201
