@@ -1,18 +1,18 @@
 # GATES.md — EU : Organization.url du bloc DGEG = domaine EU (2026-12-01)
 
 BASE: 31fa0bbeabd8605106fdd82a824ac8e2fe9bd95d
-HEAD: 2cdca8443205141ea86467c02e002c27ba1147d9
+HEAD: 8259dd8630602e5753a43536411784f0109c9a5a
 FILES_SHA256: fa00f09d690c5cd1f8bba0add531d272f90b1f90d38c6188054c7c2addaaedd0
 POPULATION: 2127
 BRANCH: fix/eu-org-url-20261201
 
 ## Objectif mesurable (1 ligne)
 
-Le bloc JSON-LD `data-dgeg-cert` de la home ne pointe plus vers `eletricista-norte-reparos.pt` : `Organization.url` = `https://eletricista-urgente.pt`, JSON-LD valide (2 nœuds), aucun autre changement sur la home.
+Les 4 blocs JSON-LD `data-dgeg-cert` (index, precos, sobre, contactos) ne pointent plus vers `eletricista-norte-reparos.pt` : `Organization.url` = `https://eletricista-urgente.pt`, JSON-LD valide (2 nœuds), aucun autre changement sur ces 4 pages.
 
 ## Source active (preuve chemin:ligne)
 
-`index.html:291` : `<script type="application/ld+json" data-dgeg-cert>` (`@graph` : Person Filipe Bragança + Organization Norte Reparos). Constat : `_audit/geo/RAPPORT-GEO-BASELINE.md` §3.4 (baseline 67/100, point #3).
+`index.html:291`, `precos.html`, `sobre.html`, `contactos.html` : `<script type="application/ld+json" data-dgeg-cert>` (`@graph` : Person Filipe Bragança + Organization Norte Reparos). Constat : `_audit/geo/RAPPORT-GEO-BASELINE.md` §3.4 (baseline 67/100, point #3).
 
 ## Gate
 
