@@ -19,7 +19,7 @@ Pages HTML statiques, servies telles quelles (`outputDirectory: "."`, aucun buil
 
 ## Gate
 
-- **Motif exact** : `rel="canonical" href="https://eletricista-urgente.pt/eletricista-urgente-<slug contenant un caractère non-ASCII>"`
+- **Motif exact** : attribut rel=canonical dont l URL contient eletricista-urgente-<slug> avec au moins un octet non-ASCII
 - **Attendu (résiduel)** : 0
 - **Témoins positifs** :
   - visible : `eletricista-urgente-abaças.html` → canonical `https://eletricista-urgente.pt/eletricista-urgente-abacas`
