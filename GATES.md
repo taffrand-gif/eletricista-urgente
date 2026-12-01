@@ -1,9 +1,9 @@
 # GATES.md — EU : déclarer les pages service racine dans le sitemap (2026-12-01)
 
-BASE: 31fa0bbea
-HEAD: a-remplir
-FILES_SHA256: a-remplir
-POPULATION: 0
+BASE: 31fa0bbeabd8605106fdd82a824ac8e2fe9bd95d
+HEAD: e9d30483b15d3a0fb6cfd42fea141daaf2082758
+FILES_SHA256: e9c9b3e83b5a8e121791860174f10dfa577eb3e89be38456a1eb772c23c15c6f
+POPULATION: 2127
 BRANCH: seo/eu-sitemap-services-20261201
 
 ## Objectif mesurable (1 ligne)
