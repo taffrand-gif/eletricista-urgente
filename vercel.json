@@ -31,18 +31,6 @@
         {
           "key": "X-Content-Type-Options",
           "value": "nosniff"
-        },
-        {
-          "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://www.googletagmanager.com; frame-src https://www.openstreetmap.org; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
-        },
-        {
-          "key": "Referrer-Policy",
-          "value": "strict-origin-when-cross-origin"
-        },
-        {
-          "key": "Permissions-Policy",
-          "value": "geolocation=(), microphone=(), camera=()"
         }
       ]
     },
@@ -76,9 +64,2051 @@
           "value": "noindex, nofollow"
         }
       ]
+    },
+    {
+      "source": "/eletricista-viana-do-bolo",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-viana-do-bolo",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-vitigudino",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-vitigudino",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-puebla-de-sanabria",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-puebla-de-sanabria",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-sanchón-de-la-ribera",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-justel",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-la-peña",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-san-vicente-de-la-cabeza",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-galende",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-asturianos",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-lumbrales",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-lubián",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-muelas-de-los-caballeros",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-trabazos",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-villadepera",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-la-vídola",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-sobradillo",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-cualedro",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-videmala",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-riofrío-de-aliste",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-sardon-de-los-frailes",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-viñas",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-masueco",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-almeida-de-sayago",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-manzanal-del-barco",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-verín",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-vilvestre",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-almaraz-de-duero",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-fermoselle",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-san-vitero",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-barruecopardo",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-laza",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-luelmo",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-trefacio",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-pereña-de-la-ribera",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-aldeadavila-de-la-ribera",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-muga-de-sayago",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-santa-eufemia-del-barco",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-alcañices",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-palacios-de-sanabria",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-manzanal-de-arriba",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-villar-del-buey",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-mahíde",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-mombuey",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-villar-de-samaniego",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-rionegro-del-puente",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-aldeadávila-de-la-ribera",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-gallegos-del-río",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-salce",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-losacio",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-pino-del-oro",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-robleda",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-roelos-de-sayago",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-sardón-de-los-frailes",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-monleras",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-villasbuenas",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-villarmuerto",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-olmillos-de-castro",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-losacino",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-peque",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-villaseco-de-los-reyes",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-argañín",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-sanchon-de-la-ribera",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-hinojosa-de-duero",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-manzanal-de-los-infantes",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-figueruela-de-arriba",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-fresno-de-sayago",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-trasmiras",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-puertas",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-samir-de-los-caños",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-moral-de-sayago",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-trabanca",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-oímbra",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-rosinos-de-la-requejada",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-carbellino",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-torregamones",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-saucelle",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-palacios-del-pan",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-villaseco-del-pan",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-fonfría",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-carbajales-de-alba",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-rabanales",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-muelas-del-pan",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-puerto-seguro",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-villalcampo",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-el-milano",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-villarino-de-los-aires",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-pedralba-de-la-pradería",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-villardiegua-de-la-ribera",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-vegalatrave",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-san-justo",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-hermisende",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-rábano-de-aliste",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-saldeana",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-rabano-de-aliste",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-gamones",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-malpartida",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-la-fregeneda",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-bermillo-de-sayago",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-ahigal-de-villarino",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-lubian",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-cobreros",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-urgente-cerezal-de-peñahorcada",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-ferreras-de-arriba",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/eletricista-villardeciervos",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
     }
   ],
   "redirects": [
+    {
+      "source": "/distritos/guarda",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-abacas",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-acoreira",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-agrochao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-agua-reves",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-aguas-frias",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-aguas-vivas",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-alfaiao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-alvacoes-do-corgo",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-andraes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-arcosso",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-ardaos",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-avinho",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-azevo",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-bacal",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-bairro-do-fundo-de-fomento-a-habitacao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-beca",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-bilho",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-bouca",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-boucas",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-boucoaes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-brinco",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-bruco",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-cabacos",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-cacarelhos",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-cachao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-calvao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-campo-de-viboras",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-carcao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-carcaozinho",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-carlao",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-carrazedo-do-alvao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-carvicais",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-castainco",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-castelaos",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-castelo-de-balsamao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-castro-de-avelas",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-cedaes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-chaos",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-chas",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-chavaes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-cidoes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-corrica",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-corticos",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-coucos",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-custoias",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-deilao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-ervoes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-escalhao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-failde",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-faioes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-fermentaos",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-fiaes-do-tamega",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-fiaes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-fontao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-franca",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-freixeda-do-torrao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-frioes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-gandaricas",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-genisio",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-gorgoco",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-gouvaes-da-serra",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-gouvaes-do-douro",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-gradissimo",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-gralhos",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-grijo-de-parada",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-grijo",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-guiaes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-horta-da-vilarica",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-jerusalem-do-romeu",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-lagoaca",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-lamas-de-orelhao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-lancao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-lebucao",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-limaos",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-limoes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-lixa-do-alvao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-lodoes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-macores",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-marzagao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-milhao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-mograo",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-mondroes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-mos-de-celas",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-mos",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-mourao",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-murcos",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-murias",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-negroes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-numao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-ousilhao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-paco-de-sortes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-pacos",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-padua-freixo",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-palacoulo",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-parada-do-pinhao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-paradela-de-guiaes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-paramio",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-penha-de-aguia",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-poco-do-canto",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-populo",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-povoa-de-agracoes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-povoa-de-lila",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-povoa-de-penela",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-presandaes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-quinta-de-pero-martins",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-quinta-de-sao-pedro",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-quintela-de-lampacas",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-rebordaos",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-samaioes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-samoes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-santa-comba-de-vilarica",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-santa-eugenia",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-santa-leocadia",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-santa-maria-de-emeres",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-santo-adriao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-santo-aleixo-de-alem-tamega",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-santo-andre",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-santo-antonio-de-monforte",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-santulhao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sao-cibrao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sao-cristovao-do-douro",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sao-joao-da-corveira",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sao-jomil",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sao-juliao-de-montenegro",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sao-juliao-de-palacios",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sao-lourenco-de-ribapinhao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sao-mamede-de-ribatua",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sao-martinho-de-angueira",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sao-martinho-do-peso",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sao-miguel-de-lobrigos",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sao-pedro-de-agostem",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sao-pedro-de-sarracenos",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sao-pedro-de-vale-do-conde",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sao-pedro-de-veiga-de-lila",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sao-pedro-velho",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sao-salvador",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sao-tome-do-castelo",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sao-vicente",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sapiaos",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sardao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-seixo-de-ansiaes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-senhora-da-penha-de-franca",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-sucaes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-tavora",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-tazem",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-teloes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-to",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-torre-do-pinhao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-touca",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-urros",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-valenca-do-douro",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-varzea-de-trevoes",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-vila-boa-de-ousilhao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-vila-cha-de-braciosa",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-vilar-chao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-vilares-da-vilarica",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-vilarinho-de-agrochao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-vilarinho-de-samarda",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-vilarinho-de-sao-romao",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-urgente-vilela-do-tamega",
+      "statusCode": 410
+    },
+    {
+      "source": "/guia-canalizacao",
+      "statusCode": 410
+    },
     {
       "source": "/(.*)\\.md",
       "destination": "/",
@@ -452,12 +2482,12 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-torre-de-dona-chama",
-      "destination": "/",
+      "destination": "/eletricista-urgente-torre-de-dona-chama",
       "statusCode": 301
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-torre-de-moncorvo",
-      "destination": "/",
+      "destination": "/eletricista-urgente-torre-de-moncorvo",
       "statusCode": 301
     },
     {
@@ -531,6 +2561,11 @@
       "statusCode": 301
     },
     {
+      "source": "/eletricista-carregador-veiculo-eletrico-xinzo-de-limia",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
       "source": "/painel-solar-vale-pena",
       "destination": "/",
       "statusCode": 301
@@ -576,6 +2611,16 @@
       "statusCode": 301
     },
     {
+      "source": "/eletricista-cerezal-de-peahorcada",
+      "destination": "/eletricista-cerezal-de-penahorcada",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-espadaedo",
+      "destination": "/eletricista-espadanedo",
+      "statusCode": 301
+    },
+    {
       "source": "/eletricista-gensio",
       "destination": "/eletricista-genisio",
       "statusCode": 301
@@ -586,8 +2631,38 @@
       "statusCode": 301
     },
     {
+      "source": "/eletricista-la-pea",
+      "destination": "/eletricista-la-pena",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-la-vdola",
+      "destination": "/eletricista-la-vidola",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-pedralba-de-la-pradera",
+      "destination": "/eletricista-pedralba-de-la-praderia",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-perea-de-la-ribera",
+      "destination": "/eletricista-perena-de-la-ribera",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-samir-de-los-caos",
+      "destination": "/eletricista-samir-de-los-canos",
+      "statusCode": 301
+    },
+    {
       "source": "/eletricista-urgente-carrazeda-de-anciaes",
       "destination": "/eletricista-urgente-carrazeda-de-ansiaes",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-vilario-de-conso",
+      "destination": "/eletricista-vilarino-de-conso",
       "statusCode": 301
     },
     {
@@ -603,6 +2678,11 @@
     {
       "source": "/eletricista-urgente-t%C3%B3",
       "destination": "/eletricista-urgente-tó",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-gallegos-del-ro",
+      "destination": "/eletricista-gallegos-del-ro",
       "statusCode": 410
     },
     {
@@ -642,12 +2722,12 @@
     },
     {
       "source": "/eletricista-urgente-castro-de-avel%C3%A3s",
-      "destination": "/",
+      "destination": "/eletricista-urgente-castro-de-avelas",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-parada-do-pinh%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-parada-do-pinhao",
       "statusCode": 301
     },
     {
@@ -657,27 +2737,27 @@
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-juli%C3%A3o-de-montenegro",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sao-juliao-de-montenegro",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-mogr%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-mograo",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-arcoss%C3%B3",
-      "destination": "/",
+      "destination": "/eletricista-urgente-arcosso",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-pa%C3%A7os",
-      "destination": "/",
+      "destination": "/eletricista-urgente-pacos",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-gen%C3%ADsio",
-      "destination": "/",
+      "destination": "/eletricista-urgente-genisio",
       "statusCode": 301
     },
     {
@@ -692,127 +2772,132 @@
     },
     {
       "source": "/eletricista-urgente-samai%C3%B5es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-samaioes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-seixo-de-ansi%C3%A3es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-seixo-de-ansiaes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-vilarinho-de-s%C3%A3o-rom%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-vilarinho-de-sao-romao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-ch%C3%A3s",
-      "destination": "/",
+      "destination": "/eletricista-urgente-chas",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-gorgo%C3%A7o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-gorgoco",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-p%C3%B3pulo",
-      "destination": "/",
+      "destination": "/eletricista-urgente-populo",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-erv%C3%B5es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-ervoes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-taz%C3%A9m",
-      "destination": "/",
+      "destination": "/eletricista-urgente-tazem",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-urr%C3%B3s",
-      "destination": "/",
+      "destination": "/eletricista-urgente-urros",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-avinh%C3%B3",
-      "destination": "/",
+      "destination": "/eletricista-urgente-avinho",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-mondr%C3%B5es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-mondroes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-tel%C3%B5es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-teloes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-sapi%C3%A3os",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sapiaos",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-lod%C3%B5es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-lodoes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-vilar-ch%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-vilar-chao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-p%C3%A1dua-freixo",
-      "destination": "/",
+      "destination": "/eletricista-urgente-padua-freixo",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-alfai%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-alfaiao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-tou%C3%A7a",
-      "destination": "/",
+      "destination": "/eletricista-urgente-touca",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-campo-de-v%C3%ADboras",
-      "destination": "/",
+      "destination": "/eletricista-urgente-campo-de-viboras",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-santo-andr%C3%A9",
-      "destination": "/",
+      "destination": "/eletricista-urgente-santo-andre",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-pala%C3%A7oulo",
-      "destination": "/",
+      "destination": "/eletricista-urgente-palacoulo",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-pedro-de-agost%C3%A9m",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sao-pedro-de-agostem",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-horta-da-vilari%C3%A7a",
-      "destination": "/",
+      "destination": "/eletricista-urgente-horta-da-vilarica",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-a-gudi%C3%B1a",
+      "destination": "/eletricista-urgente-a-gudina",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-bairro-do-fundo-de-fomento-%C3%A0-habita%C3%A7%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-bairro-do-fundo-de-fomento-a-habitacao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-aba%C3%A7as",
-      "destination": "/",
+      "destination": "/eletricista-urgente-abacas",
       "statusCode": 301
     },
     {
@@ -822,42 +2907,42 @@
     },
     {
       "source": "/eletricista-urgente-bou%C3%A7o%C3%A3es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-boucoaes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-par%C3%A2mio",
-      "destination": "/",
+      "destination": "/eletricista-urgente-paramio",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-castelo-de-balsam%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-castelo-de-balsamao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-mour%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-mourao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-vila-ch%C3%A3-de-braciosa",
-      "destination": "/",
+      "destination": "/eletricista-urgente-vila-cha-de-braciosa",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-negr%C3%B5es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-negroes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-num%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-numao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-%C3%A1gua-rev%C3%A9s",
-      "destination": "/",
+      "destination": "/eletricista-urgente-agua-reves",
       "statusCode": 301
     },
     {
@@ -867,97 +2952,107 @@
     },
     {
       "source": "/eletricista-urgente-deil%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-deilao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-mur%C3%A7%C3%B3s",
-      "destination": "/",
+      "destination": "/eletricista-urgente-murcos",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-cach%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-cachao",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-o-ri%C3%B3s",
+      "destination": "/eletricista-urgente-o-rios",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-valen%C3%A7a-do-douro",
-      "destination": "/",
+      "destination": "/eletricista-urgente-valenca-do-douro",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-presand%C3%A3es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-presandaes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-gandari%C3%A7as",
-      "destination": "/",
+      "destination": "/eletricista-urgente-gandaricas",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-car%C3%A7%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-carcao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-vilarinho-de-agroch%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-vilarinho-de-agrochao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-tom%C3%A9-do-castelo",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sao-tome-do-castelo",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-su%C3%A7%C3%A3es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sucaes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-salvador",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sao-salvador",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-car%C3%A7%C3%A3ozinho",
-      "destination": "/",
+      "destination": "/eletricista-urgente-carcaozinho",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-cid%C3%B5es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-cidoes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-jerusal%C3%A9m-do-romeu",
-      "destination": "/",
+      "destination": "/eletricista-urgente-jerusalem-do-romeu",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-ma%C3%A7ores",
-      "destination": "/",
+      "destination": "/eletricista-urgente-macores",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-carvi%C3%A7ais",
-      "destination": "/",
+      "destination": "/eletricista-urgente-carvicais",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-ferreruela-de-t%C3%A1bara",
+      "destination": "/eletricista-urgente-ferreruela-de-tabara",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-vilares-da-vilari%C3%A7a",
-      "destination": "/",
+      "destination": "/eletricista-urgente-vilares-da-vilarica",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-brin%C3%A7o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-brinco",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-pedro-de-veiga-de-lila",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sao-pedro-de-veiga-de-lila",
       "statusCode": 301
     },
     {
@@ -967,157 +3062,157 @@
     },
     {
       "source": "/eletricista-urgente-p%C3%B3voa-de-lila",
-      "destination": "/",
+      "destination": "/eletricista-urgente-povoa-de-lila",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-%C3%A1guas-vivas",
-      "destination": "/",
+      "destination": "/eletricista-urgente-aguas-vivas",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-ca%C3%A7arelhos",
-      "destination": "/",
+      "destination": "/eletricista-urgente-cacarelhos",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-quint%C3%A3-de-pero-martins",
-      "destination": "/",
+      "destination": "/eletricista-urgente-quinta-de-pero-martins",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-lebu%C3%A7%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-lebucao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-lixa-do-alv%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-lixa-do-alvao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-carl%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-carlao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-p%C3%B3voa-de-penela",
-      "destination": "/",
+      "destination": "/eletricista-urgente-povoa-de-penela",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-cust%C3%B3ias",
-      "destination": "/",
+      "destination": "/eletricista-urgente-custoias",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-grij%C3%B3-de-parada",
-      "destination": "/",
+      "destination": "/eletricista-urgente-grijo-de-parada",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-t%C3%A1vora",
-      "destination": "/",
+      "destination": "/eletricista-urgente-tavora",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-grij%C3%B3",
-      "destination": "/",
+      "destination": "/eletricista-urgente-grijo",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-vicente",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sao-vicente",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-m%C3%BArias",
-      "destination": "/",
+      "destination": "/eletricista-urgente-murias",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-bru%C3%A7%C3%B3",
-      "destination": "/",
+      "destination": "/eletricista-urgente-bruco",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-fran%C3%A7a",
-      "destination": "/",
+      "destination": "/eletricista-urgente-franca",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-ced%C3%A3es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-cedaes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-santo-aleixo-de-al%C3%A9m-t%C3%A2mega",
-      "destination": "/",
+      "destination": "/eletricista-urgente-santo-aleixo-de-alem-tamega",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-ferment%C3%A3os",
-      "destination": "/",
+      "destination": "/eletricista-urgente-fermentaos",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-senhora-da-penha-de-fran%C3%A7a",
-      "destination": "/",
+      "destination": "/eletricista-urgente-senhora-da-penha-de-franca",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-gui%C3%A3es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-guiaes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-escalh%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-escalhao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-crist%C3%B3v%C3%A3o-do-douro",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sao-cristovao-do-douro",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-mamede-de-ribatua",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sao-mamede-de-ribatua",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-milh%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-milhao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-ard%C3%A3os",
-      "destination": "/",
+      "destination": "/eletricista-urgente-ardaos",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-andr%C3%A3es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-andraes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-alva%C3%A7%C3%B5es-do-corgo",
-      "destination": "/",
+      "destination": "/eletricista-urgente-alvacoes-do-corgo",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-santo-ant%C3%B3nio-de-monforte",
-      "destination": "/",
+      "destination": "/eletricista-urgente-santo-antonio-de-monforte",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-gouv%C3%A3es-da-serra",
-      "destination": "/",
+      "destination": "/eletricista-urgente-gouvaes-da-serra",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-a%C3%A7oreira",
-      "destination": "/",
+      "destination": "/eletricista-urgente-acoreira",
       "statusCode": 301
     },
     {
@@ -1127,62 +3222,67 @@
     },
     {
       "source": "/eletricista-urgente-sard%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sardao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-quintela-de-lampa%C3%A7as",
-      "destination": "/",
+      "destination": "/eletricista-urgente-quintela-de-lampacas",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-torre-do-pinh%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-torre-do-pinhao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-pedro-de-vale-do-conde",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sao-pedro-de-vale-do-conde",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-lim%C3%B5es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-limoes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-freixeda-do-torr%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-freixeda-do-torrao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-carrazedo-do-alv%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-carrazedo-do-alvao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-vilarinho-de-samard%C3%A3",
-      "destination": "/",
+      "destination": "/eletricista-urgente-vilarinho-de-samarda",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-pedro-de-sarracenos",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sao-pedro-de-sarracenos",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-vilardev%C3%B3s",
+      "destination": "/eletricista-urgente-vilardevos",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-pedro-velho",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sao-pedro-velho",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-gouv%C3%A3es-do-douro",
-      "destination": "/",
+      "destination": "/eletricista-urgente-gouvaes-do-douro",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-cou%C3%A7os",
-      "destination": "/",
+      "destination": "/eletricista-urgente-coucos",
       "statusCode": 301
     },
     {
@@ -1197,27 +3297,27 @@
     },
     {
       "source": "/eletricista-urgente-lan%C3%A7%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-lancao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-jomil",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sao-jomil",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-be%C3%A7a",
-      "destination": "/",
+      "destination": "/eletricista-urgente-beca",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-santa-maria-de-%C3%A9meres",
-      "destination": "/",
+      "destination": "/eletricista-urgente-santa-maria-de-emeres",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-jo%C3%A3o-da-corveira",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sao-joao-da-corveira",
       "statusCode": 301
     },
     {
@@ -1227,162 +3327,172 @@
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-martinho-de-angueira",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sao-martinho-de-angueira",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-po%C3%A7o-do-canto",
-      "destination": "/",
+      "destination": "/eletricista-urgente-poco-do-canto",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-chav%C3%A3es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-chavaes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-bilh%C3%B3",
-      "destination": "/",
+      "destination": "/eletricista-urgente-bilho",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-ousilh%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-ousilhao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-santa-eug%C3%A9nia",
-      "destination": "/",
+      "destination": "/eletricista-urgente-santa-eugenia",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-quir%C3%A1s",
+      "destination": "/eletricista-urgente-quiras",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-p%C3%ADas",
+      "destination": "/eletricista-urgente-pias",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-fi%C3%A3es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-fiaes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-caba%C3%A7os",
-      "destination": "/",
+      "destination": "/eletricista-urgente-cabacos",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-santa-comba-de-vilari%C3%A7a",
-      "destination": "/",
+      "destination": "/eletricista-urgente-santa-comba-de-vilarica",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-ba%C3%A7al",
-      "destination": "/",
+      "destination": "/eletricista-urgente-bacal",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-santa-leoc%C3%A1dia",
-      "destination": "/",
+      "destination": "/eletricista-urgente-santa-leocadia",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-penha-de-%C3%A1guia",
-      "destination": "/",
+      "destination": "/eletricista-urgente-penha-de-aguia",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-pa%C3%A7%C3%B4-de-sortes",
-      "destination": "/",
+      "destination": "/eletricista-urgente-paco-de-sortes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-louren%C3%A7o-de-ribapinh%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sao-lourenco-de-ribapinhao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-lagoa%C3%A7a",
-      "destination": "/",
+      "destination": "/eletricista-urgente-lagoaca",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-az%C3%AAvo",
-      "destination": "/",
+      "destination": "/eletricista-urgente-azevo",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-fri%C3%B5es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-frioes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-font%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-fontao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-marzag%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-marzagao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-corri%C3%A7a",
-      "destination": "/",
+      "destination": "/eletricista-urgente-corrica",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-agroch%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-agrochao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-vilela-do-t%C3%A2mega",
-      "destination": "/",
+      "destination": "/eletricista-urgente-vilela-do-tamega",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-gralh%C3%B3s",
-      "destination": "/",
+      "destination": "/eletricista-urgente-gralhos",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-juli%C3%A3o-de-pal%C3%A1cios",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sao-juliao-de-palacios",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-%C3%A1guas-frias",
-      "destination": "/",
+      "destination": "/eletricista-urgente-aguas-frias",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-fa%C3%ADlde",
-      "destination": "/",
+      "destination": "/eletricista-urgente-failde",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-lamas-de-orelh%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-lamas-de-orelhao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-miguel-de-lobrigos",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sao-miguel-de-lobrigos",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-p%C3%B3voa-de-agra%C3%A7%C3%B5es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-povoa-de-agracoes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-quinta-de-s%C3%A3o-pedro",
-      "destination": "/",
+      "destination": "/eletricista-urgente-quinta-de-sao-pedro",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-rebord%C3%A3os",
-      "destination": "/",
+      "destination": "/eletricista-urgente-rebordaos",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-martinho-do-peso",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sao-martinho-do-peso",
       "statusCode": 301
     },
     {
@@ -1392,67 +3502,72 @@
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-cibr%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-sao-cibrao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-castain%C3%A7o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-castainco",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-vilari%C3%B1o-de-conso",
+      "destination": "/eletricista-urgente-vilarino-de-conso",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-bou%C3%A7as",
-      "destination": "/",
+      "destination": "/eletricista-urgente-boucas",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-paradela-de-gui%C3%A3es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-paradela-de-guiaes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-bou%C3%A7a",
-      "destination": "/",
+      "destination": "/eletricista-urgente-bouca",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-fai%C3%B5es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-faioes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-santo-adri%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-santo-adriao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-santulh%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-santulhao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-fi%C3%A3es-do-t%C3%A2mega",
-      "destination": "/",
+      "destination": "/eletricista-urgente-fiaes-do-tamega",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-corti%C3%A7os",
-      "destination": "/",
+      "destination": "/eletricista-urgente-corticos",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-calv%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-calvao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-castel%C3%A3os",
-      "destination": "/",
+      "destination": "/eletricista-urgente-castelaos",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-lim%C3%A3os",
-      "destination": "/",
+      "destination": "/eletricista-urgente-limaos",
       "statusCode": 301
     },
     {
@@ -1462,48 +3577,33 @@
     },
     {
       "source": "/eletricista-urgente-sam%C3%B5es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-samoes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-vila-boa-de-ousilh%C3%A3o",
-      "destination": "/",
+      "destination": "/eletricista-urgente-vila-boa-de-ousilhao",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-v%C3%A1rzea-de-trev%C3%B5es",
-      "destination": "/",
+      "destination": "/eletricista-urgente-varzea-de-trevoes",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-grad%C3%ADssimo",
-      "destination": "/",
+      "destination": "/eletricista-urgente-gradissimo",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-ch%C3%A3os",
-      "destination": "/",
+      "destination": "/eletricista-urgente-chaos",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-pinh%C3%A3o",
       "destination": "/eletricista-urgente-pinhao",
       "statusCode": 301
-    },
-    {
-      "source": "/eletricista-urgente-carlao",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/eletricista-urgente-lebucao",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/eletricista-urgente-mourao",
-      "destination": "/",
-      "permanent": true
     }
   ],
   "ignoreCommand": "if bash ./vercel-ignore.sh; then exit 0; else exit 1; fi"
