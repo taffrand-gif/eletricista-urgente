@@ -44,10 +44,14 @@ Chamar um eletricista ao domingo custa mais por várias razões legítimas:
 | **Domingo/Feriado** | sob orçamento | sob orçamento (+50%) |
 
 ## [Secção removida — testemunhos/exemplos inventados proibidos por R11]
-| Período | Deslocação (única por intervenção) |
-|---------|------------------------------------|
-| Dias úteis, 09:00–18:00 | 30€ |
-| Noite, fim de semana e feriado | 50€ |
+| Zona | Localidades | Preço | Tempo |
+|------|-------------|-------|-------|
+| Zona 1 | Bragança centro, Gimonde, Rabal | 15€ | 10-15 min |
+| Zona 2 | Izeda, Vinhais, Macedo arredores | 25€ | 20-30 min |
+| Zona 3 | Macedo centro, Vimioso, Mogadouro | 35€ | 35-45 min |
+| Zona 4 | Mirandela, Chaves arredores | 45€ | 50-70 min |
+| Zona 5 | Miranda do Douro, Vila Real | 55€ | 75-90 min |
+| Zona 6 | Lamego, Peso da Régua | 65€ | 90+ min |
 
 *Nota: Deslocação cobrada apenas uma vez por intervenção, independentemente da duração.*
 
@@ -64,10 +68,10 @@ Chamar um eletricista ao domingo custa mais por várias razões legítimas:
 - **Total tempo:** 1 hora
 
 **Custo:**
-- Deslocação de domingo: 50€
+- Deslocação Zona 3: 35€
 - Mão de obra domingo (1h): 100€
 - Material (cabo 5m): 15€
-- **TOTAL: 165€**
+- **TOTAL: 150€**
 
 ### Exemplo 2: Tomada Queimada (Sábado 16h, Mirandela)
 
@@ -79,10 +83,10 @@ Chamar um eletricista ao domingo custa mais por várias razões legítimas:
 - **Total tempo:** 30 min
 
 **Custo:**
-- Deslocação de sábado: 50€
-- Mão de obra sábado (mínimo 1h): 100€
+- Deslocação Zona 4: 45€
+- Mão de obra sábado (0.5h): 45€
 - Material (tomada): 8€
-- **TOTAL: 158€**
+- **TOTAL: 98€**
 
 ### Exemplo 3: Sem Corrente Urgente (Domingo 22h, Vinhais)
 
@@ -94,23 +98,23 @@ Chamar um eletricista ao domingo custa mais por várias razões legítimas:
 - **Total tempo:** 1 hora
 
 **Custo:**
-- Deslocação noturna: 50€
-- Mão de obra domingo noturno (1h): 100€
+- Deslocação Zona 2 noturna: 25€ + 50% = 37,50€
+- Mão de obra domingo noturno (1h): 150€
 - Material (disjuntor): 25€
-- **TOTAL: 175€**
+- **TOTAL: 212,50€**
 
 ## Comparação: Dias Úteis vs Sábado vs Domingo
 
-### Mesma Intervenção (1h trabalho)
+### Mesma Intervenção (1h trabalho, Zona 3)
 
 | Dia | Mão Obra | Deslocação | Material | TOTAL |
 |-----|----------|------------|----------|-------|
-| **Segunda-feira 10h** | 70€ | 30€ | 15€ | **115€** |
-| **Sábado 15h** | 100€ | 50€ | 15€ | **165€** |
-| **Domingo 14h** | 100€ | 50€ | 15€ | **165€** |
-| **Domingo 22h** | 100€ | 50€ | 15€ | **165€** |
+| **Segunda-feira 10h** | 70€ | 35€ | 15€ | **120€** |
+| **Sábado 15h** | 90€ | 35€ | 15€ | **140€** |
+| **Domingo 14h** | 100€ | 35€ | 15€ | **150€** |
+| **Domingo 22h** | 150€ | 52,50€ | 15€ | **217,50€** |
 
-**Diferença domingo vs dias úteis:** +50€ (+43%)
+**Diferença domingo vs dias úteis:** +25% (horário normal) ou +81% (horário noturno)
 
 ## Quando Vale a Pena Chamar ao Domingo?
 
@@ -209,7 +213,7 @@ Chamar um eletricista ao domingo custa mais por várias razões legítimas:
 
 | Empresa | Preço/Hora | Deslocação | Disponibilidade |
 |---------|------------|------------|-----------------|
-| **** | 100€ | 30 € / 50 € | Atendimento 24h/7d real |
+| **** | 100€ | 15-65€ | Atendimento 24h/7d real |
 | Concorrente A | 120€ | 50€ fixo | Só até 22h |
 | Concorrente B | 95€ | 80€ fixo | Não atende sempre |
 | Concorrente C | 110€ | 40-90€ | Atendimento 24h/7d |

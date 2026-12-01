@@ -109,39 +109,40 @@ Avaria elétrica no meio da noite? Sem corrente num domingo? Este guia completo 
 
 ### Mão de Obra (Por Hora)
 
-| Período | Tarifa |
-|---------|--------|
-| **Dias úteis, 09:00–18:00** | 70€ |
-| **Noite, fim de semana e feriado** | 100€ |
+| Período | Dias Úteis | Sábado | Domingo/Feriado |
+|---------|------------|--------|-----------------|
+| **Dia (8h-20h)** | 70€ | 90€ | 100€ |
+| **Noite (20h-8h)** | 105€ (+50%) | 135€ (+50%) | 150€ (+50%) |
 
 ### Deslocação (Cobrada 1x)
 
-| Período | Preço |
-|---------|-------|
-| **Dias úteis, 09:00–18:00** | 30€ |
-| **Noite, fim de semana e feriado** | 50€ |
-
-Valores TTC, IVA incluído.
+| Zona | Preço Normal | Preço Noturno |
+|------|--------------|---------------|
+| Zona 1 (0-15km) | 15€ | 22,50€ (+50%) |
+| Zona 2 (15-35km) | 25€ | 37,50€ (+50%) |
+| Zona 3 (35-50km) | 35€ | 52,50€ (+50%) |
+| Zona 4 (50-70km) | 45€ | 67,50€ (+50%) |
+| Zona 5 (70-90km) | 55€ | 82,50€ (+50%) |
 
 ## [Secção removida — testemunhos/exemplos inventados proibidos por R11]
 
 **Exemplo 1: Sem corrente (Terça 22h, Bragança)**
-- Deslocação noturna: 50€
-- Diagnóstico + arranjo (1h): 100€
+- Deslocação Zona 1 noturna: 22,50€
+- Diagnóstico + arranjo (1h): 105€
 - Material (disjuntor): 25€
-- **TOTAL: 175€**
+- **TOTAL: 152,50€**
 
 **Exemplo 2: Curto-circuito (Domingo 15h, Mirandela)**
-- Deslocação de fim de semana: 50€
+- Deslocação Zona 3: 35€
 - Arranjo (1.5h): 150€
 - Material: 30€
-- **TOTAL: 230€**
+- **TOTAL: 215€**
 
 **Exemplo 3: Cheiro queimado (Sábado 23h, Vinhais)**
-- Deslocação noturna: 50€
-- Urgência (2h): 200€
+- Deslocação Zona 2 noturna: 37,50€
+- Urgência (2h): 270€
 - Material: 45€
-- **TOTAL: 295€**
+- **TOTAL: 352,50€**
 
 ## 5 Situações de Urgência Real
 
@@ -286,10 +287,10 @@ Valores TTC, IVA incluído.
 ### PASSO 3: Orçamento Estimado
 
 **Damos preço aproximado:**
-- Deslocação: 30 € em dias úteis ou 50 € fora do horário útil
-- Mão de obra: 70 €/h ou 100 €/h fora do horário útil
-- Material: conforme o caso
-- **Total: orçamento por escrito antes da deslocação**
+- Deslocação: 15-65€ (conforme zona)
+- Mão obra estimada: 70-sob orçamento
+- Material estimado: 20-50€
+- **Total estimado: 100-300€**
 
 **Você decide:** Aceita ou não
 

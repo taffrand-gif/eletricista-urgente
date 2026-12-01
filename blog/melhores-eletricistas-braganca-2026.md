@@ -332,12 +332,12 @@ Saber se pode deixar chaves
 | **Muito caro** | >100€ | ⭐⭐⭐ | ⚠️ Verificar porquê |
 
 ## [Secção removida — testemunhos/exemplos inventados proibidos por R11]
-| Período | Deslocação (única por intervenção) |
-|---------|------------------------------------|
-| Dias úteis, 09:00–18:00 | 30€ |
-| Noite, fim de semana e feriado | 50€ |
-
-*Acima destes valores, peça justificação por escrito antes de aceitar.*
+| Zona | Distância | Preço Justo | Preço Abusivo |
+|------|-----------|-------------|---------------|
+| Bragança centro | 0-5km | 15€ | >30€ |
+| Arredores | 5-20km | 25€ | >50€ |
+| Concelhos próximos | 20-50km | 35€ | >70€ |
+| Concelhos afastados | 50-80km | 45-55€ | >100€ |
 
 ## Perguntas Frequentes
 

@@ -311,7 +311,7 @@ Mecanismo de proteção infantil está bloqueado ou rígido.
 
 ### Preços por tipo de intervenção (profissional)
 
-Cada caso tem diagnóstico próprio. Para avarias variáveis (curto-circuito, cabo partido, certificação DGEG), emitimos **orçamento por escrito após diagnóstico** — **sem surpresas na fatura**. Mão de obra: **70 €/h**; deslocação única de 30 € em dias úteis (09:00–18:00) ou 50 € fora do horário útil; noite, domingo e feriado: **+50 %**.
+Cada caso tem diagnóstico próprio. Para avarias variáveis (curto-circuito, cabo partido, certificação DGEG), emitimos **orçamento por escrito após diagnóstico** — **sem surpresas na fatura**. Mão de obra: **70 €/h**; deslocação tabelada por zona (Z1=15 € a Z6=65 €); noite, domingo e feriado: **+50 %**.
 
 > 💡 **Tomada não funciona?** Eletricista com experiência em Trás-os-Montes: **[932 321 892](tel:+351932321892)** — diagnóstico rápido, arranjo com garantia escrita.
 
@@ -437,7 +437,7 @@ Diagnóstico é igual. MAS tomadas exteriores têm proteção IP65 (à prova de 
 **Arranjar se:** Ligação solta, oxidação leve, tomada < 10 anos. **Substituir se:** Queimada, rachada, > 15 anos, sem terra. Mão de obra a partir de **70 €/h**, sob orçamento por escrito após diagnóstico.
 
 **9. Quanto custa arranjar uma tomada que não funciona em Trás-os-Montes?**
-O custo depende da causa. Mão de obra: **70 €/h**; deslocação única de 30 € em dias úteis (09:00–18:00) ou 50 € fora do horário útil; noite, domingo e feriado: **+50 %**. Para casos variáveis (tomada queimada, cabo partido, curto-circuito), emitimos **orçamento por escrito antes da intervenção** — sem surpresas na fatura.
+O custo depende da causa. Mão de obra: **70 €/h**; deslocação tabelada por zona (Z1=15 € a Z6=65 €); noite, domingo e feriado: **+50 %**. Para casos variáveis (tomada queimada, cabo partido, curto-circuito), emitimos **orçamento por escrito antes da intervenção** — sem surpresas na fatura.
 
 **10. Como saber se o problema é na tomada ou no disjuntor?**
 Três testes: (1) ligar outro aparelho na mesma tomada — se funcionar, o aparelho original tem problema; (2) testar a mesma ficha noutra tomada — se não funcionar em lado nenhum, o problema está na ficha ou no cabo do aparelho; (3) verificar se há disjuntor desarmado no quadro e se outras tomadas do mesmo circuito também falham. Se houver cheiro a queimado, faíscas ou o disjuntor voltar a desarmar imediatamente, **não force** e contacte a nossa equipa: **+351 932 321 892**.
