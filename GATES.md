@@ -1,9 +1,9 @@
 # GATES.md — EU : Organization.url du bloc DGEG = domaine EU (2026-12-01)
 
-BASE: 31fa0bbea
-HEAD: a-remplir
-FILES_SHA256: a-remplir
-POPULATION: 0
+BASE: 31fa0bbeabd8605106fdd82a824ac8e2fe9bd95d
+HEAD: 2cdca8443205141ea86467c02e002c27ba1147d9
+FILES_SHA256: fa00f09d690c5cd1f8bba0add531d272f90b1f90d38c6188054c7c2addaaedd0
+POPULATION: 2127
 BRANCH: fix/eu-org-url-20261201
 
 ## Objectif mesurable (1 ligne)
