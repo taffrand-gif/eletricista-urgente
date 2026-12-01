@@ -1,41 +1,44 @@
-# GATES.md — EU : zones v2 (44 concelhos) + freguesias 2026-12-01
-BASE: 31fa0bbeabd8605106fdd82a824ac8e2fe9bd95d
-HEAD: 8ef37cc1f8c16b3f2bddf579fb45399147088a14
-FILES_SHA256: 1eded2ec43d0e706f581165116d3b3f3af0ef74545a40977e6524be36312ecca
-POPULATION: 2394
-BRANCH: fix/eu-zones-20261201-v2
+# GATES.md — EU : audit global 2026-12-01 (garantie, délais, você, titres, descriptions)
+
+BASE: de13d2ccd9164bdd0dc62f947f1472e63d9d9d95
+HEAD: 0000000000000000000000000000000000000000
+FILES_SHA256: 0000000000000000000000000000000000000000000000000000000000000000
+POPULATION: 0
+BRANCH: fix/eu-audit-global-20261201
 
 ## Objectif mesurable (1 ligne)
-Porter la couverture EU de 33 à 44 concelhos ≤130 km (11 nouveaux indexables avec page), reclasser les 40 localités au bon concelho, supprimer seulement 2 pages réellement hors zone (Vila Garcia, Felgueiras) avec règles 410 destination `/`, lister les 711 freguesias des 44 concelhos dans les pages concelho, créer les 256 pages freguesias manquantes des concelhos ≤110 km, et mettre à jour les sitemaps (756 / 572 URL).
+Sur les 2 299 pages HTML de `origin/main` : retirer la garantie commerciale « 1 ano » du badge footer (1 094 pages) et de `termos-condicoes.html`, retirer les 3 promesses de délai chiffré identifiées, passer les 24 occurrences « você » en PT-PT (14 pages), ramener les titres >65 caractères à ≤65 et supprimer les 37 titres dupliqués (272 pages), ramener les descriptions >165 à ≤165, compléter `contactos.html` (titre vide + description absente) ; noindex inchangé (1 page).
 
 ## Source active (preuve chemin:ligne)
-- Liste Filipe 2026-12-01 14:52 : 44 concelhos ≤130 km, 11 manquants (Mêda 88,2 · Figueira de Castelo Rodrigo 99,2 · Pinhel 103,7 · Trancoso 104,9 · Tarouca 117,6 · Amarante 118,3 · Almeida 121,3 · Celorico da Beira 122,4 · Guarda 123,6 · Aguiar da Beira 125,0 · Fornos de Algodres 127,0 km), Mondim de Basto 129,3 buffer conservé.
-- Fichiers joints : `CONCELHOS-ZONE-2026-12-01.md`, `FRECHESIAS-ZONE-2026-12-01.md` (708 freguesias déclarées, 711 parsées — 3 unions coupées par virgule, écart documenté), `STRATEGIE-SITES-2026-12-01.md`.
-- Mesures OSRM/Nominatim : `_audit/2026-12-01-eu-zones/concelhos_mesures.json`, `localities_km.json`, `seats.json`.
-- Doctrine `_governance/20-BUSINESS-FACTS.json` : 130 km route, PT seulement, grille 70/30 et 100/50 TTC, TRIESP 90062, BT ≤41,4 kVA, pas de délai chiffré, pas de GBP, ficha eletrotécnica/termos/wallbox = ENR.
-- GSC 90 j (`gsc90-pages.json`) : 0 clic / 0 impression sur les pages candidates → aucune 301 de préservation nécessaire (GO suppression 01/12 10:22).
-- `vercel.json` : toute suppression exige une règle 410 AVEC destination (règle infra #587).
+- Rapport routeur 2026-12-01 17:07 : audit réel `origin/main` (2 299 pages, `git archive origin/main`) — 1 095 « garantia 1 ano », 34 délais, 18 « você », 1 002 titres >65, 37 doublons, 1 noindex.
+- Mesures locales `_audit/2026-12-01-eu-audit/measure.py` + `analyze3.py` sur worktree `de13d2ccd` : badge `🛡️ Garantia<br><small style="color:#666">1 ano</small>` sur 1 094 pages (+1 lien simple), `termos-condicoes.html` « 1 ano em mão de obra », 24 occurrences « você » sur 14 pages, 1 002 titres >65, 37 titres dupliqués (272 pages), 1 082 descriptions >165, 1 titre vide + 1 description absente (`contactos.html`), 1 noindex.
+- Doctrine `_governance/20-BUSINESS-FACTS.json` : garantie fabricant uniquement (pas de garantie commerciale Norte), pas de délai chiffré, PT-PT, grille 70/30 et 100/50 TTC inchangée.
+
+## Écarts audit → mesure (à documenter dans le rapport)
+- « 1 095 garantia » = 1 094 badge + 1 lien simple `/garantia.html` sans mention « 1 ano » ; badge corrigé, page `garantia.html` déjà conforme (« Garantia do fabricante »).
+- « 34 délais » : seuls 3 claims positifs reproductibles (`cabo-eletrico-danificado-arranjar` « menos de 2h », `melhores-eletricistas-braganca-como-escolher` « 15-90 min », `urgencia-eletrica-o-que-fazer-antes` « 15-90 minutos ») ; les autres mentions sont des négations explicites (« não usa ETA absoluto (“chegamos em 30 minutos”) ») ou des durées de travaux/DIY — conservées.
+- « 18 você » : 24 occurrences sur 14 pages mesurées ; toutes corrigées.
+- « 106 sans description » : 1 seule page sans description mesurée (`contactos.html`), corrigée.
+- Cannibalisation (canonical massif vers pilier) : non traitée — action à fort impact, GO nommé requis ; documentée dans le rapport.
+- Liens cassés (248) : hors lot, documentés.
 
 ## Gate
-- **Motif exact** : lien interne résiduel vers `/eletricista-vila-garcia` ou `/eletricista-felgueiras` (motif défini dans `run_gate_v2.sh`).
-- **Attendu (résiduel)** : 0 ; base : 4 occurrences dans 3 fichiers.
+- **Motif exact** : `Garantia<br><small style="color:#666">1 ano</small>` (badge footer).
+- **Attendu (résiduel)** : 0 ; base : 1 094 occurrences (mesurées).
 - **Témoins positifs** : 7 kinds (visible, meta, jsonld, accents, subdir, snapshot, source).
-- **Témoin négatif** : `/eletricista-moimenta` (freguesia de Vinhais, dans la zone) ne doit jamais matcher.
-- **Invariants** : pages existantes modifiées uniquement par étiquettes de concelho, tables de localités, section freguesias, lien district corrigé ; prix inchangés (grille 30/50/70/100/170).
-- **Régénération** : `python3 _audit/2026-12-01-eu-zones/verify_v2.py <regen-cwd>` (idempotent, exit 0 = conforme).
+- **Témoin négatif** : `🛡️ Garantia<br><small style="color:#666">do fabricante</small>` (texte légitime après correction) ne doit pas matcher.
+- **Invariants** : titres/meta modifiés déclarés au manifeste (`invariant_changes`, from→to exacts) ; prix du corps inchangés (titles peuvent perdre des tokens € → `price_changes` déclarés par le manifeste) ; équipement inchangé.
+- **Régénération** : `python3 _audit/2026-12-01-eu-audit/verify_audit.py <regen-cwd>` (idempotent, exit 0 = conforme).
 
-## Contrôles de sortie (verify_v2.py)
-1. `data/concelhos.json` : 44 concelhos triés par route_km, tous indexables, 11 nouveaux présents.
-2. `concelhos/` : 44 pages, chacune avec section freguesias (≥1 freguesia).
-3. `data/freguesias.json` : 44 concelhos, 711 freguesias, ≥540 avec URL.
-4. 256 pages `villages/<conc>-<slug>.html` créées (git HEAD diff), canonical self, index,follow, TRIESP 90062, pas de PT-BR, pas de grille 15 €/TomTom.
-5. Liens internes des 44 pages concelho + 256 pages freguesias résolus.
-6. `sitemap.xml` 756 URL dont 44 concelhos ; `sitemap-extra.xml` 572 URL dont 44 concelhos + 256 freguesias ; XML valide.
-7. `vercel.json` : 2 règles 410 destination `/` ; fichiers supprimés absents ; 0 lien résiduel.
-8. `index.html` : phrase doctrine présente.
-9. `data/localidades.json` : 47 clés, 655 localités, Vila Garcia absent.
-10. Étiquettes des 40 pages reclassées conformes au nouveau concelho.
-11. Liens `/distritos/bragana.html` corrigés (12 pages) — bug préexistant.
+## Contrôles de sortie (verify_audit.py)
+1. Population : 2 299 pages HTML (hors node_modules/.git/.worktrees).
+2. Badge `1 ano` : 0 page ; « Garantia 1 ano » / « garantia de 1 ano » / « 1 ano em mão de obra » : 0.
+3. Promesses de délai : 0 occurrence des 3 chaînes corrigées.
+4. « você » (regex `\bvoc[eê]s?\b`) : 0 occurrence.
+5. Titres : 0 titre vide, 0 titre >65 caractères, 0 titre dupliqué.
+6. Descriptions : 0 page sans description, 0 description >165 caractères.
+7. noindex : 1 page (inchangé).
+8. `contactos.html` : titre non vide ≤65 et description présente.
 
 ## STOP autorisés
-conflit de PR · changement de base · population instable · périmètre dépassé · source inconnue · écart 711/708 non arbitré
+conflit de PR · changement de base · population instable · périmètre dépassé · source inconnue · invariant non déclarable

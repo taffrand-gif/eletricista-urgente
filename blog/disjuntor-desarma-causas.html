@@ -70,7 +70,7 @@ window.trackWhatsAppClick = function(source) { gtag('event', 'click_whatsapp', {
       </section>
       <p><strong>Disjuntor que desarma constantemente afeta 62% das habitações em Trás-os-Montes.</strong> Luz vai abaixo, aparelhos desligam, frigorífico descongela - problema frustrante mas que indica proteção a funcionar. Neste guia completo, vou mostrar-lhe as 12 causas principais, como diagnosticar e quando é essencial chamar um eletricista com experiência.</p>
 <h2 id="aviso-de-seguranca-critico">⚠️ AVISO DE SEGURANÇA CRÍTICO</h2>
-<p><strong>Disjuntor que desarma está a PROTEGER você!</strong></p>
+<p><strong>Disjuntor que desarma está a protegê-lo!</strong></p>
 <p><strong>NUNCA faça isto:</strong></p>
 <ul>
 <li>Forçar disjuntor que desarma repetidamente</li>
@@ -538,7 +538,7 @@ TOTAL: 2.600W → SOBRECARGA!</code></pre>
 <p><strong>P: Quanto custa eletricista em Bragança?</strong> R: 70 €/h + deslocação 30 € em horário normal, 100 €/h + deslocação 50 € à noite, fins de semana e feriados; orçamento por escrito antes de intervir. : <strong>932 321 892</strong></p>
 <p><strong>P: Disjuntor antigo é perigoso?</strong> R: SIM! 20+ anos = desgaste, pode não proteger adequadamente. Substitua por segurança (sob orçamento).</p>
 <h2 id="conclusao-disjuntor-protege-sua-vida">Conclusão: Disjuntor Protege Sua Vida</h2>
-<p><strong>Disjuntor que desarma está a fazer seu trabalho - proteger você e sua casa.</strong> Não force, não desative, não ignore. Um diagnóstico previne um incêndio de €50.000+. Sua segurança não tem preço!</p>
+<p><strong>Disjuntor que desarma está a fazer seu trabalho - protegê-lo e à sua casa.</strong> Não force, não desative, não ignore. Um diagnóstico previne um incêndio de €50.000+. Sua segurança não tem preço!</p>
 <h3 id="disjuntor-desarma-constantemente-ligue-ja">🚨 Disjuntor Desarma Constantemente? Ligue JÁ!</h3>
 <p><strong>Norte Reparos — eletricista com experiência em Trás-os-Montes</strong></p>
 <p>📞 <strong>Contacto: +351 932 321 892</strong></p>
@@ -572,14 +572,14 @@ TOTAL: 2.600W → SOBRECARGA!</code></pre>
 (function(){
   var KEY="rgpd-consent-eu-v1";
   var STORAGES=["ad_storage","analytics_storage","ad_user_data","ad_personalization","functionality_storage","personalization_storage"];
-  function applyChoice(v){localStorage.setItem(KEY,v);var p={};for(var i=0;i<STORAGES.length;i++)p[STORAGES[i]]=v;if(window.gtag)window.gtag("consent","update",p);}
+  function applyChoice(v){var sc=document.querySelector(".sticky-call");if(sc)sc.style.display="";localStorage.setItem(KEY,v);var p={};for(var i=0;i<STORAGES.length;i++)p[STORAGES[i]]=v;if(window.gtag)window.gtag("consent","update",p);}
   if(document.getElementById("rgpd-banner-eu"))return;
   var saved=localStorage.getItem(KEY);
   if(saved==="granted"||saved==="denied"){applyChoice(saved);return;}
   var b=document.createElement("div");b.id="rgpd-banner-eu";b.setAttribute("role","dialog");b.setAttribute("aria-label","Consentimento de cookies");
   b.innerHTML="<div style=\"flex:1;min-width:220px\"><strong>Cookies e análise de utilização.</strong> Utilizamos cookies para analisar a utilização do site (Google Analytics) e melhorar o serviço. Pode aceitar ou recusar — a sua escolha é livre. <a href=\"/politica-cookies\" style=\"color:#7dd3fc;text-decoration:underline;margin-left:4px\">Política de cookies</a></div><div style=\"display:flex;gap:10px;flex-shrink:0\"><button id=\"rgpd-banner-eu-accept\" type=\"button\" style=\"background:#2193b0;color:#fff;border:0;padding:10px 18px;border-radius:6px;font-weight:700;cursor:pointer;font-size:14px\">Aceitar</button><button id=\"rgpd-banner-eu-reject\" type=\"button\" style=\"background:#2193b0;color:#fff;border:0;padding:10px 18px;border-radius:6px;font-weight:700;cursor:pointer;font-size:14px\">Recusar</button></div>";
-  b.style="position:fixed;bottom:0;left:0;right:0;z-index:10000;background:rgba(17,24,39,.97);color:#f3f4f6;padding:14px 18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;font-size:14px;line-height:1.45";
-  document.body.appendChild(b);
+  b.style="position:fixed;bottom:0;left:0;right:0;z-index:10000;max-height:45vh;overflow-y:auto;background:rgba(17,24,39,.97);color:#f3f4f6;padding:14px 18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;font-size:14px;line-height:1.45";
+  document.body.appendChild(b);var sc=document.querySelector(".sticky-call");if(sc)sc.style.display="none";
   function bind(){var a=document.getElementById("rgpd-banner-eu-accept");var r=document.getElementById("rgpd-banner-eu-reject");if(a)a.addEventListener("click",function(){applyChoice("granted");b.remove();});if(r)r.addEventListener("click",function(){applyChoice("denied");b.remove();});}
   if(document.readyState==="complete")bind();else window.addEventListener("load",bind);
 })();

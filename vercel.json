@@ -1458,8 +1458,21 @@
     }
   ],
   "redirects": [
-    {"source": "/eletricista-felgueiras", "statusCode": 410, "destination": "/"},
-    {"source": "/eletricista-vila-garcia", "statusCode": 410, "destination": "/"},
+    {
+      "source": "/eletricista-casa-do-povo-e-sede-da-junta-de-freguesia",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-felgueiras",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-vila-garcia",
+      "statusCode": 410,
+      "destination": "/"
+    },
     {
       "source": "/distritos/guarda",
       "statusCode": 410,
