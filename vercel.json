@@ -1459,6 +1459,11 @@
   ],
   "redirects": [
     {
+      "source": "/eletricista-mirandela",
+      "statusCode": 301,
+      "destination": "/eletricista-urgente-mirandela"
+    },
+    {
       "source": "/distritos/guarda",
       "statusCode": 410,
       "destination": "/"
