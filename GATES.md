@@ -1,9 +1,9 @@
 # GATES.md — EU : purge des pages thin et du bleed plomberie (2026-12-01)
 
-BASE: d7bb28325
-HEAD: a-remplir
-FILES_SHA256: a-remplir
-POPULATION: 0
+BASE: d7bb283259aee23c960043833bb3d9fba7548ea5
+HEAD: 2ac55ae281f897fcc555555535ad95ee91b8765c
+FILES_SHA256: 70897b53e4f0d54b64ab01d2822efa7fa899988a10324c7bb3788ef90e412776
+POPULATION: 2127
 BRANCH: chore/eu-purge-20261201
 
 ## Objectif mesurable (1 ligne)
@@ -18,6 +18,8 @@ Pages HTML statiques (`outputDirectory: "."`, aucun build, aucun générateur) +
 
 - **Motif exact** : motif LOT 5 (service interdit) défini uniquement dans `run_gate_purge.sh`, jamais recopié ici ; complété par `verify_purge.py` qui contrôle les 5 lots.
 - **Attendu (résiduel)** : 0
+- **Contexte autorisé (`--allow-ctx`)** : `canalizador-fossa-septica|prototype CNR fossa-septica` — 3 mentions du prototype d'un autre site dans `JOURNAL.md` (fichier inchangé par ce lot), jamais du contenu EU.
+- **Périmètre du lot** : `scope-manifest-purge.json` (changements d'invariants `links` admis sur les pages dont on retire des liens vers les pages supprimées).
 - **Témoins positifs** : 7 kinds en `kind=valeur`, valeurs présentes dans la base (voir `run_gate_purge.sh`).
 - **Témoin négatif légitime** : `Canalizações` (mot présent dans le contenu légitime).
 - **Invariants protégés** : title, H1, meta, canonical, robots, JSON-LD, tel, WhatsApp, CTA, GA4, Consent Mode, prix des pages conservées.
