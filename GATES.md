@@ -1,35 +1,32 @@
-# GATES.md — EU : renforcement SEO/GEO/AEO (doctrine NORTE-GOVERNANCE §9) (2026-12-01)
+# GATES.md — EU : llms.txt cite l'URL du site irmão (2026-12-01)
 
-BASE: 626196c1b09557f72db92ec0a2848249868b2766
-HEAD: 9318a0749608589caa460d73816b478e77fc6ca1
-FILES_SHA256: 8dc2270463e9769d875e59e6308909693e9381e1d7a32eac996d417f269b7c9e
-POPULATION: 2127
-BRANCH: chore/eu-aeo-20261201
+BASE: 31fa0bbea
+HEAD: a-remplir
+FILES_SHA256: a-remplir
+POPULATION: 0
+BRANCH: fix/eu-llms-irmao-20261201
 
 ## Objectif mesurable (1 ligne)
 
-7 pages service avec réponse directe de 40 à 60 mots ; 0 H2 générique restant sur les 2 pages diagnostique/pesquisa (10 → 0) ; 5 pages avec `Service` JSON-LD ; 0 URL supprimée dans `llms.txt`/`llms-full.txt` et date d'actualisation à jour.
+Dans `llms.txt`, le bloc « Site irmão (canalização) » contient l'URL `https://canalizador-urgente.pt/` avec la mention « outro ofício — não é um serviço deste domínio » ; le reste du fichier (87 lignes) inchangé.
 
 ## Source active (preuve chemin:ligne)
 
-HTML statique servi tel quel (`outputDirectory: "."`), `llms.txt`, `llms-full.txt`, JSON-LD dans le HTML (jamais côté client). Doctrine : `NORTE-GOVERNANCE.md:103` (§9). Faits : `_governance/20-BUSINESS-FACTS.json` (70/30, 100/50 TTC, TRIESP 90062, 130 km, BT 41,4 kVA).
+`llms.txt:84-87` : bloc `## Site irmão (canalização)` sans URL. Constat : `_audit/geo/RAPPORT-GEO-BASELINE.md` (llms ligne 111).
 
 ## Gate
 
-- **Motif exact** : H2 creux des deux pages diagnostique/pesquisa, défini uniquement dans `run_gate_aeo.sh` (jamais recopié ici) ; complété par `verify_aeo.py` qui contrôle les 4 actions.
-- **Attendu (résiduel)** : 0 (base : 10)
-- **Contexte autorisé (`--allow-ctx`)** : aucun.
-- **Périmètre du lot** : `scope-manifest-aeo.json` (changements d'invariants `links`/`canonical`/`robots` admis sur les pages du lot).
-- **Témoins positifs** : 7 kinds en `kind=valeur` (voir `run_gate_aeo.sh`).
-- **Témoin négatif légitime** : `Custo típico de reparação` (texte réel, jamais un H2 creux).
-- **Invariants protégés** : title, H1, meta, canonical, robots, tel, WhatsApp, CTA, GA4, Consent Mode, prix (70/100/30/50), TRIESP 90062, 41,4 kVA.
-  **Exceptions autorisées** : aucune.
-- **Régénération** : `python3 /Users/admin/work/Sites/_audit/2026-12-01-eu-aeo/verify_aeo.py <regen-cwd>` (idempotent, n'écrit rien).
+- **Motif exact** : URL du site irmão dans ce bloc (motif défini uniquement dans `run_gate_llms.sh`).
+- **Attendu (résiduel)** : 1 (base : 0)
+- **Témoins positifs** : 7 kinds en `kind=valeur` (voir runner).
+- **Témoin négatif légitime** : `## Site irmão (canalização)` seul (titre, ne prouve pas l'URL).
+- **Invariants** : `llms` invariant déclaré dans `scope-manifest-llms.json`.
+- **Régénération** : `python3 /Users/admin/work/Sites/_audit/2026-12-01-eu-geo/verify_geo.py <regen-cwd> llms` (idempotent).
 
 ## Chaîne de preuve visée
 
-source + HTTP local (`python3 -m http.server` + `curl | grep '@type'`), production NON VÉRIFIÉE (réseau bloqué).
+source + HTTP local (`curl -s /llms.txt | grep canalizador-urgente.pt/`), production NON VÉRIFIÉE (réseau).
 
 ## STOP autorisés
 
-valeur métier manquante · conflit de PR · changement de base · population instable · rate limit · preview inaccessible · résultat non déterministe · périmètre dépassé
+conflit de PR · changement de base · population instable · périmètre dépassé
