@@ -1489,6 +1489,21 @@
       "source": "/eletricista-urgente-pinh%C3%A3o",
       "destination": "/eletricista-urgente-pinhao",
       "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-carlao",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/eletricista-urgente-lebucao",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/eletricista-urgente-mourao",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "ignoreCommand": "if bash ./vercel-ignore.sh; then exit 0; else exit 1; fi"
