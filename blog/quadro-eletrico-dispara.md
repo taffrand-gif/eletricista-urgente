@@ -12,7 +12,7 @@ schema:
 
 # Quadro Elétrico Dispara: Causas e Como Proceder em Trás-os-Montes
 
-Se o quadro elétrico da sua casa ou empresa está a disparar com frequência, este guia descreve os mecanismos habituais, o que verificar antes de chamar a nossa equipa e como se processa o diagnóstico em Trás-os-Montes. Trabalhamos com tarifa horária de **70 €/h** (mão de obra) e deslocação indexada à zona de Macedo de Cavaleiros (Z1 15 € a Z6 65 €), com majoração de +50 % ao fim de semana, feriados e período noturno. Antes de qualquer trabalho, entregamos orçamento por escrito, sem surpresas.
+Se o quadro elétrico da sua casa ou empresa está a disparar com frequência, este guia descreve os mecanismos habituais, o que verificar antes de chamar a nossa equipa e como se processa o diagnóstico em Trás-os-Montes. Trabalhamos com mão de obra a **70 €/h** em dias úteis, das 09:00 às 18:00, ou **100 €/h** à noite, aos fins de semana e feriados, com deslocação única de **30 €** ou **50 €** conforme o horário. Antes de qualquer trabalho, entregamos orçamento por escrito, sem surpresas.
 
 ## Como funciona um quadro elétrico: as duas proteções principais
 
@@ -75,7 +75,7 @@ A nossa equipa chega com o equipamento profissional descrito abaixo e segue um m
 - **FLIR E96** — câmara térmica de 43 200 px para identificar pontos quentes em quadros, tomadas e cablagem.
 - **Câmara de inspeção 30 m** — visualização do interior de condutos e caixas de derivação sem abertura desnecessária da parede.
 
-O trabalho decorre à tarifa horária de **70 €/h**, com deslocação indexada à zona (Z1 15 €, Z2 25 €, Z3 35 €, Z4 45 €, Z5 55 €, Z6 65 €). Em horário noturno (entre as 20 h e as 8 h), sábado, domingo e feriado, a tarifa sofre majoração de **+50 %** aplicada à mão de obra e à deslocação. Recebe **orçamento por escrito antes de qualquer intervenção**, e a fatura discrimina horas, deslocação e materiais. Não emitimos documentação técnica formal — quando a intervenção o exige por lei, é o técnico habilitado em causa que trata desse passo.
+O trabalho decorre a **70 €/h** em dias úteis, das 09:00 às 18:00, com deslocação única de **30 €**; à noite (entre as 20 h e as 8 h), ao sábado, domingo e feriado, a mão de obra é **100 €/h** e a deslocação **50 €**. Recebe **orçamento por escrito antes de qualquer intervenção**, e a fatura discrimina horas, deslocação e materiais. Não emitimos documentação técnica formal — quando a intervenção o exige por lei, é o técnico habilitado em causa que trata desse passo.
 
 ## Prevenção: como reduzir o risco de disparo
 
@@ -100,7 +100,7 @@ Não. Se o disjuntor disparar duas ou três vezes seguidas, pare e contacte a no
 
 ### Quanto custa o serviço em Trás-os-Montes?
 
-A mão de obra é de 70 €/h e a deslocação segue a zona (Z1 15 €, Z2 25 €, Z3 35 €, Z4 45 €, Z5 55 €, Z6 65 €). Em horário noturno, fim de semana ou feriado, aplica-se majoração de +50 % à mão de obra e à deslocação. Recebe orçamento por escrito antes do trabalho começar, sem surpresas na fatura.
+A mão de obra é de 70 €/h em dias úteis, das 09:00 às 18:00, com deslocação única de 30 €; à noite, ao fim de semana ou feriado, a mão de obra é 100 €/h e a deslocação 50 €. Recebe orçamento por escrito antes do trabalho começar, sem surpresas na fatura.
 
 ### O diferencial dispara só à noite. Porquê?
 

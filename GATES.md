@@ -1,35 +1,42 @@
-# GATES.md — EU : renforcement SEO/GEO/AEO (doctrine NORTE-GOVERNANCE §9) (2026-12-01)
-
-BASE: 626196c1b09557f72db92ec0a2848249868b2766
-HEAD: 9318a0749608589caa460d73816b478e77fc6ca1
-FILES_SHA256: 8dc2270463e9769d875e59e6308909693e9381e1d7a32eac996d417f269b7c9e
-POPULATION: 2127
-BRANCH: chore/eu-aeo-20261201
+# GATES.md — EU : purge des pages hors zone (concelhos non desservis) 2026-12-01
+BASE: 31fa0bbea
+HEAD: a-remplir
+FILES_SHA256: a-remplir
+POPULATION: 0
+BRANCH: fix/eu-zones-20261201
 
 ## Objectif mesurable (1 ligne)
-
-7 pages service avec réponse directe de 40 à 60 mots ; 0 H2 générique restant sur les 2 pages diagnostique/pesquisa (10 → 0) ; 5 pages avec `Service` JSON-LD ; 0 URL supprimée dans `llms.txt`/`llms-full.txt` et date d'actualisation à jour.
+Supprimer 50 pages dont le concelho réel n'est pas l'un des 33 concelhos servis (39 localités mal rattachées + 11 pages de concelhos non desservis : Amarante, Felgueiras, Aguiar da Beira), avec 50 règles 410 `destination: "/"`, 0 lien interne résiduel, `data/localidades.json` purgé des 40 entrées fautives, sitemap 745 → 744 URL, phrase de disponibilité doctrine sur la homepage et grille de déplacement alignée 30 €/50 €.
 
 ## Source active (preuve chemin:ligne)
-
-HTML statique servi tel quel (`outputDirectory: "."`), `llms.txt`, `llms-full.txt`, JSON-LD dans le HTML (jamais côté client). Doctrine : `NORTE-GOVERNANCE.md:103` (§9). Faits : `_governance/20-BUSINESS-FACTS.json` (70/30, 100/50 TTC, TRIESP 90062, 130 km, BT 41,4 kVA).
+- Audit zones 2026-12-01 (Nominatim + OSRM depuis Macedo de Cavaleiros 41.5386,-6.9600) : 39 localités rattachées au mauvais concelho, tableau complet dans `_audit/2026-12-01-eu-zones/affected.py` et `census.json`.
+- Doctrine `_governance/20-BUSINESS-FACTS.json` → `coverage` : 130 km max par route, PT uniquement, `public_wording_pt_pt` = « A disponibilidade é confirmada conforme a localização e a situação operacional. », concelhos non desservis (Amarante, Felgueiras, Trancoso, Aguiar da Beira, Fornos de Algodres, Castro Daire, Guarda, Moimenta da Beira) jamais indexables.
+- `_governance/20-BUSINESS-FACTS.json` → prix : 70 €/h + 30 € (dias úteis 09:00–18:00), 100 €/h + 50 € (noite, fins de semana, feriados), TTC — remplace l'ancienne grille zonale 15–65 €.
+- GSC 90 j (`gsc90-pages.json`, 2026-12-01) : 0 clic et 0 impression pour les 50 pages candidates → aucune 301 de préservation nécessaire (GO suppression du 01/12 10:22).
+- `data/localidades.json` : 33 concelhos servis, entrées fautives listées dans `apply_zones.py` (`AFFECTED`).
+- `vercel.json` : 460 redirects, 167 règles 410 avec destination (règle infra #587).
 
 ## Gate
-
-- **Motif exact** : H2 creux des deux pages diagnostique/pesquisa, défini uniquement dans `run_gate_aeo.sh` (jamais recopié ici) ; complété par `verify_aeo.py` qui contrôle les 4 actions.
-- **Attendu (résiduel)** : 0 (base : 10)
-- **Contexte autorisé (`--allow-ctx`)** : aucun.
-- **Périmètre du lot** : `scope-manifest-aeo.json` (changements d'invariants `links`/`canonical`/`robots` admis sur les pages du lot).
-- **Témoins positifs** : 7 kinds en `kind=valeur` (voir `run_gate_aeo.sh`).
-- **Témoin négatif légitime** : `Custo típico de reparação` (texte réel, jamais un H2 creux).
-- **Invariants protégés** : title, H1, meta, canonical, robots, tel, WhatsApp, CTA, GA4, Consent Mode, prix (70/100/30/50), TRIESP 90062, 41,4 kVA.
-  **Exceptions autorisées** : aucune.
-- **Régénération** : `python3 /Users/admin/work/Sites/_audit/2026-12-01-eu-aeo/verify_aeo.py <regen-cwd>` (idempotent, n'écrit rien).
+- **Motif exact** : lien interne résiduel vers une des 50 pages supprimées (motif défini uniquement dans `run_gate_zones.sh`).
+- **Attendu (résiduel)** : 0 (base : 104 fichiers porteurs, `links.json`).
+- **Témoins positifs** : 7 kinds en `kind=valeur` (voir runner), construits sur une page supprimée.
+- **Témoin négatif légitime** : `/eletricista-moimenta` (freguesia de Vinhais, DANS la zone) ne doit jamais matcher.
+- **Invariants** : HTML modifiés uniquement par retrait de liens internes et ajout de la phrase doctrine (voir manifeste `scope-manifest-zones.json`).
+- **Régénération** : `python3 /Users/admin/work/Sites/_audit/2026-12-01-eu-zones/verify_zones.py <regen-cwd>` (idempotent, exit 0 = conforme).
 
 ## Chaîne de preuve visée
+source (fichiers absents, vercel.json JSON valide, localidades.json JSON valide, sitemap XML valide) + régénération rejouée + témoins 7 kinds, production NON VÉRIFIÉE.
 
-source + HTTP local (`python3 -m http.server` + `curl | grep '@type'`), production NON VÉRIFIÉE (réseau bloqué).
+## Contrôles de sortie (verify_zones.py)
+1. 50 fichiers HTML absents.
+2. `vercel.json` : 50 règles 410 source `/eletricista-<slug>` destination `/`, 0 doublon.
+3. 0 référence `href` vers les 50 slugs dans tout le dépôt.
+4. `data/localidades.json` : 0 entrée `(concelho, nom)` fautive ; 33 concelhos conservés.
+5. `data/localidades-hors-zone.json` : 40 localités documentées (nom, concelho réel, km, page).
+6. `sitemap.xml` : 744 URL, XML valide, 0 doublon, 0 URL des 50 pages.
+7. `index.html` : phrase doctrine présente 1 fois.
+8. Grille 15–65 € : 0 occurrence dans les pages servies (HTML + .md).
+9. `eletricista-moimenta.html` et `eletricista-lamas-de-olo.html` présents (témoins négatifs).
 
 ## STOP autorisés
-
-valeur métier manquante · conflit de PR · changement de base · population instable · rate limit · preview inaccessible · résultat non déterministe · périmètre dépassé
+conflit de PR · changement de base · population instable · périmètre dépassé · source inconnue

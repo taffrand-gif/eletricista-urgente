@@ -109,40 +109,39 @@ Avaria elétrica no meio da noite? Sem corrente num domingo? Este guia completo 
 
 ### Mão de Obra (Por Hora)
 
-| Período | Dias Úteis | Sábado | Domingo/Feriado |
-|---------|------------|--------|-----------------|
-| **Dia (8h-20h)** | 70€ | 90€ | 100€ |
-| **Noite (20h-8h)** | 105€ (+50%) | 135€ (+50%) | 150€ (+50%) |
+| Período | Tarifa |
+|---------|--------|
+| **Dias úteis, 09:00–18:00** | 70€ |
+| **Noite, fim de semana e feriado** | 100€ |
 
 ### Deslocação (Cobrada 1x)
 
-| Zona | Preço Normal | Preço Noturno |
-|------|--------------|---------------|
-| Zona 1 (0-15km) | 15€ | 22,50€ (+50%) |
-| Zona 2 (15-35km) | 25€ | 37,50€ (+50%) |
-| Zona 3 (35-50km) | 35€ | 52,50€ (+50%) |
-| Zona 4 (50-70km) | 45€ | 67,50€ (+50%) |
-| Zona 5 (70-90km) | 55€ | 82,50€ (+50%) |
+| Período | Preço |
+|---------|-------|
+| **Dias úteis, 09:00–18:00** | 30€ |
+| **Noite, fim de semana e feriado** | 50€ |
+
+Valores TTC, IVA incluído.
 
 ## [Secção removida — testemunhos/exemplos inventados proibidos por R11]
 
 **Exemplo 1: Sem corrente (Terça 22h, Bragança)**
-- Deslocação Zona 1 noturna: 22,50€
-- Diagnóstico + arranjo (1h): 105€
+- Deslocação noturna: 50€
+- Diagnóstico + arranjo (1h): 100€
 - Material (disjuntor): 25€
-- **TOTAL: 152,50€**
+- **TOTAL: 175€**
 
 **Exemplo 2: Curto-circuito (Domingo 15h, Mirandela)**
-- Deslocação Zona 3: 35€
+- Deslocação de fim de semana: 50€
 - Arranjo (1.5h): 150€
 - Material: 30€
-- **TOTAL: 215€**
+- **TOTAL: 230€**
 
 **Exemplo 3: Cheiro queimado (Sábado 23h, Vinhais)**
-- Deslocação Zona 2 noturna: 37,50€
-- Urgência (2h): 270€
+- Deslocação noturna: 50€
+- Urgência (2h): 200€
 - Material: 45€
-- **TOTAL: 352,50€**
+- **TOTAL: 295€**
 
 ## 5 Situações de Urgência Real
 
@@ -287,10 +286,10 @@ Avaria elétrica no meio da noite? Sem corrente num domingo? Este guia completo 
 ### PASSO 3: Orçamento Estimado
 
 **Damos preço aproximado:**
-- Deslocação: 15-65€ (conforme zona)
-- Mão obra estimada: 70-sob orçamento
-- Material estimado: 20-50€
-- **Total estimado: 100-300€**
+- Deslocação: 30 € em dias úteis ou 50 € fora do horário útil
+- Mão de obra: 70 €/h ou 100 €/h fora do horário útil
+- Material: conforme o caso
+- **Total: orçamento por escrito antes da deslocação**
 
 **Você decide:** Aceita ou não
 

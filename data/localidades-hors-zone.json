@@ -1,0 +1,362 @@
+{
+  "lot": "EU zones 2026-12-01",
+  "source": "Nominatim + OSRM, audit 2026-12-01, base Macedo de Cavaleiros 41.5386,-6.9600 ; doctrine 20-BUSINESS-FACTS.json coverage (130 km, PT only)",
+  "doctrine": "concelhos non desservis : Amarante, Felgueiras, Trancoso, Aguiar da Beira, Fornos de Algodres, Castro Daire, Guarda, Moimenta da Beira",
+  "gsc90_clicks_pages_supprimees": 0,
+  "localities": [
+    {
+      "name": "Mancelos",
+      "fichier_concelho": "mondim-de-basto",
+      "concelho_reel": "Amarante",
+      "km_route": 127.9,
+      "page_supprimee": "eletricista-mancelos",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Fregim",
+      "fichier_concelho": "mondim-de-basto",
+      "concelho_reel": "Amarante",
+      "km_route": 121.9,
+      "page_supprimee": "eletricista-fregim",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Lufrei",
+      "fichier_concelho": "mondim-de-basto",
+      "concelho_reel": "Amarante",
+      "km_route": 117.9,
+      "page_supprimee": "eletricista-lufrei",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Freixo de Cima",
+      "fichier_concelho": "mondim-de-basto",
+      "concelho_reel": "Amarante",
+      "km_route": 127.6,
+      "page_supprimee": "eletricista-freixo-de-cima",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Freixo de Baixo",
+      "fichier_concelho": "mondim-de-basto",
+      "concelho_reel": "Amarante",
+      "km_route": 124.0,
+      "page_supprimee": "eletricista-freixo-de-baixo",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Borba de Godim",
+      "fichier_concelho": "mondim-de-basto",
+      "concelho_reel": "Felgueiras",
+      "km_route": 129.0,
+      "page_supprimee": "eletricista-borba-de-godim",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Gatão",
+      "fichier_concelho": "mondim-de-basto",
+      "concelho_reel": "Amarante",
+      "km_route": 120.9,
+      "page_supprimee": "eletricista-gatao",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Sanche",
+      "fichier_concelho": "mondim-de-basto",
+      "concelho_reel": "Amarante",
+      "km_route": 113.5,
+      "page_supprimee": "eletricista-sanche",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Vila Chã do Marão",
+      "fichier_concelho": "mondim-de-basto",
+      "concelho_reel": "Amarante",
+      "km_route": 121.2,
+      "page_supprimee": "eletricista-vila-cha-do-marao",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Chapa",
+      "fichier_concelho": "mondim-de-basto",
+      "concelho_reel": "Amarante",
+      "km_route": 127.8,
+      "page_supprimee": "eletricista-chapa",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Fridão",
+      "fichier_concelho": "mondim-de-basto",
+      "concelho_reel": "Amarante",
+      "km_route": 124.7,
+      "page_supprimee": "eletricista-fridao",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Olo",
+      "fichier_concelho": "mondim-de-basto",
+      "concelho_reel": "Amarante",
+      "km_route": 124.5,
+      "page_supprimee": "eletricista-olo",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Canadelo",
+      "fichier_concelho": "mondim-de-basto",
+      "concelho_reel": "Amarante",
+      "km_route": 120.7,
+      "page_supprimee": "eletricista-canadelo",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Salvador do Monte",
+      "fichier_concelho": "mesao-frio",
+      "concelho_reel": "Amarante",
+      "km_route": 118.0,
+      "page_supprimee": "eletricista-salvador-do-monte",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Padronelo",
+      "fichier_concelho": "mesao-frio",
+      "concelho_reel": "Amarante",
+      "km_route": 114.0,
+      "page_supprimee": "eletricista-padronelo",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Jazente",
+      "fichier_concelho": "mesao-frio",
+      "concelho_reel": "Amarante",
+      "km_route": 116.0,
+      "page_supprimee": "eletricista-jazente",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Carvalho de Rei",
+      "fichier_concelho": "mesao-frio",
+      "concelho_reel": "Amarante",
+      "km_route": 122.0,
+      "page_supprimee": "eletricista-carvalho-de-rei",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Folhada",
+      "fichier_concelho": "mesao-frio",
+      "concelho_reel": "Amarante",
+      "km_route": 117.0,
+      "page_supprimee": "eletricista-folhada",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Carnicães",
+      "fichier_concelho": "sernancelhe",
+      "concelho_reel": "Trancoso",
+      "km_route": 95.0,
+      "page_supprimee": "eletricista-carnicaes",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Freches",
+      "fichier_concelho": "sernancelhe",
+      "concelho_reel": "Trancoso",
+      "km_route": 100.0,
+      "page_supprimee": "eletricista-freches",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Vale do Seixo",
+      "fichier_concelho": "sernancelhe",
+      "concelho_reel": "Trancoso",
+      "km_route": 100.0,
+      "page_supprimee": "eletricista-vale-do-seixo",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Cogula",
+      "fichier_concelho": "sernancelhe",
+      "concelho_reel": "Trancoso",
+      "km_route": 96.0,
+      "page_supprimee": "eletricista-cogula",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Tamanhos",
+      "fichier_concelho": "sernancelhe",
+      "concelho_reel": "Trancoso",
+      "km_route": 107.4,
+      "page_supprimee": "eletricista-tamanhos",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Ribeira do Freixo",
+      "fichier_concelho": "sernancelhe",
+      "concelho_reel": "Trancoso",
+      "km_route": 105.0,
+      "page_supprimee": "eletricista-ribeira-do-freixo",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Moreira de Rei",
+      "fichier_concelho": "sernancelhe",
+      "concelho_reel": "Trancoso",
+      "km_route": 101.1,
+      "page_supprimee": "eletricista-moreira-de-rei",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Castaíde",
+      "fichier_concelho": "sernancelhe",
+      "concelho_reel": "Trancoso",
+      "km_route": 105.0,
+      "page_supprimee": "eletricista-castaide",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Rio de Mel",
+      "fichier_concelho": "sernancelhe",
+      "concelho_reel": "Trancoso",
+      "km_route": 110.0,
+      "page_supprimee": "eletricista-rio-de-mel",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Terrenho",
+      "fichier_concelho": "sernancelhe",
+      "concelho_reel": "Trancoso",
+      "km_route": 112.0,
+      "page_supprimee": "eletricista-terrenho",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Torre do Terrenho",
+      "fichier_concelho": "sernancelhe",
+      "concelho_reel": "Trancoso",
+      "km_route": 116.0,
+      "page_supprimee": "eletricista-torre-do-terrenho",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Valdujo",
+      "fichier_concelho": "sernancelhe",
+      "concelho_reel": "Trancoso",
+      "km_route": 99.8,
+      "page_supprimee": "eletricista-valdujo",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Pena Verde",
+      "fichier_concelho": "sernancelhe",
+      "concelho_reel": "Aguiar da Beira",
+      "km_route": 125.0,
+      "page_supprimee": "eletricista-pena-verde",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Eirado",
+      "fichier_concelho": "sernancelhe",
+      "concelho_reel": "Aguiar da Beira",
+      "km_route": 128.0,
+      "page_supprimee": "eletricista-eirado",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Queiriz",
+      "fichier_concelho": "sernancelhe",
+      "concelho_reel": "Fornos de Algodres",
+      "km_route": 119.0,
+      "page_supprimee": "eletricista-queiriz",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Casal do Monte",
+      "fichier_concelho": "sernancelhe",
+      "concelho_reel": "Fornos de Algodres",
+      "km_route": 120.0,
+      "page_supprimee": "eletricista-casal-do-monte",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Baldos",
+      "fichier_concelho": "sernancelhe",
+      "concelho_reel": "Moimenta da Beira",
+      "km_route": 126.3,
+      "page_supprimee": "eletricista-baldos",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Vila Garcia",
+      "fichier_concelho": "sernancelhe",
+      "concelho_reel": "Guarda",
+      "km_route": 143.8,
+      "page_supprimee": "eletricista-vila-garcia",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Monteiras",
+      "fichier_concelho": "lamego",
+      "concelho_reel": "Castro Daire",
+      "km_route": 124.0,
+      "page_supprimee": "eletricista-monteiras",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Colo de Pito",
+      "fichier_concelho": "lamego",
+      "concelho_reel": "Castro Daire",
+      "km_route": 128.0,
+      "page_supprimee": "eletricista-colo-de-pito",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Mezio",
+      "fichier_concelho": "lamego",
+      "concelho_reel": "Castro Daire",
+      "km_route": 125.0,
+      "page_supprimee": "eletricista-mezio",
+      "statut": "410 hors zone"
+    },
+    {
+      "name": "Aguiar da Beira",
+      "fichier_concelho": "sernancelhe",
+      "concelho_reel": "Aguiar da Beira",
+      "km_route": 10.1,
+      "page_supprimee": "eletricista-aguiar-da-beira",
+      "statut": "410 hors zone"
+    }
+  ],
+  "concelho_pages_supprimees": [
+    {
+      "concelho_reel": "amarante",
+      "page_supprimee": "eletricista-amarante",
+      "statut": "410 hors zone"
+    },
+    {
+      "concelho_reel": "amarante",
+      "page_supprimee": "eletricista-urgente-amarante",
+      "statut": "410 hors zone"
+    },
+    {
+      "concelho_reel": "felgueiras",
+      "page_supprimee": "eletricista-felgueiras",
+      "statut": "410 hors zone"
+    },
+    {
+      "concelho_reel": "aguiar-da-beira",
+      "page_supprimee": "eletricista-aguiar-da-beira",
+      "statut": "410 hors zone"
+    }
+  ],
+  "variantes_service_amarante_conservees": {
+    "pages": [
+      "eletricista-avaria-eletrica-amarante",
+      "eletricista-quadro-eletrico-amarante",
+      "eletricista-fuga-corrente-amarante",
+      "eletricista-iluminacao-led-amarante",
+      "eletricista-iluminacao-exterior-amarante",
+      "eletricista-certificacao-eletrica-amarante",
+      "eletricista-tomada-interruptor-amarante"
+    ],
+    "raison": "lot anti-cannibalisation ENR/EU (518 pages service-commune) : suppression suspendue au GO Filipe ; GSC 90 j = 0 clic"
+  }
+}
