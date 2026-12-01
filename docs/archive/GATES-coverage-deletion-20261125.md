@@ -1,9 +1,9 @@
 # GATES.md — EU : conformité périmètre + canoniques (2026-12-01)
 
 BASE: 3d60dabfee7c8757b07d1384a8ca4ee796f6453f
-HEAD: a-remplir-apres-commit
-FILES_SHA256: a-remplir-apres-commit
-POPULATION: 2323
+HEAD: 6d3be1b05f54e8db6936d04743f86402b0767d16
+FILES_SHA256: 2d47d4de0a96d4759f3275c2a6c9cfb87cf31109c264bdea5ef4efcc3b405a17
+POPULATION: 2429
 BRANCH: fix/eu-menage-conformite-20261201
 
 ## Objectif mesurable (1 ligne)
