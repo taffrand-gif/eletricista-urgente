@@ -1,8 +1,8 @@
 # GATES.md — EU : purge des pages hors zone (concelhos non desservis) 2026-12-01
-BASE: 31fa0bbea
-HEAD: a-remplir
-FILES_SHA256: a-remplir
-POPULATION: 0
+BASE: 31fa0bbeabd8605106fdd82a824ac8e2fe9bd95d
+HEAD: 0488923fbc6374cdec4e2bd56bcc842922de3aec
+FILES_SHA256: a67b8f8830beec6af5fce2883cffa03e221e042224415684edb8ab195739c274
+POPULATION: 2085
 BRANCH: fix/eu-zones-20261201
 
 ## Objectif mesurable (1 ligne)
