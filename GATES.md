@@ -1,6 +1,6 @@
 # GATES.md — EU : zones v2 (44 concelhos) + freguesias 2026-12-01
 BASE: 31fa0bbeabd8605106fdd82a824ac8e2fe9bd95d
-HEAD: bf6dfcf3f291544cf928cef566c2d68ebb1e77d3
+HEAD: ccab4916284c06a06dc7bfd9c1ebe2774b9a6932
 FILES_SHA256: 4ead34181a3c118248be1aabd2e2c8866f349de8bdf42997f96964577d9384ca
 POPULATION: 2394
 BRANCH: fix/eu-zones-20261201-v2

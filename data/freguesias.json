@@ -3,7 +3,8 @@
   {
    "name": "Amendoeira",
    "slug": "amendoeira",
-   "url": "/villages/macedo-de-cavaleiros-amendoeira"
+   "url": "/villages/macedo-de-cavaleiros-amendoeira",
+   "created": true
   },
   {
    "name": "Arcas",
@@ -13,7 +14,8 @@
   {
    "name": "Carrapatas",
    "slug": "carrapatas",
-   "url": "/villages/macedo-de-cavaleiros-carrapatas"
+   "url": "/villages/macedo-de-cavaleiros-carrapatas",
+   "created": true
   },
   {
    "name": "Chacim",
@@ -23,12 +25,14 @@
   {
    "name": "Cortiços",
    "slug": "corticos",
-   "url": "/villages/macedo-de-cavaleiros-corticos"
+   "url": "/villages/macedo-de-cavaleiros-corticos",
+   "created": true
   },
   {
    "name": "Corujas",
    "slug": "corujas",
-   "url": "/villages/macedo-de-cavaleiros-corujas"
+   "url": "/villages/macedo-de-cavaleiros-corujas",
+   "created": true
   },
   {
    "name": "Ferreira",
@@ -38,12 +42,14 @@
   {
    "name": "Grijó",
    "slug": "grijo",
-   "url": "/villages/macedo-de-cavaleiros-grijo"
+   "url": "/villages/macedo-de-cavaleiros-grijo",
+   "created": true
   },
   {
    "name": "Lagoa",
    "slug": "lagoa",
-   "url": "/villages/macedo-de-cavaleiros-lagoa"
+   "url": "/villages/macedo-de-cavaleiros-lagoa",
+   "created": true
   },
   {
    "name": "Lamalonga",
@@ -53,7 +59,8 @@
   {
    "name": "Lamas",
    "slug": "lamas",
-   "url": "/villages/macedo-de-cavaleiros-lamas"
+   "url": "/villages/macedo-de-cavaleiros-lamas",
+   "created": true
   },
   {
    "name": "Lombo",
@@ -73,7 +80,8 @@
   {
    "name": "Olmos",
    "slug": "olmos",
-   "url": "/villages/macedo-de-cavaleiros-olmos"
+   "url": "/villages/macedo-de-cavaleiros-olmos",
+   "created": true
   },
   {
    "name": "Peredo",
@@ -83,62 +91,74 @@
   {
    "name": "Salselas",
    "slug": "salselas",
-   "url": "/villages/macedo-de-cavaleiros-salselas"
+   "url": "/villages/macedo-de-cavaleiros-salselas",
+   "created": true
   },
   {
    "name": "Sezulfe",
    "slug": "sezulfe",
-   "url": "/villages/macedo-de-cavaleiros-sezulfe"
+   "url": "/villages/macedo-de-cavaleiros-sezulfe",
+   "created": true
   },
   {
    "name": "Talhas",
    "slug": "talhas",
-   "url": "/villages/macedo-de-cavaleiros-talhas"
+   "url": "/villages/macedo-de-cavaleiros-talhas",
+   "created": true
   },
   {
    "name": "União das freguesias de Ala e Vilarinho do Monte",
    "slug": "uniao-das-freguesias-de-ala-e-vilarinho-do-monte",
-   "url": "/villages/macedo-de-cavaleiros-uniao-das-freguesias-de-ala-e-vilarinho-do-monte"
+   "url": "/villages/macedo-de-cavaleiros-uniao-das-freguesias-de-ala-e-vilarinho-do-monte",
+   "created": true
   },
   {
    "name": "União das freguesias de Bornes e Burga",
    "slug": "uniao-das-freguesias-de-bornes-e-burga",
-   "url": "/villages/macedo-de-cavaleiros-uniao-das-freguesias-de-bornes-e-burga"
+   "url": "/villages/macedo-de-cavaleiros-uniao-das-freguesias-de-bornes-e-burga",
+   "created": true
   },
   {
    "name": "União das freguesias de Castelãos e Vilar do Monte",
    "slug": "uniao-das-freguesias-de-castelaos-e-vilar-do-monte",
-   "url": "/villages/macedo-de-cavaleiros-uniao-das-freguesias-de-castelaos-e-vilar-do-monte"
+   "url": "/villages/macedo-de-cavaleiros-uniao-das-freguesias-de-castelaos-e-vilar-do-monte",
+   "created": true
   },
   {
    "name": "União das freguesias de Espadanedo, Edroso, Murçós e Soutelo Mourisco",
    "slug": "uniao-das-freguesias-de-espadanedo-edroso-murcos-e-soutelo-mourisco",
-   "url": "/villages/macedo-de-cavaleiros-uniao-das-freguesias-de-espadanedo-edroso-murcos-e-soutelo-mourisco"
+   "url": "/villages/macedo-de-cavaleiros-uniao-das-freguesias-de-espadanedo-edroso-murcos-e-soutelo-mourisco",
+   "created": true
   },
   {
    "name": "União das freguesias de Podence e Santa Combinha",
    "slug": "uniao-das-freguesias-de-podence-e-santa-combinha",
-   "url": "/villages/macedo-de-cavaleiros-uniao-das-freguesias-de-podence-e-santa-combinha"
+   "url": "/villages/macedo-de-cavaleiros-uniao-das-freguesias-de-podence-e-santa-combinha",
+   "created": true
   },
   {
    "name": "União das freguesias de Talhinhas e Bagueixe",
    "slug": "uniao-das-freguesias-de-talhinhas-e-bagueixe",
-   "url": "/villages/macedo-de-cavaleiros-uniao-das-freguesias-de-talhinhas-e-bagueixe"
+   "url": "/villages/macedo-de-cavaleiros-uniao-das-freguesias-de-talhinhas-e-bagueixe",
+   "created": true
   },
   {
    "name": "Vale Benfeito",
    "slug": "vale-benfeito",
-   "url": "/villages/macedo-de-cavaleiros-vale-benfeito"
+   "url": "/villages/macedo-de-cavaleiros-vale-benfeito",
+   "created": true
   },
   {
    "name": "Vale da Porca",
    "slug": "vale-da-porca",
-   "url": "/villages/macedo-de-cavaleiros-vale-da-porca"
+   "url": "/villages/macedo-de-cavaleiros-vale-da-porca",
+   "created": true
   },
   {
    "name": "Vale de Prados",
    "slug": "vale-de-prados",
-   "url": "/villages/macedo-de-cavaleiros-vale-de-prados"
+   "url": "/villages/macedo-de-cavaleiros-vale-de-prados",
+   "created": true
   },
   {
    "name": "Vilarinho de Agrochão",
@@ -160,7 +180,8 @@
   {
    "name": "Abreiro",
    "slug": "abreiro",
-   "url": "/villages/mirandela-abreiro"
+   "url": "/villages/mirandela-abreiro",
+   "created": true
   },
   {
    "name": "Aguieiras",
@@ -230,7 +251,8 @@
   {
    "name": "Múrias",
    "slug": "murias",
-   "url": "/villages/mirandela-murias"
+   "url": "/villages/mirandela-murias",
+   "created": true
   },
   {
    "name": "Passos",
@@ -260,27 +282,32 @@
   {
    "name": "União das freguesias de Avantos e Romeu",
    "slug": "uniao-das-freguesias-de-avantos-e-romeu",
-   "url": "/villages/mirandela-uniao-das-freguesias-de-avantos-e-romeu"
+   "url": "/villages/mirandela-uniao-das-freguesias-de-avantos-e-romeu",
+   "created": true
   },
   {
    "name": "União das freguesias de Avidagos, Navalho e Pereira",
    "slug": "uniao-das-freguesias-de-avidagos-navalho-e-pereira",
-   "url": "/villages/mirandela-uniao-das-freguesias-de-avidagos-navalho-e-pereira"
+   "url": "/villages/mirandela-uniao-das-freguesias-de-avidagos-navalho-e-pereira",
+   "created": true
   },
   {
    "name": "União das freguesias de Barcel, Marmelos e Valverde da Gestosa",
    "slug": "uniao-das-freguesias-de-barcel-marmelos-e-valverde-da-gestosa",
-   "url": "/villages/mirandela-uniao-das-freguesias-de-barcel-marmelos-e-valverde-da-gestosa"
+   "url": "/villages/mirandela-uniao-das-freguesias-de-barcel-marmelos-e-valverde-da-gestosa",
+   "created": true
   },
   {
    "name": "União das freguesias de Franco e Vila Boa",
    "slug": "uniao-das-freguesias-de-franco-e-vila-boa",
-   "url": "/villages/mirandela-uniao-das-freguesias-de-franco-e-vila-boa"
+   "url": "/villages/mirandela-uniao-das-freguesias-de-franco-e-vila-boa",
+   "created": true
   },
   {
    "name": "União das freguesias de Freixeda e Vila Verde",
    "slug": "uniao-das-freguesias-de-freixeda-e-vila-verde",
-   "url": "/villages/mirandela-uniao-das-freguesias-de-freixeda-e-vila-verde"
+   "url": "/villages/mirandela-uniao-das-freguesias-de-freixeda-e-vila-verde",
+   "created": true
   },
   {
    "name": "Vale de Asnes",
@@ -322,32 +349,38 @@
   {
    "name": "União das freguesias de Agrobom, Saldonha e Vale Pereiro",
    "slug": "uniao-das-freguesias-de-agrobom-saldonha-e-vale-pereiro",
-   "url": "/villages/alfandega-da-fe-uniao-das-freguesias-de-agrobom-saldonha-e-vale-pereiro"
+   "url": "/villages/alfandega-da-fe-uniao-das-freguesias-de-agrobom-saldonha-e-vale-pereiro",
+   "created": true
   },
   {
    "name": "União das freguesias de Eucisia, Gouveia e Valverde",
    "slug": "uniao-das-freguesias-de-eucisia-gouveia-e-valverde",
-   "url": "/villages/alfandega-da-fe-uniao-das-freguesias-de-eucisia-gouveia-e-valverde"
+   "url": "/villages/alfandega-da-fe-uniao-das-freguesias-de-eucisia-gouveia-e-valverde",
+   "created": true
   },
   {
    "name": "União das freguesias de Ferradosa e Sendim da Serra",
    "slug": "uniao-das-freguesias-de-ferradosa-e-sendim-da-serra",
-   "url": "/villages/alfandega-da-fe-uniao-das-freguesias-de-ferradosa-e-sendim-da-serra"
+   "url": "/villages/alfandega-da-fe-uniao-das-freguesias-de-ferradosa-e-sendim-da-serra",
+   "created": true
   },
   {
    "name": "União das freguesias de Gebelim e Soeima",
    "slug": "uniao-das-freguesias-de-gebelim-e-soeima",
-   "url": "/villages/alfandega-da-fe-uniao-das-freguesias-de-gebelim-e-soeima"
+   "url": "/villages/alfandega-da-fe-uniao-das-freguesias-de-gebelim-e-soeima",
+   "created": true
   },
   {
    "name": "União das freguesias de Parada e Sendim da Ribeira",
    "slug": "uniao-das-freguesias-de-parada-e-sendim-da-ribeira",
-   "url": "/villages/alfandega-da-fe-uniao-das-freguesias-de-parada-e-sendim-da-ribeira"
+   "url": "/villages/alfandega-da-fe-uniao-das-freguesias-de-parada-e-sendim-da-ribeira",
+   "created": true
   },
   {
    "name": "União das freguesias de Pombal e Vales",
    "slug": "uniao-das-freguesias-de-pombal-e-vales",
-   "url": "/villages/alfandega-da-fe-uniao-das-freguesias-de-pombal-e-vales"
+   "url": "/villages/alfandega-da-fe-uniao-das-freguesias-de-pombal-e-vales",
+   "created": true
   },
   {
    "name": "Vilar Chão",
@@ -362,7 +395,8 @@
   {
    "name": "Vilares de Vilariça",
    "slug": "vilares-de-vilarica",
-   "url": "/villages/alfandega-da-fe-vilares-de-vilarica"
+   "url": "/villages/alfandega-da-fe-vilares-de-vilarica",
+   "created": true
   }
  ],
  "vila-flor": [
@@ -384,7 +418,8 @@
   {
    "name": "Sampaio",
    "slug": "sampaio",
-   "url": "/villages/vila-flor-sampaio"
+   "url": "/villages/vila-flor-sampaio",
+   "created": true
   },
   {
    "name": "Samões",
@@ -409,27 +444,32 @@
   {
    "name": "União das freguesias de Assares e Lodões",
    "slug": "uniao-das-freguesias-de-assares-e-lodoes",
-   "url": "/villages/vila-flor-uniao-das-freguesias-de-assares-e-lodoes"
+   "url": "/villages/vila-flor-uniao-das-freguesias-de-assares-e-lodoes",
+   "created": true
   },
   {
    "name": "União das freguesias de Candoso e Carvalho de Egas",
    "slug": "uniao-das-freguesias-de-candoso-e-carvalho-de-egas",
-   "url": "/villages/vila-flor-uniao-das-freguesias-de-candoso-e-carvalho-de-egas"
+   "url": "/villages/vila-flor-uniao-das-freguesias-de-candoso-e-carvalho-de-egas",
+   "created": true
   },
   {
    "name": "União das freguesias de Valtorno e Mourão",
    "slug": "uniao-das-freguesias-de-valtorno-e-mourao",
-   "url": "/villages/vila-flor-uniao-das-freguesias-de-valtorno-e-mourao"
+   "url": "/villages/vila-flor-uniao-das-freguesias-de-valtorno-e-mourao",
+   "created": true
   },
   {
    "name": "União das freguesias de Vila Flor e Nabo",
    "slug": "uniao-das-freguesias-de-vila-flor-e-nabo",
-   "url": "/villages/vila-flor-uniao-das-freguesias-de-vila-flor-e-nabo"
+   "url": "/villages/vila-flor-uniao-das-freguesias-de-vila-flor-e-nabo",
+   "created": true
   },
   {
    "name": "União das freguesias de Vilas Boas e Vilarinho das Azenhas",
    "slug": "uniao-das-freguesias-de-vilas-boas-e-vilarinho-das-azenhas",
-   "url": "/villages/vila-flor-uniao-das-freguesias-de-vilas-boas-e-vilarinho-das-azenhas"
+   "url": "/villages/vila-flor-uniao-das-freguesias-de-vilas-boas-e-vilarinho-das-azenhas",
+   "created": true
   },
   {
    "name": "Vale Frechoso",
@@ -591,42 +631,50 @@
   {
    "name": "União das freguesias de Aveleda e Rio de Onor",
    "slug": "uniao-das-freguesias-de-aveleda-e-rio-de-onor",
-   "url": "/villages/braganca-uniao-das-freguesias-de-aveleda-e-rio-de-onor"
+   "url": "/villages/braganca-uniao-das-freguesias-de-aveleda-e-rio-de-onor",
+   "created": true
   },
   {
    "name": "União das freguesias de Castrelos e Carrazedo",
    "slug": "uniao-das-freguesias-de-castrelos-e-carrazedo",
-   "url": "/villages/braganca-uniao-das-freguesias-de-castrelos-e-carrazedo"
+   "url": "/villages/braganca-uniao-das-freguesias-de-castrelos-e-carrazedo",
+   "created": true
   },
   {
    "name": "União das freguesias de Izeda, Calvelhe e Paradinha Nova",
    "slug": "uniao-das-freguesias-de-izeda-calvelhe-e-paradinha-nova",
-   "url": "/villages/braganca-uniao-das-freguesias-de-izeda-calvelhe-e-paradinha-nova"
+   "url": "/villages/braganca-uniao-das-freguesias-de-izeda-calvelhe-e-paradinha-nova",
+   "created": true
   },
   {
    "name": "União das freguesias de Parada e Faílde",
    "slug": "uniao-das-freguesias-de-parada-e-failde",
-   "url": "/villages/braganca-uniao-das-freguesias-de-parada-e-failde"
+   "url": "/villages/braganca-uniao-das-freguesias-de-parada-e-failde",
+   "created": true
   },
   {
    "name": "União das freguesias de Rebordainhos e Pombares",
    "slug": "uniao-das-freguesias-de-rebordainhos-e-pombares",
-   "url": "/villages/braganca-uniao-das-freguesias-de-rebordainhos-e-pombares"
+   "url": "/villages/braganca-uniao-das-freguesias-de-rebordainhos-e-pombares",
+   "created": true
   },
   {
    "name": "União das freguesias de Rio Frio e Milhão",
    "slug": "uniao-das-freguesias-de-rio-frio-e-milhao",
-   "url": "/villages/braganca-uniao-das-freguesias-de-rio-frio-e-milhao"
+   "url": "/villages/braganca-uniao-das-freguesias-de-rio-frio-e-milhao",
+   "created": true
   },
   {
    "name": "União das freguesias de São Julião de Palácios e Deilão",
    "slug": "uniao-das-freguesias-de-sao-juliao-de-palacios-e-deilao",
-   "url": "/villages/braganca-uniao-das-freguesias-de-sao-juliao-de-palacios-e-deilao"
+   "url": "/villages/braganca-uniao-das-freguesias-de-sao-juliao-de-palacios-e-deilao",
+   "created": true
   },
   {
    "name": "União das freguesias de Sé, Santa Maria e Meixedo",
    "slug": "uniao-das-freguesias-de-se-santa-maria-e-meixedo",
-   "url": "/villages/braganca-uniao-das-freguesias-de-se-santa-maria-e-meixedo"
+   "url": "/villages/braganca-uniao-das-freguesias-de-se-santa-maria-e-meixedo",
+   "created": true
   },
   {
    "name": "Zoio",
@@ -643,22 +691,26 @@
   {
    "name": "Fonte Longa",
    "slug": "fonte-longa",
-   "url": "/villages/carrazeda-de-ansiaes-fonte-longa"
+   "url": "/villages/carrazeda-de-ansiaes-fonte-longa",
+   "created": true
   },
   {
    "name": "Linhares",
    "slug": "linhares",
-   "url": "/villages/carrazeda-de-ansiaes-linhares"
+   "url": "/villages/carrazeda-de-ansiaes-linhares",
+   "created": true
   },
   {
    "name": "Marzagão",
    "slug": "marzagao",
-   "url": "/villages/carrazeda-de-ansiaes-marzagao"
+   "url": "/villages/carrazeda-de-ansiaes-marzagao",
+   "created": true
   },
   {
    "name": "Parambos",
    "slug": "parambos",
-   "url": "/villages/carrazeda-de-ansiaes-parambos"
+   "url": "/villages/carrazeda-de-ansiaes-parambos",
+   "created": true
   },
   {
    "name": "Pereiros",
@@ -668,7 +720,8 @@
   {
    "name": "Pinhal do Norte",
    "slug": "pinhal-do-norte",
-   "url": "/villages/carrazeda-de-ansiaes-pinhal-do-norte"
+   "url": "/villages/carrazeda-de-ansiaes-pinhal-do-norte",
+   "created": true
   },
   {
    "name": "Pombal",
@@ -678,32 +731,38 @@
   {
    "name": "Seixo de Ansiães",
    "slug": "seixo-de-ansiaes",
-   "url": "/villages/carrazeda-de-ansiaes-seixo-de-ansiaes"
+   "url": "/villages/carrazeda-de-ansiaes-seixo-de-ansiaes",
+   "created": true
   },
   {
    "name": "União das freguesias de Amedo e Zedes",
    "slug": "uniao-das-freguesias-de-amedo-e-zedes",
-   "url": "/villages/carrazeda-de-ansiaes-uniao-das-freguesias-de-amedo-e-zedes"
+   "url": "/villages/carrazeda-de-ansiaes-uniao-das-freguesias-de-amedo-e-zedes",
+   "created": true
   },
   {
    "name": "União das freguesias de Belver e Mogo de Malta",
    "slug": "uniao-das-freguesias-de-belver-e-mogo-de-malta",
-   "url": "/villages/carrazeda-de-ansiaes-uniao-das-freguesias-de-belver-e-mogo-de-malta"
+   "url": "/villages/carrazeda-de-ansiaes-uniao-das-freguesias-de-belver-e-mogo-de-malta",
+   "created": true
   },
   {
    "name": "União das freguesias de Castanheiro do Norte e Ribalonga",
    "slug": "uniao-das-freguesias-de-castanheiro-do-norte-e-ribalonga",
-   "url": "/villages/carrazeda-de-ansiaes-uniao-das-freguesias-de-castanheiro-do-norte-e-ribalonga"
+   "url": "/villages/carrazeda-de-ansiaes-uniao-das-freguesias-de-castanheiro-do-norte-e-ribalonga",
+   "created": true
   },
   {
    "name": "União das freguesias de Lavandeira, Beira Grande e Selores",
    "slug": "uniao-das-freguesias-de-lavandeira-beira-grande-e-selores",
-   "url": "/villages/carrazeda-de-ansiaes-uniao-das-freguesias-de-lavandeira-beira-grande-e-selores"
+   "url": "/villages/carrazeda-de-ansiaes-uniao-das-freguesias-de-lavandeira-beira-grande-e-selores",
+   "created": true
   },
   {
    "name": "Vilarinho da Castanheira",
    "slug": "vilarinho-da-castanheira",
-   "url": "/villages/carrazeda-de-ansiaes-vilarinho-da-castanheira"
+   "url": "/villages/carrazeda-de-ansiaes-vilarinho-da-castanheira",
+   "created": true
   }
  ],
  "valpacos": [
@@ -725,7 +784,8 @@
   {
    "name": "Carrazedo de Montenegro e Curros",
    "slug": "carrazedo-de-montenegro-e-curros",
-   "url": "/villages/valpacos-carrazedo-de-montenegro-e-curros"
+   "url": "/villages/valpacos-carrazedo-de-montenegro-e-curros",
+   "created": true
   },
   {
    "name": "Ervões",
@@ -750,12 +810,14 @@
   {
    "name": "Fiães e Nozelos",
    "slug": "fiaes-e-nozelos",
-   "url": "/villages/valpacos-fiaes-e-nozelos"
+   "url": "/villages/valpacos-fiaes-e-nozelos",
+   "created": true
   },
   {
    "name": "Padrela e Tazem",
    "slug": "padrela-e-tazem",
-   "url": "/villages/valpacos-padrela-e-tazem"
+   "url": "/villages/valpacos-padrela-e-tazem",
+   "created": true
   },
   {
    "name": "Possacos",
@@ -790,7 +852,8 @@
   {
    "name": "Sonim e Barreiros",
    "slug": "sonim-e-barreiros",
-   "url": "/villages/valpacos-sonim-e-barreiros"
+   "url": "/villages/valpacos-sonim-e-barreiros",
+   "created": true
   },
   {
    "name": "São João da Corveira",
@@ -805,7 +868,8 @@
   {
    "name": "Tinhela e Alvarelhos",
    "slug": "tinhela-e-alvarelhos",
-   "url": "/villages/valpacos-tinhela-e-alvarelhos"
+   "url": "/villages/valpacos-tinhela-e-alvarelhos",
+   "created": true
   },
   {
    "name": "Vales",
@@ -815,7 +879,8 @@
   {
    "name": "Valpaços e Sanfins",
    "slug": "valpacos-e-sanfins",
-   "url": "/villages/valpacos-valpacos-e-sanfins"
+   "url": "/villages/valpacos-valpacos-e-sanfins",
+   "created": true
   },
   {
    "name": "Vassal",
@@ -835,7 +900,8 @@
   {
    "name": "Água Revés e Crasto",
    "slug": "agua-reves-e-crasto",
-   "url": "/villages/valpacos-agua-reves-e-crasto"
+   "url": "/villages/valpacos-agua-reves-e-crasto",
+   "created": true
   }
  ],
  "mogadouro": [
@@ -887,7 +953,8 @@
   {
    "name": "Peredo da Bemposta",
    "slug": "peredo-da-bemposta",
-   "url": "/villages/mogadouro-peredo-da-bemposta"
+   "url": "/villages/mogadouro-peredo-da-bemposta",
+   "created": true
   },
   {
    "name": "Saldanha",
@@ -902,7 +969,8 @@
   {
    "name": "Travanca",
    "slug": "travanca",
-   "url": "/villages/mogadouro-travanca"
+   "url": "/villages/mogadouro-travanca",
+   "created": true
   },
   {
    "name": "Tó",
@@ -912,27 +980,32 @@
   {
    "name": "União das freguesias de Brunhozinho, Castanheira e Sanhoane",
    "slug": "uniao-das-freguesias-de-brunhozinho-castanheira-e-sanhoane",
-   "url": "/villages/mogadouro-uniao-das-freguesias-de-brunhozinho-castanheira-e-sanhoane"
+   "url": "/villages/mogadouro-uniao-das-freguesias-de-brunhozinho-castanheira-e-sanhoane",
+   "created": true
   },
   {
    "name": "União das freguesias de Mogadouro, Valverde, Vale de Porco e Vilar de Rei",
    "slug": "uniao-das-freguesias-de-mogadouro-valverde-vale-de-porco-e-vilar-de-rei",
-   "url": "/villages/mogadouro-uniao-das-freguesias-de-mogadouro-valverde-vale-de-porco-e-vilar-de-rei"
+   "url": "/villages/mogadouro-uniao-das-freguesias-de-mogadouro-valverde-vale-de-porco-e-vilar-de-rei",
+   "created": true
   },
   {
    "name": "União das freguesias de Remondes e Soutelo",
    "slug": "uniao-das-freguesias-de-remondes-e-soutelo",
-   "url": "/villages/mogadouro-uniao-das-freguesias-de-remondes-e-soutelo"
+   "url": "/villages/mogadouro-uniao-das-freguesias-de-remondes-e-soutelo",
+   "created": true
   },
   {
    "name": "União das freguesias de Vilarinho dos Galegos e Ventozelo",
    "slug": "uniao-das-freguesias-de-vilarinho-dos-galegos-e-ventozelo",
-   "url": "/villages/mogadouro-uniao-das-freguesias-de-vilarinho-dos-galegos-e-ventozelo"
+   "url": "/villages/mogadouro-uniao-das-freguesias-de-vilarinho-dos-galegos-e-ventozelo",
+   "created": true
   },
   {
    "name": "Urrós",
    "slug": "urros",
-   "url": "/villages/mogadouro-urros"
+   "url": "/villages/mogadouro-urros",
+   "created": true
   },
   {
    "name": "Vale da Madre",
@@ -979,7 +1052,8 @@
   {
    "name": "Paçó",
    "slug": "paco",
-   "url": "/villages/vinhais-paco"
+   "url": "/villages/vinhais-paco",
+   "created": true
   },
   {
    "name": "Penhas Juntas",
@@ -1004,42 +1078,50 @@
   {
    "name": "União das freguesias de Curopos e Vale de Janeiro",
    "slug": "uniao-das-freguesias-de-curopos-e-vale-de-janeiro",
-   "url": "/villages/vinhais-uniao-das-freguesias-de-curopos-e-vale-de-janeiro"
+   "url": "/villages/vinhais-uniao-das-freguesias-de-curopos-e-vale-de-janeiro",
+   "created": true
   },
   {
    "name": "União das freguesias de Moimenta e Montouto",
    "slug": "uniao-das-freguesias-de-moimenta-e-montouto",
-   "url": "/villages/vinhais-uniao-das-freguesias-de-moimenta-e-montouto"
+   "url": "/villages/vinhais-uniao-das-freguesias-de-moimenta-e-montouto",
+   "created": true
   },
   {
    "name": "União das freguesias de Nunes e Ousilhão",
    "slug": "uniao-das-freguesias-de-nunes-e-ousilhao",
-   "url": "/villages/vinhais-uniao-das-freguesias-de-nunes-e-ousilhao"
+   "url": "/villages/vinhais-uniao-das-freguesias-de-nunes-e-ousilhao",
+   "created": true
   },
   {
    "name": "União das freguesias de Quirás e Pinheiro Novo",
    "slug": "uniao-das-freguesias-de-quiras-e-pinheiro-novo",
-   "url": "/villages/vinhais-uniao-das-freguesias-de-quiras-e-pinheiro-novo"
+   "url": "/villages/vinhais-uniao-das-freguesias-de-quiras-e-pinheiro-novo",
+   "created": true
   },
   {
    "name": "União das freguesias de Sobreiro de Baixo e Alvaredos",
    "slug": "uniao-das-freguesias-de-sobreiro-de-baixo-e-alvaredos",
-   "url": "/villages/vinhais-uniao-das-freguesias-de-sobreiro-de-baixo-e-alvaredos"
+   "url": "/villages/vinhais-uniao-das-freguesias-de-sobreiro-de-baixo-e-alvaredos",
+   "created": true
   },
   {
    "name": "União das freguesias de Soeira, Fresulfe e Mofreita",
    "slug": "uniao-das-freguesias-de-soeira-fresulfe-e-mofreita",
-   "url": "/villages/vinhais-uniao-das-freguesias-de-soeira-fresulfe-e-mofreita"
+   "url": "/villages/vinhais-uniao-das-freguesias-de-soeira-fresulfe-e-mofreita",
+   "created": true
   },
   {
    "name": "União das freguesias de Travanca e Santa Cruz",
    "slug": "uniao-das-freguesias-de-travanca-e-santa-cruz",
-   "url": "/villages/vinhais-uniao-das-freguesias-de-travanca-e-santa-cruz"
+   "url": "/villages/vinhais-uniao-das-freguesias-de-travanca-e-santa-cruz",
+   "created": true
   },
   {
    "name": "União das freguesias de Vilar de Lomba e São Jomil",
    "slug": "uniao-das-freguesias-de-vilar-de-lomba-e-sao-jomil",
-   "url": "/villages/vinhais-uniao-das-freguesias-de-vilar-de-lomba-e-sao-jomil"
+   "url": "/villages/vinhais-uniao-das-freguesias-de-vilar-de-lomba-e-sao-jomil",
+   "created": true
   },
   {
    "name": "Vale das Fontes",
@@ -1081,7 +1163,8 @@
   {
    "name": "Candedo",
    "slug": "candedo",
-   "url": "/villages/murca-candedo"
+   "url": "/villages/murca-candedo",
+   "created": true
   },
   {
    "name": "Fiolhoso",
@@ -1101,12 +1184,14 @@
   {
    "name": "União das freguesias de Carva e Vilares",
    "slug": "uniao-das-freguesias-de-carva-e-vilares",
-   "url": "/villages/murca-uniao-das-freguesias-de-carva-e-vilares"
+   "url": "/villages/murca-uniao-das-freguesias-de-carva-e-vilares",
+   "created": true
   },
   {
    "name": "União das freguesias de Noura e Palheiros",
    "slug": "uniao-das-freguesias-de-noura-e-palheiros",
-   "url": "/villages/murca-uniao-das-freguesias-de-noura-e-palheiros"
+   "url": "/villages/murca-uniao-das-freguesias-de-noura-e-palheiros",
+   "created": true
   },
   {
    "name": "Valongo de Milhais",
@@ -1118,27 +1203,32 @@
   {
    "name": "Açoreira",
    "slug": "acoreira",
-   "url": "/villages/torre-de-moncorvo-acoreira"
+   "url": "/villages/torre-de-moncorvo-acoreira",
+   "created": true
   },
   {
    "name": "Cabeça Boa",
    "slug": "cabeca-boa",
-   "url": "/villages/torre-de-moncorvo-cabeca-boa"
+   "url": "/villages/torre-de-moncorvo-cabeca-boa",
+   "created": true
   },
   {
    "name": "Carviçais",
    "slug": "carvicais",
-   "url": "/villages/torre-de-moncorvo-carvicais"
+   "url": "/villages/torre-de-moncorvo-carvicais",
+   "created": true
   },
   {
    "name": "Castedo",
    "slug": "castedo",
-   "url": "/villages/torre-de-moncorvo-castedo"
+   "url": "/villages/torre-de-moncorvo-castedo",
+   "created": true
   },
   {
    "name": "Horta da Vilariça",
    "slug": "horta-da-vilarica",
-   "url": "/villages/torre-de-moncorvo-horta-da-vilarica"
+   "url": "/villages/torre-de-moncorvo-horta-da-vilarica",
+   "created": true
   },
   {
    "name": "Larinho",
@@ -1148,7 +1238,8 @@
   {
    "name": "Lousa",
    "slug": "lousa",
-   "url": "/villages/torre-de-moncorvo-lousa"
+   "url": "/villages/torre-de-moncorvo-lousa",
+   "created": true
   },
   {
    "name": "Mós",
@@ -1163,22 +1254,26 @@
   {
    "name": "União das freguesias de Adeganha e Cardanha",
    "slug": "uniao-das-freguesias-de-adeganha-e-cardanha",
-   "url": "/villages/torre-de-moncorvo-uniao-das-freguesias-de-adeganha-e-cardanha"
+   "url": "/villages/torre-de-moncorvo-uniao-das-freguesias-de-adeganha-e-cardanha",
+   "created": true
   },
   {
    "name": "União das freguesias de Felgar e Souto da Velha",
    "slug": "uniao-das-freguesias-de-felgar-e-souto-da-velha",
-   "url": "/villages/torre-de-moncorvo-uniao-das-freguesias-de-felgar-e-souto-da-velha"
+   "url": "/villages/torre-de-moncorvo-uniao-das-freguesias-de-felgar-e-souto-da-velha",
+   "created": true
   },
   {
    "name": "União das freguesias de Felgueiras e Maçores",
    "slug": "uniao-das-freguesias-de-felgueiras-e-macores",
-   "url": "/villages/torre-de-moncorvo-uniao-das-freguesias-de-felgueiras-e-macores"
+   "url": "/villages/torre-de-moncorvo-uniao-das-freguesias-de-felgueiras-e-macores",
+   "created": true
   },
   {
    "name": "União das freguesias de Urros e Peredo dos Castelhanos",
    "slug": "uniao-das-freguesias-de-urros-e-peredo-dos-castelhanos",
-   "url": "/villages/torre-de-moncorvo-uniao-das-freguesias-de-urros-e-peredo-dos-castelhanos"
+   "url": "/villages/torre-de-moncorvo-uniao-das-freguesias-de-urros-e-peredo-dos-castelhanos",
+   "created": true
   }
  ],
  "vimioso": [
@@ -1210,17 +1305,20 @@
   {
    "name": "União das freguesias de Algoso, Campo de Víboras e Uva",
    "slug": "uniao-das-freguesias-de-algoso-campo-de-viboras-e-uva",
-   "url": "/villages/vimioso-uniao-das-freguesias-de-algoso-campo-de-viboras-e-uva"
+   "url": "/villages/vimioso-uniao-das-freguesias-de-algoso-campo-de-viboras-e-uva",
+   "created": true
   },
   {
    "name": "União das freguesias de Caçarelhos e Angueira",
    "slug": "uniao-das-freguesias-de-cacarelhos-e-angueira",
-   "url": "/villages/vimioso-uniao-das-freguesias-de-cacarelhos-e-angueira"
+   "url": "/villages/vimioso-uniao-das-freguesias-de-cacarelhos-e-angueira",
+   "created": true
   },
   {
    "name": "União das freguesias de Vale de Frades e Avelanoso",
    "slug": "uniao-das-freguesias-de-vale-de-frades-e-avelanoso",
-   "url": "/villages/vimioso-uniao-das-freguesias-de-vale-de-frades-e-avelanoso"
+   "url": "/villages/vimioso-uniao-das-freguesias-de-vale-de-frades-e-avelanoso",
+   "created": true
   },
   {
    "name": "Vilar Seco",
@@ -1237,7 +1335,8 @@
   {
    "name": "Almendra",
    "slug": "almendra",
-   "url": "/villages/vila-nova-de-foz-coa-almendra"
+   "url": "/villages/vila-nova-de-foz-coa-almendra",
+   "created": true
   },
   {
    "name": "Castelo Melhor",
@@ -1247,17 +1346,20 @@
   {
    "name": "Cedovim",
    "slug": "cedovim",
-   "url": "/villages/vila-nova-de-foz-coa-cedovim"
+   "url": "/villages/vila-nova-de-foz-coa-cedovim",
+   "created": true
   },
   {
    "name": "Chãs",
    "slug": "chas",
-   "url": "/villages/vila-nova-de-foz-coa-chas"
+   "url": "/villages/vila-nova-de-foz-coa-chas",
+   "created": true
   },
   {
    "name": "Custóias",
    "slug": "custoias",
-   "url": "/villages/vila-nova-de-foz-coa-custoias"
+   "url": "/villages/vila-nova-de-foz-coa-custoias",
+   "created": true
   },
   {
    "name": "Freixo de Numão",
@@ -1267,7 +1369,8 @@
   {
    "name": "Horta",
    "slug": "horta",
-   "url": "/villages/vila-nova-de-foz-coa-horta"
+   "url": "/villages/vila-nova-de-foz-coa-horta",
+   "created": true
   },
   {
    "name": "Muxagata",
@@ -1277,22 +1380,26 @@
   {
    "name": "Numão",
    "slug": "numao",
-   "url": "/villages/vila-nova-de-foz-coa-numao"
+   "url": "/villages/vila-nova-de-foz-coa-numao",
+   "created": true
   },
   {
    "name": "Santa Comba",
    "slug": "santa-comba",
-   "url": "/villages/vila-nova-de-foz-coa-santa-comba"
+   "url": "/villages/vila-nova-de-foz-coa-santa-comba",
+   "created": true
   },
   {
    "name": "Sebadelhe",
    "slug": "sebadelhe",
-   "url": "/villages/vila-nova-de-foz-coa-sebadelhe"
+   "url": "/villages/vila-nova-de-foz-coa-sebadelhe",
+   "created": true
   },
   {
    "name": "Seixas",
    "slug": "seixas",
-   "url": "/villages/vila-nova-de-foz-coa-seixas"
+   "url": "/villages/vila-nova-de-foz-coa-seixas",
+   "created": true
   },
   {
    "name": "Touça",
@@ -1309,7 +1416,8 @@
   {
    "name": "Anelhe",
    "slug": "anelhe",
-   "url": "/villages/chaves-anelhe"
+   "url": "/villages/chaves-anelhe",
+   "created": true
   },
   {
    "name": "Bustelo",
@@ -1349,7 +1457,8 @@
   {
    "name": "Moreiras",
    "slug": "moreiras",
-   "url": "/villages/chaves-moreiras"
+   "url": "/villages/chaves-moreiras",
+   "created": true
   },
   {
    "name": "Nogueira da Montanha",
@@ -1359,7 +1468,8 @@
   {
    "name": "Oura",
    "slug": "oura",
-   "url": "/villages/chaves-oura"
+   "url": "/villages/chaves-oura",
+   "created": true
   },
   {
    "name": "Outeiro Seco",
@@ -1374,12 +1484,14 @@
   {
    "name": "Planalto de Monforte (União das freguesias de Oucidres e Bobadela)",
    "slug": "planalto-de-monforte-uniao-das-freguesias-de-oucidres-e-bobadela",
-   "url": "/villages/chaves-planalto-de-monforte-uniao-das-freguesias-de-oucidres-e-bobadela"
+   "url": "/villages/chaves-planalto-de-monforte-uniao-das-freguesias-de-oucidres-e-bobadela",
+   "created": true
   },
   {
    "name": "Redondelo",
    "slug": "redondelo",
-   "url": "/villages/chaves-redondelo"
+   "url": "/villages/chaves-redondelo",
+   "created": true
   },
   {
    "name": "Sanfins",
@@ -1394,7 +1506,8 @@
   {
    "name": "Santa Maria Maior",
    "slug": "santa-maria-maior",
-   "url": "/villages/chaves-santa-maria-maior"
+   "url": "/villages/chaves-santa-maria-maior",
+   "created": true
   },
   {
    "name": "Santo António de Monforte",
@@ -1424,37 +1537,44 @@
   {
    "name": "União das freguesias da Madalena e Samaiões",
    "slug": "uniao-das-freguesias-da-madalena-e-samaioes",
-   "url": "/villages/chaves-uniao-das-freguesias-da-madalena-e-samaioes"
+   "url": "/villages/chaves-uniao-das-freguesias-da-madalena-e-samaioes",
+   "created": true
   },
   {
    "name": "União das freguesias das Eiras, São Julião de Montenegro e Cela",
    "slug": "uniao-das-freguesias-das-eiras-sao-juliao-de-montenegro-e-cela",
-   "url": "/villages/chaves-uniao-das-freguesias-das-eiras-sao-juliao-de-montenegro-e-cela"
+   "url": "/villages/chaves-uniao-das-freguesias-das-eiras-sao-juliao-de-montenegro-e-cela",
+   "created": true
   },
   {
    "name": "União das freguesias de Calvão e Soutelinho da Raia",
    "slug": "uniao-das-freguesias-de-calvao-e-soutelinho-da-raia",
-   "url": "/villages/chaves-uniao-das-freguesias-de-calvao-e-soutelinho-da-raia"
+   "url": "/villages/chaves-uniao-das-freguesias-de-calvao-e-soutelinho-da-raia",
+   "created": true
   },
   {
    "name": "União das freguesias de Loivos e Póvoa de Agrações",
    "slug": "uniao-das-freguesias-de-loivos-e-povoa-de-agracoes",
-   "url": "/villages/chaves-uniao-das-freguesias-de-loivos-e-povoa-de-agracoes"
+   "url": "/villages/chaves-uniao-das-freguesias-de-loivos-e-povoa-de-agracoes",
+   "created": true
   },
   {
    "name": "União das freguesias de Santa Cruz/Trindade e Sanjurge",
    "slug": "uniao-das-freguesias-de-santa-cruz-trindade-e-sanjurge",
-   "url": "/villages/chaves-uniao-das-freguesias-de-santa-cruz-trindade-e-sanjurge"
+   "url": "/villages/chaves-uniao-das-freguesias-de-santa-cruz-trindade-e-sanjurge",
+   "created": true
   },
   {
    "name": "União das freguesias de Soutelo e Seara Velha",
    "slug": "uniao-das-freguesias-de-soutelo-e-seara-velha",
-   "url": "/villages/chaves-uniao-das-freguesias-de-soutelo-e-seara-velha"
+   "url": "/villages/chaves-uniao-das-freguesias-de-soutelo-e-seara-velha",
+   "created": true
   },
   {
    "name": "União das freguesias de Travancas e Roriz",
    "slug": "uniao-das-freguesias-de-travancas-e-roriz",
-   "url": "/villages/chaves-uniao-das-freguesias-de-travancas-e-roriz"
+   "url": "/villages/chaves-uniao-das-freguesias-de-travancas-e-roriz",
+   "created": true
   },
   {
    "name": "Vale de Anta",
@@ -1464,7 +1584,8 @@
   {
    "name": "Vidago (União das freguesias de Vidago, Arcossó, Selhariz e Vilarinho das Paranheiras)",
    "slug": "vidago-uniao-das-freguesias-de-vidago-arcosso-selhariz-e-vilarinho-das-paranheiras",
-   "url": "/villages/chaves-vidago-uniao-das-freguesias-de-vidago-arcosso-selhariz-e-vilarinho-das-paranheiras"
+   "url": "/villages/chaves-vidago-uniao-das-freguesias-de-vidago-arcosso-selhariz-e-vilarinho-das-paranheiras",
+   "created": true
   },
   {
    "name": "Vila Verde da Raia",
@@ -1484,7 +1605,8 @@
   {
    "name": "Vilas Boas",
    "slug": "vilas-boas",
-   "url": "/villages/chaves-vilas-boas"
+   "url": "/villages/chaves-vilas-boas",
+   "created": true
   },
   {
    "name": "Vilela Seca",
@@ -1516,12 +1638,14 @@
   {
    "name": "Pegarinhos",
    "slug": "pegarinhos",
-   "url": "/villages/alijo-pegarinhos"
+   "url": "/villages/alijo-pegarinhos",
+   "created": true
   },
   {
    "name": "Pinhão",
    "slug": "pinhao",
-   "url": "/villages/alijo-pinhao"
+   "url": "/villages/alijo-pinhao",
+   "created": true
   },
   {
    "name": "Sanfins do Douro",
@@ -1531,7 +1655,8 @@
   {
    "name": "Santa Eugénia",
    "slug": "santa-eugenia",
-   "url": "/villages/alijo-santa-eugenia"
+   "url": "/villages/alijo-santa-eugenia",
+   "created": true
   },
   {
    "name": "São Mamede de Ribatua",
@@ -1541,27 +1666,32 @@
   {
    "name": "União das freguesias de Carlão e Amieiro",
    "slug": "uniao-das-freguesias-de-carlao-e-amieiro",
-   "url": "/villages/alijo-uniao-das-freguesias-de-carlao-e-amieiro"
+   "url": "/villages/alijo-uniao-das-freguesias-de-carlao-e-amieiro",
+   "created": true
   },
   {
    "name": "União das freguesias de Castedo e Cotas",
    "slug": "uniao-das-freguesias-de-castedo-e-cotas",
-   "url": "/villages/alijo-uniao-das-freguesias-de-castedo-e-cotas"
+   "url": "/villages/alijo-uniao-das-freguesias-de-castedo-e-cotas",
+   "created": true
   },
   {
    "name": "União das freguesias de Pópulo e Ribalonga",
    "slug": "uniao-das-freguesias-de-populo-e-ribalonga",
-   "url": "/villages/alijo-uniao-das-freguesias-de-populo-e-ribalonga"
+   "url": "/villages/alijo-uniao-das-freguesias-de-populo-e-ribalonga",
+   "created": true
   },
   {
    "name": "União das freguesias de Vale de Mendiz, Casal de Loivos e Vilarinho de Cotas",
    "slug": "uniao-das-freguesias-de-vale-de-mendiz-casal-de-loivos-e-vilarinho-de-cotas",
-   "url": "/villages/alijo-uniao-das-freguesias-de-vale-de-mendiz-casal-de-loivos-e-vilarinho-de-cotas"
+   "url": "/villages/alijo-uniao-das-freguesias-de-vale-de-mendiz-casal-de-loivos-e-vilarinho-de-cotas",
+   "created": true
   },
   {
    "name": "Vila Chã",
    "slug": "vila-cha",
-   "url": "/villages/alijo-vila-cha"
+   "url": "/villages/alijo-vila-cha",
+   "created": true
   },
   {
    "name": "Vila Verde",
@@ -1571,29 +1701,34 @@
   {
    "name": "Vilar de Maçada",
    "slug": "vilar-de-macada",
-   "url": "/villages/alijo-vilar-de-macada"
+   "url": "/villages/alijo-vilar-de-macada",
+   "created": true
   }
  ],
  "sabrosa": [
   {
    "name": "Celeirós",
    "slug": "celeiros",
-   "url": "/villages/sabrosa-celeiros"
+   "url": "/villages/sabrosa-celeiros",
+   "created": true
   },
   {
    "name": "Covas do Douro",
    "slug": "covas-do-douro",
-   "url": "/villages/sabrosa-covas-do-douro"
+   "url": "/villages/sabrosa-covas-do-douro",
+   "created": true
   },
   {
    "name": "Gouvinhas",
    "slug": "gouvinhas",
-   "url": "/villages/sabrosa-gouvinhas"
+   "url": "/villages/sabrosa-gouvinhas",
+   "created": true
   },
   {
    "name": "Parada de Pinhão",
    "slug": "parada-de-pinhao",
-   "url": "/villages/sabrosa-parada-de-pinhao"
+   "url": "/villages/sabrosa-parada-de-pinhao",
+   "created": true
   },
   {
    "name": "Paços",
@@ -1623,12 +1758,14 @@
   {
    "name": "União das freguesias de Provesende, Gouvães do Douro e São Cristóvão do Douro",
    "slug": "uniao-das-freguesias-de-provesende-gouvaes-do-douro-e-sao-cristovao-do-douro",
-   "url": "/villages/sabrosa-uniao-das-freguesias-de-provesende-gouvaes-do-douro-e-sao-cristovao-do-douro"
+   "url": "/villages/sabrosa-uniao-das-freguesias-de-provesende-gouvaes-do-douro-e-sao-cristovao-do-douro",
+   "created": true
   },
   {
    "name": "União das freguesias de São Martinho de Antas e Paradela de Guiães",
    "slug": "uniao-das-freguesias-de-sao-martinho-de-antas-e-paradela-de-guiaes",
-   "url": "/villages/sabrosa-uniao-das-freguesias-de-sao-martinho-de-antas-e-paradela-de-guiaes"
+   "url": "/villages/sabrosa-uniao-das-freguesias-de-sao-martinho-de-antas-e-paradela-de-guiaes",
+   "created": true
   },
   {
    "name": "Vilarinho de São Romão",
@@ -1640,7 +1777,8 @@
   {
    "name": "Abaças",
    "slug": "abacas",
-   "url": "/villages/vila-real-abacas"
+   "url": "/villages/vila-real-abacas",
+   "created": true
   },
   {
    "name": "Andrães",
@@ -1665,7 +1803,8 @@
   {
    "name": "Guiães",
    "slug": "guiaes",
-   "url": "/villages/vila-real-guiaes"
+   "url": "/villages/vila-real-guiaes",
+   "created": true
   },
   {
    "name": "Lordelo",
@@ -1690,42 +1829,50 @@
   {
    "name": "Torgueda",
    "slug": "torgueda",
-   "url": "/villages/vila-real-torgueda"
+   "url": "/villages/vila-real-torgueda",
+   "created": true
   },
   {
    "name": "União das freguesias de Adoufe e Vilarinho de Samardã",
    "slug": "uniao-das-freguesias-de-adoufe-e-vilarinho-de-samarda",
-   "url": "/villages/vila-real-uniao-das-freguesias-de-adoufe-e-vilarinho-de-samarda"
+   "url": "/villages/vila-real-uniao-das-freguesias-de-adoufe-e-vilarinho-de-samarda",
+   "created": true
   },
   {
    "name": "União das freguesias de Borbela e Lamas de Olo",
    "slug": "uniao-das-freguesias-de-borbela-e-lamas-de-olo",
-   "url": "/villages/vila-real-uniao-das-freguesias-de-borbela-e-lamas-de-olo"
+   "url": "/villages/vila-real-uniao-das-freguesias-de-borbela-e-lamas-de-olo",
+   "created": true
   },
   {
    "name": "União das freguesias de Constantim e Vale de Nogueiras",
    "slug": "uniao-das-freguesias-de-constantim-e-vale-de-nogueiras",
-   "url": "/villages/vila-real-uniao-das-freguesias-de-constantim-e-vale-de-nogueiras"
+   "url": "/villages/vila-real-uniao-das-freguesias-de-constantim-e-vale-de-nogueiras",
+   "created": true
   },
   {
    "name": "União das freguesias de Mouçós e Lamares",
    "slug": "uniao-das-freguesias-de-moucos-e-lamares",
-   "url": "/villages/vila-real-uniao-das-freguesias-de-moucos-e-lamares"
+   "url": "/villages/vila-real-uniao-das-freguesias-de-moucos-e-lamares",
+   "created": true
   },
   {
    "name": "União das freguesias de Nogueira e Ermida",
    "slug": "uniao-das-freguesias-de-nogueira-e-ermida",
-   "url": "/villages/vila-real-uniao-das-freguesias-de-nogueira-e-ermida"
+   "url": "/villages/vila-real-uniao-das-freguesias-de-nogueira-e-ermida",
+   "created": true
   },
   {
    "name": "União das freguesias de Pena, Quintã e Vila Cova",
    "slug": "uniao-das-freguesias-de-pena-quinta-e-vila-cova",
-   "url": "/villages/vila-real-uniao-das-freguesias-de-pena-quinta-e-vila-cova"
+   "url": "/villages/vila-real-uniao-das-freguesias-de-pena-quinta-e-vila-cova",
+   "created": true
   },
   {
    "name": "União das freguesias de São Tomé do Castelo e Justes",
    "slug": "uniao-das-freguesias-de-sao-tome-do-castelo-e-justes",
-   "url": "/villages/vila-real-uniao-das-freguesias-de-sao-tome-do-castelo-e-justes"
+   "url": "/villages/vila-real-uniao-das-freguesias-de-sao-tome-do-castelo-e-justes",
+   "created": true
   },
   {
    "name": "Vila Marim",
@@ -1742,62 +1889,74 @@
   {
    "name": "Aveloso",
    "slug": "aveloso",
-   "url": "/villages/meda-aveloso"
+   "url": "/villages/meda-aveloso",
+   "created": true
   },
   {
    "name": "Barreira",
    "slug": "barreira",
-   "url": "/villages/meda-barreira"
+   "url": "/villages/meda-barreira",
+   "created": true
   },
   {
    "name": "Coriscada",
    "slug": "coriscada",
-   "url": "/villages/meda-coriscada"
+   "url": "/villages/meda-coriscada",
+   "created": true
   },
   {
    "name": "Longroiva",
    "slug": "longroiva",
-   "url": "/villages/meda-longroiva"
+   "url": "/villages/meda-longroiva",
+   "created": true
   },
   {
    "name": "Marialva",
    "slug": "marialva",
-   "url": "/villages/meda-marialva"
+   "url": "/villages/meda-marialva",
+   "created": true
   },
   {
    "name": "Mêda",
    "slug": "meda",
-   "url": "/villages/meda-meda"
+   "url": "/villages/meda-meda",
+   "created": true
   },
   {
    "name": "Outeiro de Gatos e Fonte Longa",
    "slug": "outeiro-de-gatos-e-fonte-longa",
-   "url": "/villages/meda-outeiro-de-gatos-e-fonte-longa"
+   "url": "/villages/meda-outeiro-de-gatos-e-fonte-longa",
+   "created": true
   },
   {
    "name": "Poço do Canto",
    "slug": "poco-do-canto",
-   "url": "/villages/meda-poco-do-canto"
+   "url": "/villages/meda-poco-do-canto",
+   "created": true
   },
   {
    "name": "Prova e Casteição",
    "slug": "prova-e-casteicao",
-   "url": "/villages/meda-prova-e-casteicao"
+   "url": "/villages/meda-prova-e-casteicao",
+   "created": true
   },
   {
    "name": "Rabaçal",
    "slug": "rabacal",
-   "url": "/villages/meda-rabacal"
+   "url": "/villages/meda-rabacal",
+   "created": true
   },
   {
    "name": "Ranhados",
    "slug": "ranhados",
-   "url": "/villages/meda-ranhados"
+   "url": "/villages/meda-ranhados",
+   "created": true
   },
   {
    "name": "União das freguesias de Vale Flor, Carvalhal e Pai Penela",
    "slug": "uniao-das-freguesias-de-vale-flor-carvalhal-e-pai-penela",
-   "url": "/villages/meda-uniao-das-freguesias-de-vale-flor-carvalhal-e-pai-penela"
+   "url": "/villages/meda-uniao-das-freguesias-de-vale-flor-carvalhal-e-pai-penela",
+   "created": true
   }
  ],
  "miranda-do-douro": [
@@ -1834,7 +1993,8 @@
   {
    "name": "Póvoa",
    "slug": "povoa",
-   "url": "/villages/miranda-do-douro-povoa"
+   "url": "/villages/miranda-do-douro-povoa",
+   "created": true
   },
   {
    "name": "São Martinho de Angueira",
@@ -1844,22 +2004,26 @@
   {
    "name": "União das freguesias de Constantim e Cicouro",
    "slug": "uniao-das-freguesias-de-constantim-e-cicouro",
-   "url": "/villages/miranda-do-douro-uniao-das-freguesias-de-constantim-e-cicouro"
+   "url": "/villages/miranda-do-douro-uniao-das-freguesias-de-constantim-e-cicouro",
+   "created": true
   },
   {
    "name": "União das freguesias de Ifanes e Paradela",
    "slug": "uniao-das-freguesias-de-ifanes-e-paradela",
-   "url": "/villages/miranda-do-douro-uniao-das-freguesias-de-ifanes-e-paradela"
+   "url": "/villages/miranda-do-douro-uniao-das-freguesias-de-ifanes-e-paradela",
+   "created": true
   },
   {
    "name": "União das freguesias de Sendim e Atenor",
    "slug": "uniao-das-freguesias-de-sendim-e-atenor",
-   "url": "/villages/miranda-do-douro-uniao-das-freguesias-de-sendim-e-atenor"
+   "url": "/villages/miranda-do-douro-uniao-das-freguesias-de-sendim-e-atenor",
+   "created": true
   },
   {
    "name": "União das freguesias de Silva e Águas Vivas",
    "slug": "uniao-das-freguesias-de-silva-e-aguas-vivas",
-   "url": "/villages/miranda-do-douro-uniao-das-freguesias-de-silva-e-aguas-vivas"
+   "url": "/villages/miranda-do-douro-uniao-das-freguesias-de-silva-e-aguas-vivas",
+   "created": true
   },
   {
    "name": "Vila Chã de Braciosa",
@@ -1871,57 +2035,68 @@
   {
    "name": "Alfarela de Jales",
    "slug": "alfarela-de-jales",
-   "url": "/villages/vila-pouca-de-aguiar-alfarela-de-jales"
+   "url": "/villages/vila-pouca-de-aguiar-alfarela-de-jales",
+   "created": true
   },
   {
    "name": "Alvão",
    "slug": "alvao",
-   "url": "/villages/vila-pouca-de-aguiar-alvao"
+   "url": "/villages/vila-pouca-de-aguiar-alvao",
+   "created": true
   },
   {
    "name": "Bornes de Aguiar",
    "slug": "bornes-de-aguiar",
-   "url": "/villages/vila-pouca-de-aguiar-bornes-de-aguiar"
+   "url": "/villages/vila-pouca-de-aguiar-bornes-de-aguiar",
+   "created": true
   },
   {
    "name": "Bragado",
    "slug": "bragado",
-   "url": "/villages/vila-pouca-de-aguiar-bragado"
+   "url": "/villages/vila-pouca-de-aguiar-bragado",
+   "created": true
   },
   {
    "name": "Capeludos",
    "slug": "capeludos",
-   "url": "/villages/vila-pouca-de-aguiar-capeludos"
+   "url": "/villages/vila-pouca-de-aguiar-capeludos",
+   "created": true
   },
   {
    "name": "Sabroso de Aguiar",
    "slug": "sabroso-de-aguiar",
-   "url": "/villages/vila-pouca-de-aguiar-sabroso-de-aguiar"
+   "url": "/villages/vila-pouca-de-aguiar-sabroso-de-aguiar",
+   "created": true
   },
   {
    "name": "Soutelo de Aguiar",
    "slug": "soutelo-de-aguiar",
-   "url": "/villages/vila-pouca-de-aguiar-soutelo-de-aguiar"
+   "url": "/villages/vila-pouca-de-aguiar-soutelo-de-aguiar",
+   "created": true
   },
   {
    "name": "Telões",
    "slug": "teloes",
-   "url": "/villages/vila-pouca-de-aguiar-teloes"
+   "url": "/villages/vila-pouca-de-aguiar-teloes",
+   "created": true
   },
   {
    "name": "Tresminas",
    "slug": "tresminas",
-   "url": "/villages/vila-pouca-de-aguiar-tresminas"
+   "url": "/villages/vila-pouca-de-aguiar-tresminas",
+   "created": true
   },
   {
    "name": "União das freguesias de Pensalvos e Parada de Monteiros",
    "slug": "uniao-das-freguesias-de-pensalvos-e-parada-de-monteiros",
-   "url": "/villages/vila-pouca-de-aguiar-uniao-das-freguesias-de-pensalvos-e-parada-de-monteiros"
+   "url": "/villages/vila-pouca-de-aguiar-uniao-das-freguesias-de-pensalvos-e-parada-de-monteiros",
+   "created": true
   },
   {
    "name": "Valoura",
    "slug": "valoura",
-   "url": "/villages/vila-pouca-de-aguiar-valoura"
+   "url": "/villages/vila-pouca-de-aguiar-valoura",
+   "created": true
   },
   {
    "name": "Vila Pouca de Aguiar",
@@ -1931,12 +2106,14 @@
   {
    "name": "Vreia de Bornes",
    "slug": "vreia-de-bornes",
-   "url": "/villages/vila-pouca-de-aguiar-vreia-de-bornes"
+   "url": "/villages/vila-pouca-de-aguiar-vreia-de-bornes",
+   "created": true
   },
   {
    "name": "Vreia de Jales",
    "slug": "vreia-de-jales",
-   "url": "/villages/vila-pouca-de-aguiar-vreia-de-jales"
+   "url": "/villages/vila-pouca-de-aguiar-vreia-de-jales",
+   "created": true
   }
  ],
  "freixo-de-espada-a-cinta": [
@@ -1948,17 +2125,20 @@
   {
    "name": "Poiares",
    "slug": "poiares",
-   "url": "/villages/freixo-de-espada-a-cinta-poiares"
+   "url": "/villages/freixo-de-espada-a-cinta-poiares",
+   "created": true
   },
   {
    "name": "União das freguesias de Freixo de Espada à Cinta e Mazouco",
    "slug": "uniao-das-freguesias-de-freixo-de-espada-a-cinta-e-mazouco",
-   "url": "/villages/freixo-de-espada-a-cinta-uniao-das-freguesias-de-freixo-de-espada-a-cinta-e-mazouco"
+   "url": "/villages/freixo-de-espada-a-cinta-uniao-das-freguesias-de-freixo-de-espada-a-cinta-e-mazouco",
+   "created": true
   },
   {
    "name": "União das freguesias de Lagoaça e Fornos",
    "slug": "uniao-das-freguesias-de-lagoaca-e-fornos",
-   "url": "/villages/freixo-de-espada-a-cinta-uniao-das-freguesias-de-lagoaca-e-fornos"
+   "url": "/villages/freixo-de-espada-a-cinta-uniao-das-freguesias-de-lagoaca-e-fornos",
+   "created": true
   }
  ],
  "penedono": [
@@ -1985,17 +2165,20 @@
   {
    "name": "Souto",
    "slug": "souto",
-   "url": "/villages/penedono-souto"
+   "url": "/villages/penedono-souto",
+   "created": true
   },
   {
    "name": "União das freguesias de Antas e Ourozinho",
    "slug": "uniao-das-freguesias-de-antas-e-ourozinho",
-   "url": "/villages/penedono-uniao-das-freguesias-de-antas-e-ourozinho"
+   "url": "/villages/penedono-uniao-das-freguesias-de-antas-e-ourozinho",
+   "created": true
   },
   {
    "name": "União das freguesias de Penedono e Granja",
    "slug": "uniao-das-freguesias-de-penedono-e-granja",
-   "url": "/villages/penedono-uniao-das-freguesias-de-penedono-e-granja"
+   "url": "/villages/penedono-uniao-das-freguesias-de-penedono-e-granja",
+   "created": true
   }
  ],
  "figueira-de-castelo-rodrigo": [
@@ -2007,7 +2190,8 @@
   {
    "name": "Escalhão",
    "slug": "escalhao",
-   "url": "/villages/figueira-de-castelo-rodrigo-escalhao"
+   "url": "/villages/figueira-de-castelo-rodrigo-escalhao",
+   "created": true
   },
   {
    "name": "Figueira de Castelo Rodrigo",
@@ -2017,32 +2201,38 @@
   {
    "name": "Mata de Lobos",
    "slug": "mata-de-lobos",
-   "url": "/villages/figueira-de-castelo-rodrigo-mata-de-lobos"
+   "url": "/villages/figueira-de-castelo-rodrigo-mata-de-lobos",
+   "created": true
   },
   {
    "name": "União das freguesias de Algodres, Vale de Afonsinho e Vilar de Amargo",
    "slug": "uniao-das-freguesias-de-algodres-vale-de-afonsinho-e-vilar-de-amargo",
-   "url": "/villages/figueira-de-castelo-rodrigo-uniao-das-freguesias-de-algodres-vale-de-afonsinho-e-vilar-de-amargo"
+   "url": "/villages/figueira-de-castelo-rodrigo-uniao-das-freguesias-de-algodres-vale-de-afonsinho-e-vilar-de-amargo",
+   "created": true
   },
   {
    "name": "União das freguesias de Almofala e Escarigo",
    "slug": "uniao-das-freguesias-de-almofala-e-escarigo",
-   "url": "/villages/figueira-de-castelo-rodrigo-uniao-das-freguesias-de-almofala-e-escarigo"
+   "url": "/villages/figueira-de-castelo-rodrigo-uniao-das-freguesias-de-almofala-e-escarigo",
+   "created": true
   },
   {
    "name": "União das freguesias de Cinco Vilas e Reigada",
    "slug": "uniao-das-freguesias-de-cinco-vilas-e-reigada",
-   "url": "/villages/figueira-de-castelo-rodrigo-uniao-das-freguesias-de-cinco-vilas-e-reigada"
+   "url": "/villages/figueira-de-castelo-rodrigo-uniao-das-freguesias-de-cinco-vilas-e-reigada",
+   "created": true
   },
   {
    "name": "União das freguesias de Freixeda do Torrão, Quintã de Pêro Martins e Penha de Águia",
    "slug": "uniao-das-freguesias-de-freixeda-do-torrao-quinta-de-pero-martins-e-penha-de-aguia",
-   "url": "/villages/figueira-de-castelo-rodrigo-uniao-das-freguesias-de-freixeda-do-torrao-quinta-de-pero-martins-e-penha-de-aguia"
+   "url": "/villages/figueira-de-castelo-rodrigo-uniao-das-freguesias-de-freixeda-do-torrao-quinta-de-pero-martins-e-penha-de-aguia",
+   "created": true
   },
   {
    "name": "União das freguesias do Colmeal e Vilar Torpim",
    "slug": "uniao-das-freguesias-do-colmeal-e-vilar-torpim",
-   "url": "/villages/figueira-de-castelo-rodrigo-uniao-das-freguesias-do-colmeal-e-vilar-torpim"
+   "url": "/villages/figueira-de-castelo-rodrigo-uniao-das-freguesias-do-colmeal-e-vilar-torpim",
+   "created": true
   },
   {
    "name": "Vermiosa",
@@ -2054,69 +2244,82 @@
   {
    "name": "Castanheiro do Sul",
    "slug": "castanheiro-do-sul",
-   "url": "/villages/sao-joao-da-pesqueira-castanheiro-do-sul"
+   "url": "/villages/sao-joao-da-pesqueira-castanheiro-do-sul",
+   "created": true
   },
   {
    "name": "Ervedosa do Douro",
    "slug": "ervedosa-do-douro",
-   "url": "/villages/sao-joao-da-pesqueira-ervedosa-do-douro"
+   "url": "/villages/sao-joao-da-pesqueira-ervedosa-do-douro",
+   "created": true
   },
   {
    "name": "Nagozelo do Douro",
    "slug": "nagozelo-do-douro",
-   "url": "/villages/sao-joao-da-pesqueira-nagozelo-do-douro"
+   "url": "/villages/sao-joao-da-pesqueira-nagozelo-do-douro",
+   "created": true
   },
   {
    "name": "Paredes da Beira",
    "slug": "paredes-da-beira",
-   "url": "/villages/sao-joao-da-pesqueira-paredes-da-beira"
+   "url": "/villages/sao-joao-da-pesqueira-paredes-da-beira",
+   "created": true
   },
   {
    "name": "Riodades",
    "slug": "riodades",
-   "url": "/villages/sao-joao-da-pesqueira-riodades"
+   "url": "/villages/sao-joao-da-pesqueira-riodades",
+   "created": true
   },
   {
    "name": "Soutelo do Douro",
    "slug": "soutelo-do-douro",
-   "url": "/villages/sao-joao-da-pesqueira-soutelo-do-douro"
+   "url": "/villages/sao-joao-da-pesqueira-soutelo-do-douro",
+   "created": true
   },
   {
    "name": "União das freguesias de São João da Pesqueira e Várzea de Trevões",
    "slug": "uniao-das-freguesias-de-sao-joao-da-pesqueira-e-varzea-de-trevoes",
-   "url": "/villages/sao-joao-da-pesqueira-uniao-das-freguesias-de-sao-joao-da-pesqueira-e-varzea-de-trevoes"
+   "url": "/villages/sao-joao-da-pesqueira-uniao-das-freguesias-de-sao-joao-da-pesqueira-e-varzea-de-trevoes",
+   "created": true
   },
   {
    "name": "União das freguesias de Trevões e Espinhosa",
    "slug": "uniao-das-freguesias-de-trevoes-e-espinhosa",
-   "url": "/villages/sao-joao-da-pesqueira-uniao-das-freguesias-de-trevoes-e-espinhosa"
+   "url": "/villages/sao-joao-da-pesqueira-uniao-das-freguesias-de-trevoes-e-espinhosa",
+   "created": true
   },
   {
    "name": "União das freguesias de Vilarouco e Pereiros",
    "slug": "uniao-das-freguesias-de-vilarouco-e-pereiros",
-   "url": "/villages/sao-joao-da-pesqueira-uniao-das-freguesias-de-vilarouco-e-pereiros"
+   "url": "/villages/sao-joao-da-pesqueira-uniao-das-freguesias-de-vilarouco-e-pereiros",
+   "created": true
   },
   {
    "name": "Vale de Figueira",
    "slug": "vale-de-figueira",
-   "url": "/villages/sao-joao-da-pesqueira-vale-de-figueira"
+   "url": "/villages/sao-joao-da-pesqueira-vale-de-figueira",
+   "created": true
   },
   {
    "name": "Valongo dos Azeites",
    "slug": "valongo-dos-azeites",
-   "url": "/villages/sao-joao-da-pesqueira-valongo-dos-azeites"
+   "url": "/villages/sao-joao-da-pesqueira-valongo-dos-azeites",
+   "created": true
   }
  ],
  "trancoso": [
   {
    "name": "Aldeia Nova",
    "slug": "aldeia-nova",
-   "url": "/villages/trancoso-aldeia-nova"
+   "url": "/villages/trancoso-aldeia-nova",
+   "created": true
   },
   {
    "name": "Castanheira",
    "slug": "castanheira",
-   "url": "/villages/trancoso-castanheira"
+   "url": "/villages/trancoso-castanheira",
+   "created": true
   },
   {
    "name": "Cogula",
@@ -2126,7 +2329,8 @@
   {
    "name": "Cótimos",
    "slug": "cotimos",
-   "url": "/villages/trancoso-cotimos"
+   "url": "/villages/trancoso-cotimos",
+   "created": true
   },
   {
    "name": "Fiães",
@@ -2136,17 +2340,20 @@
   {
    "name": "Granja",
    "slug": "granja",
-   "url": "/villages/trancoso-granja"
+   "url": "/villages/trancoso-granja",
+   "created": true
   },
   {
    "name": "Guilheiro",
    "slug": "guilheiro",
-   "url": "/villages/trancoso-guilheiro"
+   "url": "/villages/trancoso-guilheiro",
+   "created": true
   },
   {
    "name": "Moimentinha",
    "slug": "moimentinha",
-   "url": "/villages/trancoso-moimentinha"
+   "url": "/villages/trancoso-moimentinha",
+   "created": true
   },
   {
    "name": "Moreira de Rei",
@@ -2156,7 +2363,8 @@
   {
    "name": "Palhais",
    "slug": "palhais",
-   "url": "/villages/trancoso-palhais"
+   "url": "/villages/trancoso-palhais",
+   "created": true
   },
   {
    "name": "Póvoa do Concelho",
@@ -2166,7 +2374,8 @@
   {
    "name": "Reboleiro",
    "slug": "reboleiro",
-   "url": "/villages/trancoso-reboleiro"
+   "url": "/villages/trancoso-reboleiro",
+   "created": true
   },
   {
    "name": "Rio de Mel",
@@ -2181,32 +2390,38 @@
   {
    "name": "União das freguesias de Freches e Torres",
    "slug": "uniao-das-freguesias-de-freches-e-torres",
-   "url": "/villages/trancoso-uniao-das-freguesias-de-freches-e-torres"
+   "url": "/villages/trancoso-uniao-das-freguesias-de-freches-e-torres",
+   "created": true
   },
   {
    "name": "União das freguesias de Torre do Terrenho, Sebadelhe da Serra e Terrenho",
    "slug": "uniao-das-freguesias-de-torre-do-terrenho-sebadelhe-da-serra-e-terrenho",
-   "url": "/villages/trancoso-uniao-das-freguesias-de-torre-do-terrenho-sebadelhe-da-serra-e-terrenho"
+   "url": "/villages/trancoso-uniao-das-freguesias-de-torre-do-terrenho-sebadelhe-da-serra-e-terrenho",
+   "created": true
   },
   {
    "name": "União das freguesias de Trancoso (São Pedro e Santa Maria) e Souto Maior",
    "slug": "uniao-das-freguesias-de-trancoso-sao-pedro-e-santa-maria-e-souto-maior",
-   "url": "/villages/trancoso-uniao-das-freguesias-de-trancoso-sao-pedro-e-santa-maria-e-souto-maior"
+   "url": "/villages/trancoso-uniao-das-freguesias-de-trancoso-sao-pedro-e-santa-maria-e-souto-maior",
+   "created": true
   },
   {
    "name": "União das freguesias de Vale do Seixo e Vila Garcia",
    "slug": "uniao-das-freguesias-de-vale-do-seixo-e-vila-garcia",
-   "url": "/villages/trancoso-uniao-das-freguesias-de-vale-do-seixo-e-vila-garcia"
+   "url": "/villages/trancoso-uniao-das-freguesias-de-vale-do-seixo-e-vila-garcia",
+   "created": true
   },
   {
    "name": "União das freguesias de Vila Franca das Naves e Feital",
    "slug": "uniao-das-freguesias-de-vila-franca-das-naves-e-feital",
-   "url": "/villages/trancoso-uniao-das-freguesias-de-vila-franca-das-naves-e-feital"
+   "url": "/villages/trancoso-uniao-das-freguesias-de-vila-franca-das-naves-e-feital",
+   "created": true
   },
   {
    "name": "União das freguesias de Vilares e Carnicães",
    "slug": "uniao-das-freguesias-de-vilares-e-carnicaes",
-   "url": "/villages/trancoso-uniao-das-freguesias-de-vilares-e-carnicaes"
+   "url": "/villages/trancoso-uniao-das-freguesias-de-vilares-e-carnicaes",
+   "created": true
   },
   {
    "name": "Valdujo",
@@ -2218,64 +2433,76 @@
   {
    "name": "Canelas",
    "slug": "canelas",
-   "url": "/villages/peso-da-regua-canelas"
+   "url": "/villages/peso-da-regua-canelas",
+   "created": true
   },
   {
    "name": "Fontelas",
    "slug": "fontelas",
-   "url": "/villages/peso-da-regua-fontelas"
+   "url": "/villages/peso-da-regua-fontelas",
+   "created": true
   },
   {
    "name": "Loureiro",
    "slug": "loureiro",
-   "url": "/villages/peso-da-regua-loureiro"
+   "url": "/villages/peso-da-regua-loureiro",
+   "created": true
   },
   {
    "name": "Poiares",
    "slug": "poiares",
-   "url": "/villages/peso-da-regua-poiares"
+   "url": "/villages/peso-da-regua-poiares",
+   "created": true
   },
   {
    "name": "Sedielos",
    "slug": "sedielos",
-   "url": "/villages/peso-da-regua-sedielos"
+   "url": "/villages/peso-da-regua-sedielos",
+   "created": true
   },
   {
    "name": "União das freguesias de Galafura e Covelinhas",
    "slug": "uniao-das-freguesias-de-galafura-e-covelinhas",
-   "url": "/villages/peso-da-regua-uniao-das-freguesias-de-galafura-e-covelinhas"
+   "url": "/villages/peso-da-regua-uniao-das-freguesias-de-galafura-e-covelinhas",
+   "created": true
   },
   {
    "name": "União das freguesias de Moura Morta e Vinhós",
    "slug": "uniao-das-freguesias-de-moura-morta-e-vinhos",
-   "url": "/villages/peso-da-regua-uniao-das-freguesias-de-moura-morta-e-vinhos"
+   "url": "/villages/peso-da-regua-uniao-das-freguesias-de-moura-morta-e-vinhos",
+   "created": true
   },
   {
    "name": "União das freguesias de Peso da Régua e Godim",
    "slug": "uniao-das-freguesias-de-peso-da-regua-e-godim",
-   "url": "/villages/peso-da-regua-uniao-das-freguesias-de-peso-da-regua-e-godim"
+   "url": "/villages/peso-da-regua-uniao-das-freguesias-de-peso-da-regua-e-godim",
+   "created": true
   },
   {
    "name": "Vilarinho dos Freires",
    "slug": "vilarinho-dos-freires",
-   "url": "/villages/peso-da-regua-vilarinho-dos-freires"
+   "url": "/villages/peso-da-regua-vilarinho-dos-freires",
+   "created": true
   }
  ],
  "pinhel": [
   {
    "name": "Agregação das freguesias Sul de Pinhel",
    "slug": "agregacao-das-freguesias-sul-de-pinhel",
-   "url": "/villages/pinhel-agregacao-das-freguesias-sul-de-pinhel"
+   "url": "/villages/pinhel-agregacao-das-freguesias-sul-de-pinhel",
+   "created": true
   },
   {
    "name": "Alto do Palurdo",
    "slug": "alto-do-palurdo",
-   "url": "/villages/pinhel-alto-do-palurdo"
+   "url": "/villages/pinhel-alto-do-palurdo",
+   "created": true
   },
   {
    "name": "Alverca da Beira/Bouça Cova",
    "slug": "alverca-da-beira-bouca-cova",
-   "url": "/villages/pinhel-alverca-da-beira-bouca-cova"
+   "url": "/villages/pinhel-alverca-da-beira-bouca-cova",
+   "created": true
   },
   {
    "name": "Ervedosa",
@@ -2290,12 +2517,14 @@
   {
    "name": "Lamegal",
    "slug": "lamegal",
-   "url": "/villages/pinhel-lamegal"
+   "url": "/villages/pinhel-lamegal",
+   "created": true
   },
   {
    "name": "Lameiras",
    "slug": "lameiras",
-   "url": "/villages/pinhel-lameiras"
+   "url": "/villages/pinhel-lameiras",
+   "created": true
   },
   {
    "name": "Manigoto",
@@ -2305,17 +2534,20 @@
   {
    "name": "Pala",
    "slug": "pala",
-   "url": "/villages/pinhel-pala"
+   "url": "/villages/pinhel-pala",
+   "created": true
   },
   {
    "name": "Pinhel",
    "slug": "pinhel",
-   "url": "/villages/pinhel-pinhel"
+   "url": "/villages/pinhel-pinhel",
+   "created": true
   },
   {
    "name": "Pínzio",
    "slug": "pinzio",
-   "url": "/villages/pinhel-pinzio"
+   "url": "/villages/pinhel-pinzio",
+   "created": true
   },
   {
    "name": "Souro Pires",
@@ -2325,27 +2557,32 @@
   {
    "name": "Terras de Massueime",
    "slug": "terras-de-massueime",
-   "url": "/villages/pinhel-terras-de-massueime"
+   "url": "/villages/pinhel-terras-de-massueime",
+   "created": true
   },
   {
    "name": "União das freguesias de Atalaia e Safurdão",
    "slug": "uniao-das-freguesias-de-atalaia-e-safurdao",
-   "url": "/villages/pinhel-uniao-das-freguesias-de-atalaia-e-safurdao"
+   "url": "/villages/pinhel-uniao-das-freguesias-de-atalaia-e-safurdao",
+   "created": true
   },
   {
    "name": "Valbom/Bogalhal",
    "slug": "valbom-bogalhal",
-   "url": "/villages/pinhel-valbom-bogalhal"
+   "url": "/villages/pinhel-valbom-bogalhal",
+   "created": true
   },
   {
    "name": "Vale do Côa",
    "slug": "vale-do-coa",
-   "url": "/villages/pinhel-vale-do-coa"
+   "url": "/villages/pinhel-vale-do-coa",
+   "created": true
   },
   {
    "name": "Vale do Massueime",
    "slug": "vale-do-massueime",
-   "url": "/villages/pinhel-vale-do-massueime"
+   "url": "/villages/pinhel-vale-do-massueime",
+   "created": true
   },
   {
    "name": "Vascoveiro",
@@ -2357,12 +2594,14 @@
   {
    "name": "Alturas do Barroso e Cerdedo",
    "slug": "alturas-do-barroso-e-cerdedo",
-   "url": "/villages/boticas-alturas-do-barroso-e-cerdedo"
+   "url": "/villages/boticas-alturas-do-barroso-e-cerdedo",
+   "created": true
   },
   {
    "name": "Ardãos e Bobadela",
    "slug": "ardaos-e-bobadela",
-   "url": "/villages/boticas-ardaos-e-bobadela"
+   "url": "/villages/boticas-ardaos-e-bobadela",
+   "created": true
   },
   {
    "name": "Beça",
@@ -2372,7 +2611,8 @@
   {
    "name": "Boticas e Granja",
    "slug": "boticas-e-granja",
-   "url": "/villages/boticas-boticas-e-granja"
+   "url": "/villages/boticas-boticas-e-granja",
+   "created": true
   },
   {
    "name": "Codessoso",
@@ -2382,7 +2622,8 @@
   {
    "name": "Curros e Fiães do Tâmega",
    "slug": "curros-e-fiaes-do-tamega",
-   "url": "/villages/boticas-curros-e-fiaes-do-tamega"
+   "url": "/villages/boticas-curros-e-fiaes-do-tamega",
+   "created": true
   },
   {
    "name": "Covas do Barroso",
@@ -2392,7 +2633,8 @@
   {
    "name": "Dornelas",
    "slug": "dornelas",
-   "url": "/villages/boticas-dornelas"
+   "url": "/villages/boticas-dornelas",
+   "created": true
   },
   {
    "name": "Pinho",
@@ -2407,7 +2649,8 @@
   {
    "name": "Vilar e Viveiro",
    "slug": "vilar-e-viveiro",
-   "url": "/villages/boticas-vilar-e-viveiro"
+   "url": "/villages/boticas-vilar-e-viveiro",
+   "created": true
   }
  ],
  "mondim-de-basto": [
@@ -2473,7 +2716,8 @@
   {
    "name": "Alvações do Corgo",
    "slug": "alvacoes-do-corgo",
-   "url": "/villages/santa-marta-de-penaguiao-alvacoes-do-corgo"
+   "url": "/villages/santa-marta-de-penaguiao-alvacoes-do-corgo",
+   "created": true
   },
   {
    "name": "Cumieira",
@@ -2483,37 +2727,44 @@
   {
    "name": "Fontes",
    "slug": "fontes",
-   "url": "/villages/santa-marta-de-penaguiao-fontes"
+   "url": "/villages/santa-marta-de-penaguiao-fontes",
+   "created": true
   },
   {
    "name": "Lobrigos (São João Baptista)",
    "slug": "lobrigos-sao-joao-baptista",
-   "url": "/villages/santa-marta-de-penaguiao-lobrigos-sao-joao-baptista"
+   "url": "/villages/santa-marta-de-penaguiao-lobrigos-sao-joao-baptista",
+   "created": true
   },
   {
    "name": "Lobrigos (São Miguel)",
    "slug": "lobrigos-sao-miguel",
-   "url": "/villages/santa-marta-de-penaguiao-lobrigos-sao-miguel"
+   "url": "/villages/santa-marta-de-penaguiao-lobrigos-sao-miguel",
+   "created": true
   },
   {
    "name": "Medrões",
    "slug": "medroes",
-   "url": "/villages/santa-marta-de-penaguiao-medroes"
+   "url": "/villages/santa-marta-de-penaguiao-medroes",
+   "created": true
   },
   {
    "name": "Sanhoane",
    "slug": "sanhoane",
-   "url": "/villages/santa-marta-de-penaguiao-sanhoane"
+   "url": "/villages/santa-marta-de-penaguiao-sanhoane",
+   "created": true
   },
   {
    "name": "Sever",
    "slug": "sever",
-   "url": "/villages/santa-marta-de-penaguiao-sever"
+   "url": "/villages/santa-marta-de-penaguiao-sever",
+   "created": true
   },
   {
    "name": "União das freguesias de Louredo e Fornelos",
    "slug": "uniao-das-freguesias-de-louredo-e-fornelos",
-   "url": "/villages/santa-marta-de-penaguiao-uniao-das-freguesias-de-louredo-e-fornelos"
+   "url": "/villages/santa-marta-de-penaguiao-uniao-das-freguesias-de-louredo-e-fornelos",
+   "created": true
   }
  ],
  "tabuaco": [
@@ -2525,7 +2776,8 @@
   {
    "name": "Arcos",
    "slug": "arcos",
-   "url": "/villages/tabuaco-arcos"
+   "url": "/villages/tabuaco-arcos",
+   "created": true
   },
   {
    "name": "Chavães",
@@ -2560,22 +2812,26 @@
   {
    "name": "União das freguesias de Barcos e Santa Leocádia",
    "slug": "uniao-das-freguesias-de-barcos-e-santa-leocadia",
-   "url": "/villages/tabuaco-uniao-das-freguesias-de-barcos-e-santa-leocadia"
+   "url": "/villages/tabuaco-uniao-das-freguesias-de-barcos-e-santa-leocadia",
+   "created": true
   },
   {
    "name": "União das freguesias de Paradela e Granjinha",
    "slug": "uniao-das-freguesias-de-paradela-e-granjinha",
-   "url": "/villages/tabuaco-uniao-das-freguesias-de-paradela-e-granjinha"
+   "url": "/villages/tabuaco-uniao-das-freguesias-de-paradela-e-granjinha",
+   "created": true
   },
   {
    "name": "União das freguesias de Pinheiros e Vale de Figueira",
    "slug": "uniao-das-freguesias-de-pinheiros-e-vale-de-figueira",
-   "url": "/villages/tabuaco-uniao-das-freguesias-de-pinheiros-e-vale-de-figueira"
+   "url": "/villages/tabuaco-uniao-das-freguesias-de-pinheiros-e-vale-de-figueira",
+   "created": true
   },
   {
    "name": "União das freguesias de Távora e Pereiro",
    "slug": "uniao-das-freguesias-de-tavora-e-pereiro",
-   "url": "/villages/tabuaco-uniao-das-freguesias-de-tavora-e-pereiro"
+   "url": "/villages/tabuaco-uniao-das-freguesias-de-tavora-e-pereiro",
+   "created": true
   },
   {
    "name": "Valença do Douro",
