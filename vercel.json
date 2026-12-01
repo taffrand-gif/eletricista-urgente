@@ -452,12 +452,12 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-torre-de-dona-chama",
-      "destination": "/eletricista-urgente-torre-de-dona-chama",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-torre-de-moncorvo",
-      "destination": "/eletricista-urgente-torre-de-moncorvo",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -642,12 +642,12 @@
     },
     {
       "source": "/eletricista-urgente-castro-de-avel%C3%A3s",
-      "destination": "/eletricista-urgente-castro-de-avelas",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-parada-do-pinh%C3%A3o",
-      "destination": "/eletricista-urgente-parada-do-pinhao",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -657,27 +657,27 @@
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-juli%C3%A3o-de-montenegro",
-      "destination": "/eletricista-urgente-sao-juliao-de-montenegro",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-mogr%C3%A3o",
-      "destination": "/eletricista-urgente-mograo",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-arcoss%C3%B3",
-      "destination": "/eletricista-urgente-arcosso",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-pa%C3%A7os",
-      "destination": "/eletricista-urgente-pacos",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-gen%C3%ADsio",
-      "destination": "/eletricista-urgente-genisio",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -692,127 +692,127 @@
     },
     {
       "source": "/eletricista-urgente-samai%C3%B5es",
-      "destination": "/eletricista-urgente-samaioes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-seixo-de-ansi%C3%A3es",
-      "destination": "/eletricista-urgente-seixo-de-ansiaes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-vilarinho-de-s%C3%A3o-rom%C3%A3o",
-      "destination": "/eletricista-urgente-vilarinho-de-sao-romao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-ch%C3%A3s",
-      "destination": "/eletricista-urgente-chas",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-gorgo%C3%A7o",
-      "destination": "/eletricista-urgente-gorgoco",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-p%C3%B3pulo",
-      "destination": "/eletricista-urgente-populo",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-erv%C3%B5es",
-      "destination": "/eletricista-urgente-ervoes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-taz%C3%A9m",
-      "destination": "/eletricista-urgente-tazem",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-urr%C3%B3s",
-      "destination": "/eletricista-urgente-urros",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-avinh%C3%B3",
-      "destination": "/eletricista-urgente-avinho",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-mondr%C3%B5es",
-      "destination": "/eletricista-urgente-mondroes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-tel%C3%B5es",
-      "destination": "/eletricista-urgente-teloes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-sapi%C3%A3os",
-      "destination": "/eletricista-urgente-sapiaos",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-lod%C3%B5es",
-      "destination": "/eletricista-urgente-lodoes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-vilar-ch%C3%A3o",
-      "destination": "/eletricista-urgente-vilar-chao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-p%C3%A1dua-freixo",
-      "destination": "/eletricista-urgente-padua-freixo",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-alfai%C3%A3o",
-      "destination": "/eletricista-urgente-alfaiao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-tou%C3%A7a",
-      "destination": "/eletricista-urgente-touca",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-campo-de-v%C3%ADboras",
-      "destination": "/eletricista-urgente-campo-de-viboras",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-santo-andr%C3%A9",
-      "destination": "/eletricista-urgente-santo-andre",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-pala%C3%A7oulo",
-      "destination": "/eletricista-urgente-palacoulo",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-pedro-de-agost%C3%A9m",
-      "destination": "/eletricista-urgente-sao-pedro-de-agostem",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-horta-da-vilari%C3%A7a",
-      "destination": "/eletricista-urgente-horta-da-vilarica",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-bairro-do-fundo-de-fomento-%C3%A0-habita%C3%A7%C3%A3o",
-      "destination": "/eletricista-urgente-bairro-do-fundo-de-fomento-a-habitacao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-aba%C3%A7as",
-      "destination": "/eletricista-urgente-abacas",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -822,42 +822,42 @@
     },
     {
       "source": "/eletricista-urgente-bou%C3%A7o%C3%A3es",
-      "destination": "/eletricista-urgente-boucoaes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-par%C3%A2mio",
-      "destination": "/eletricista-urgente-paramio",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-castelo-de-balsam%C3%A3o",
-      "destination": "/eletricista-urgente-castelo-de-balsamao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-mour%C3%A3o",
-      "destination": "/eletricista-urgente-mourao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-vila-ch%C3%A3-de-braciosa",
-      "destination": "/eletricista-urgente-vila-cha-de-braciosa",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-negr%C3%B5es",
-      "destination": "/eletricista-urgente-negroes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-num%C3%A3o",
-      "destination": "/eletricista-urgente-numao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-%C3%A1gua-rev%C3%A9s",
-      "destination": "/eletricista-urgente-agua-reves",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -867,97 +867,97 @@
     },
     {
       "source": "/eletricista-urgente-deil%C3%A3o",
-      "destination": "/eletricista-urgente-deilao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-mur%C3%A7%C3%B3s",
-      "destination": "/eletricista-urgente-murcos",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-cach%C3%A3o",
-      "destination": "/eletricista-urgente-cachao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-valen%C3%A7a-do-douro",
-      "destination": "/eletricista-urgente-valenca-do-douro",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-presand%C3%A3es",
-      "destination": "/eletricista-urgente-presandaes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-gandari%C3%A7as",
-      "destination": "/eletricista-urgente-gandaricas",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-car%C3%A7%C3%A3o",
-      "destination": "/eletricista-urgente-carcao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-vilarinho-de-agroch%C3%A3o",
-      "destination": "/eletricista-urgente-vilarinho-de-agrochao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-tom%C3%A9-do-castelo",
-      "destination": "/eletricista-urgente-sao-tome-do-castelo",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-su%C3%A7%C3%A3es",
-      "destination": "/eletricista-urgente-sucaes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-salvador",
-      "destination": "/eletricista-urgente-sao-salvador",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-car%C3%A7%C3%A3ozinho",
-      "destination": "/eletricista-urgente-carcaozinho",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-cid%C3%B5es",
-      "destination": "/eletricista-urgente-cidoes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-jerusal%C3%A9m-do-romeu",
-      "destination": "/eletricista-urgente-jerusalem-do-romeu",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-ma%C3%A7ores",
-      "destination": "/eletricista-urgente-macores",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-carvi%C3%A7ais",
-      "destination": "/eletricista-urgente-carvicais",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-vilares-da-vilari%C3%A7a",
-      "destination": "/eletricista-urgente-vilares-da-vilarica",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-brin%C3%A7o",
-      "destination": "/eletricista-urgente-brinco",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-pedro-de-veiga-de-lila",
-      "destination": "/eletricista-urgente-sao-pedro-de-veiga-de-lila",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -967,157 +967,157 @@
     },
     {
       "source": "/eletricista-urgente-p%C3%B3voa-de-lila",
-      "destination": "/eletricista-urgente-povoa-de-lila",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-%C3%A1guas-vivas",
-      "destination": "/eletricista-urgente-aguas-vivas",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-ca%C3%A7arelhos",
-      "destination": "/eletricista-urgente-cacarelhos",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-quint%C3%A3-de-pero-martins",
-      "destination": "/eletricista-urgente-quinta-de-pero-martins",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-lebu%C3%A7%C3%A3o",
-      "destination": "/eletricista-urgente-lebucao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-lixa-do-alv%C3%A3o",
-      "destination": "/eletricista-urgente-lixa-do-alvao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-carl%C3%A3o",
-      "destination": "/eletricista-urgente-carlao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-p%C3%B3voa-de-penela",
-      "destination": "/eletricista-urgente-povoa-de-penela",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-cust%C3%B3ias",
-      "destination": "/eletricista-urgente-custoias",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-grij%C3%B3-de-parada",
-      "destination": "/eletricista-urgente-grijo-de-parada",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-t%C3%A1vora",
-      "destination": "/eletricista-urgente-tavora",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-grij%C3%B3",
-      "destination": "/eletricista-urgente-grijo",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-vicente",
-      "destination": "/eletricista-urgente-sao-vicente",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-m%C3%BArias",
-      "destination": "/eletricista-urgente-murias",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-bru%C3%A7%C3%B3",
-      "destination": "/eletricista-urgente-bruco",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-fran%C3%A7a",
-      "destination": "/eletricista-urgente-franca",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-ced%C3%A3es",
-      "destination": "/eletricista-urgente-cedaes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-santo-aleixo-de-al%C3%A9m-t%C3%A2mega",
-      "destination": "/eletricista-urgente-santo-aleixo-de-alem-tamega",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-ferment%C3%A3os",
-      "destination": "/eletricista-urgente-fermentaos",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-senhora-da-penha-de-fran%C3%A7a",
-      "destination": "/eletricista-urgente-senhora-da-penha-de-franca",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-gui%C3%A3es",
-      "destination": "/eletricista-urgente-guiaes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-escalh%C3%A3o",
-      "destination": "/eletricista-urgente-escalhao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-crist%C3%B3v%C3%A3o-do-douro",
-      "destination": "/eletricista-urgente-sao-cristovao-do-douro",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-mamede-de-ribatua",
-      "destination": "/eletricista-urgente-sao-mamede-de-ribatua",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-milh%C3%A3o",
-      "destination": "/eletricista-urgente-milhao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-ard%C3%A3os",
-      "destination": "/eletricista-urgente-ardaos",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-andr%C3%A3es",
-      "destination": "/eletricista-urgente-andraes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-alva%C3%A7%C3%B5es-do-corgo",
-      "destination": "/eletricista-urgente-alvacoes-do-corgo",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-santo-ant%C3%B3nio-de-monforte",
-      "destination": "/eletricista-urgente-santo-antonio-de-monforte",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-gouv%C3%A3es-da-serra",
-      "destination": "/eletricista-urgente-gouvaes-da-serra",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-a%C3%A7oreira",
-      "destination": "/eletricista-urgente-acoreira",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -1127,62 +1127,62 @@
     },
     {
       "source": "/eletricista-urgente-sard%C3%A3o",
-      "destination": "/eletricista-urgente-sardao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-quintela-de-lampa%C3%A7as",
-      "destination": "/eletricista-urgente-quintela-de-lampacas",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-torre-do-pinh%C3%A3o",
-      "destination": "/eletricista-urgente-torre-do-pinhao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-pedro-de-vale-do-conde",
-      "destination": "/eletricista-urgente-sao-pedro-de-vale-do-conde",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-lim%C3%B5es",
-      "destination": "/eletricista-urgente-limoes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-freixeda-do-torr%C3%A3o",
-      "destination": "/eletricista-urgente-freixeda-do-torrao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-carrazedo-do-alv%C3%A3o",
-      "destination": "/eletricista-urgente-carrazedo-do-alvao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-vilarinho-de-samard%C3%A3",
-      "destination": "/eletricista-urgente-vilarinho-de-samarda",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-pedro-de-sarracenos",
-      "destination": "/eletricista-urgente-sao-pedro-de-sarracenos",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-pedro-velho",
-      "destination": "/eletricista-urgente-sao-pedro-velho",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-gouv%C3%A3es-do-douro",
-      "destination": "/eletricista-urgente-gouvaes-do-douro",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-cou%C3%A7os",
-      "destination": "/eletricista-urgente-coucos",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -1197,27 +1197,27 @@
     },
     {
       "source": "/eletricista-urgente-lan%C3%A7%C3%A3o",
-      "destination": "/eletricista-urgente-lancao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-jomil",
-      "destination": "/eletricista-urgente-sao-jomil",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-be%C3%A7a",
-      "destination": "/eletricista-urgente-beca",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-santa-maria-de-%C3%A9meres",
-      "destination": "/eletricista-urgente-santa-maria-de-emeres",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-jo%C3%A3o-da-corveira",
-      "destination": "/eletricista-urgente-sao-joao-da-corveira",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -1227,162 +1227,162 @@
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-martinho-de-angueira",
-      "destination": "/eletricista-urgente-sao-martinho-de-angueira",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-po%C3%A7o-do-canto",
-      "destination": "/eletricista-urgente-poco-do-canto",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-chav%C3%A3es",
-      "destination": "/eletricista-urgente-chavaes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-bilh%C3%B3",
-      "destination": "/eletricista-urgente-bilho",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-ousilh%C3%A3o",
-      "destination": "/eletricista-urgente-ousilhao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-santa-eug%C3%A9nia",
-      "destination": "/eletricista-urgente-santa-eugenia",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-fi%C3%A3es",
-      "destination": "/eletricista-urgente-fiaes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-caba%C3%A7os",
-      "destination": "/eletricista-urgente-cabacos",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-santa-comba-de-vilari%C3%A7a",
-      "destination": "/eletricista-urgente-santa-comba-de-vilarica",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-ba%C3%A7al",
-      "destination": "/eletricista-urgente-bacal",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-santa-leoc%C3%A1dia",
-      "destination": "/eletricista-urgente-santa-leocadia",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-penha-de-%C3%A1guia",
-      "destination": "/eletricista-urgente-penha-de-aguia",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-pa%C3%A7%C3%B4-de-sortes",
-      "destination": "/eletricista-urgente-paco-de-sortes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-louren%C3%A7o-de-ribapinh%C3%A3o",
-      "destination": "/eletricista-urgente-sao-lourenco-de-ribapinhao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-lagoa%C3%A7a",
-      "destination": "/eletricista-urgente-lagoaca",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-az%C3%AAvo",
-      "destination": "/eletricista-urgente-azevo",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-fri%C3%B5es",
-      "destination": "/eletricista-urgente-frioes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-font%C3%A3o",
-      "destination": "/eletricista-urgente-fontao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-marzag%C3%A3o",
-      "destination": "/eletricista-urgente-marzagao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-corri%C3%A7a",
-      "destination": "/eletricista-urgente-corrica",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-agroch%C3%A3o",
-      "destination": "/eletricista-urgente-agrochao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-vilela-do-t%C3%A2mega",
-      "destination": "/eletricista-urgente-vilela-do-tamega",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-gralh%C3%B3s",
-      "destination": "/eletricista-urgente-gralhos",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-juli%C3%A3o-de-pal%C3%A1cios",
-      "destination": "/eletricista-urgente-sao-juliao-de-palacios",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-%C3%A1guas-frias",
-      "destination": "/eletricista-urgente-aguas-frias",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-fa%C3%ADlde",
-      "destination": "/eletricista-urgente-failde",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-lamas-de-orelh%C3%A3o",
-      "destination": "/eletricista-urgente-lamas-de-orelhao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-miguel-de-lobrigos",
-      "destination": "/eletricista-urgente-sao-miguel-de-lobrigos",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-p%C3%B3voa-de-agra%C3%A7%C3%B5es",
-      "destination": "/eletricista-urgente-povoa-de-agracoes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-quinta-de-s%C3%A3o-pedro",
-      "destination": "/eletricista-urgente-quinta-de-sao-pedro",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-rebord%C3%A3os",
-      "destination": "/eletricista-urgente-rebordaos",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-martinho-do-peso",
-      "destination": "/eletricista-urgente-sao-martinho-do-peso",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -1392,67 +1392,67 @@
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-cibr%C3%A3o",
-      "destination": "/eletricista-urgente-sao-cibrao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-castain%C3%A7o",
-      "destination": "/eletricista-urgente-castainco",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-bou%C3%A7as",
-      "destination": "/eletricista-urgente-boucas",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-paradela-de-gui%C3%A3es",
-      "destination": "/eletricista-urgente-paradela-de-guiaes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-bou%C3%A7a",
-      "destination": "/eletricista-urgente-bouca",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-fai%C3%B5es",
-      "destination": "/eletricista-urgente-faioes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-santo-adri%C3%A3o",
-      "destination": "/eletricista-urgente-santo-adriao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-santulh%C3%A3o",
-      "destination": "/eletricista-urgente-santulhao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-fi%C3%A3es-do-t%C3%A2mega",
-      "destination": "/eletricista-urgente-fiaes-do-tamega",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-corti%C3%A7os",
-      "destination": "/eletricista-urgente-corticos",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-calv%C3%A3o",
-      "destination": "/eletricista-urgente-calvao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-castel%C3%A3os",
-      "destination": "/eletricista-urgente-castelaos",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-lim%C3%A3os",
-      "destination": "/eletricista-urgente-limaos",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -1462,33 +1462,48 @@
     },
     {
       "source": "/eletricista-urgente-sam%C3%B5es",
-      "destination": "/eletricista-urgente-samoes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-vila-boa-de-ousilh%C3%A3o",
-      "destination": "/eletricista-urgente-vila-boa-de-ousilhao",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-v%C3%A1rzea-de-trev%C3%B5es",
-      "destination": "/eletricista-urgente-varzea-de-trevoes",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-grad%C3%ADssimo",
-      "destination": "/eletricista-urgente-gradissimo",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-ch%C3%A3os",
-      "destination": "/eletricista-urgente-chaos",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-pinh%C3%A3o",
       "destination": "/eletricista-urgente-pinhao",
       "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-carlao",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/eletricista-urgente-lebucao",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/eletricista-urgente-mourao",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "ignoreCommand": "if bash ./vercel-ignore.sh; then exit 0; else exit 1; fi"

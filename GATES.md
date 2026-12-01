@@ -1,37 +1,35 @@
-# GATES.md — EU : retrait du bleed plomberie site-wide (2026-12-01)
+# GATES.md — EU : renforcement SEO/GEO/AEO (doctrine NORTE-GOVERNANCE §9) (2026-12-01)
 
-BASE: 3d60dabfee7c8757b07d1384a8ca4ee796f6453f
-HEAD: 842979d222e60c80118afbcfd1de802698774f05
-FILES_SHA256: 90fb83cab20819bc4e0e35b3b84fafebf2fea08b6d0a76b0de504b1fa1b0671f
-POPULATION: 2428
-BRANCH: fix/eu-bleed-sitewide-20261201
+BASE: 626196c1b09557f72db92ec0a2848249868b2766
+HEAD: 9318a0749608589caa460d73816b478e77fc6ca1
+FILES_SHA256: 8dc2270463e9769d875e59e6308909693e9381e1d7a32eac996d417f269b7c9e
+POPULATION: 2127
+BRANCH: chore/eu-aeo-20261201
 
 ## Objectif mesurable (1 ligne)
 
-0 page servie listant un service de plomberie dans le bloc « Serviços disponíveis em … ».
+7 pages service avec réponse directe de 40 à 60 mots ; 0 H2 générique restant sur les 2 pages diagnostique/pesquisa (10 → 0) ; 5 pages avec `Service` JSON-LD ; 0 URL supprimée dans `llms.txt`/`llms-full.txt` et date d'actualisation à jour.
 
 ## Source active (preuve chemin:ligne)
 
-Pages HTML statiques (`outputDirectory: "."`, aucun build, aucun template) : `eletricista-urgente-<ville>.html`, bloc `<h2>Serviços disponíveis em …</h2>` (ex. `eletricista-urgente-sao-juliao-de-palacios.html`, section « Serviços disponíveis »).
+HTML statique servi tel quel (`outputDirectory: "."`), `llms.txt`, `llms-full.txt`, JSON-LD dans le HTML (jamais côté client). Doctrine : `NORTE-GOVERNANCE.md:103` (§9). Faits : `_governance/20-BUSINESS-FACTS.json` (70/30, 100/50 TTC, TRIESP 90062, 130 km, BT 41,4 kVA).
 
 ## Gate
 
-- **Motif exact** : item de liste dont le texte commence par `Desentupimentos (sanita` dans le bloc services.
-- **Attendu (résiduel)** : 0
-- **Témoins positifs** : 7 kinds en `kind=valeur`, valeurs = items réellement présents dans la base ; aucune valeur littérale dans ce fichier (voir `run_gate_bleed.sh`).
-- **Témoin négatif légitime** : `<li>Instalação elétrica </li>` (item conservé).
-- **Invariants protégés** : title, H1, meta description, canonical, robots, JSON-LD, tel, WhatsApp, CTA, GA4, Consent Mode, liens, prix.
+- **Motif exact** : H2 creux des deux pages diagnostique/pesquisa, défini uniquement dans `run_gate_aeo.sh` (jamais recopié ici) ; complété par `verify_aeo.py` qui contrôle les 4 actions.
+- **Attendu (résiduel)** : 0 (base : 10)
+- **Contexte autorisé (`--allow-ctx`)** : aucun.
+- **Périmètre du lot** : `scope-manifest-aeo.json` (changements d'invariants `links`/`canonical`/`robots` admis sur les pages du lot).
+- **Témoins positifs** : 7 kinds en `kind=valeur` (voir `run_gate_aeo.sh`).
+- **Témoin négatif légitime** : `Custo típico de reparação` (texte réel, jamais un H2 creux).
+- **Invariants protégés** : title, H1, meta, canonical, robots, tel, WhatsApp, CTA, GA4, Consent Mode, prix (70/100/30/50), TRIESP 90062, 41,4 kVA.
   **Exceptions autorisées** : aucune.
-- **Régénération** : script de contrôle idempotent, rejoué 2 fois (voir `run_gate_bleed.sh`).
+- **Régénération** : `python3 /Users/admin/work/Sites/_audit/2026-12-01-eu-aeo/verify_aeo.py <regen-cwd>` (idempotent, n'écrit rien).
 
 ## Chaîne de preuve visée
 
-source uniquement (réseau bloqué : HTTP, DOM, Preview, Production NON VÉRIFIÉS).
+source + HTTP local (`python3 -m http.server` + `curl | grep '@type'`), production NON VÉRIFIÉE (réseau bloqué).
 
 ## STOP autorisés
 
 valeur métier manquante · conflit de PR · changement de base · population instable · rate limit · preview inaccessible · résultat non déterministe · périmètre dépassé
-
-## Commande de clôture
-
-voir `/Users/admin/work/Sites/_audit/2026-12-01-eu-menage/run_gate_bleed.sh`
