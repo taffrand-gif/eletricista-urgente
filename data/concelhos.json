@@ -325,6 +325,25 @@
  "drive_time_status": "real_tomtom"
  },
  {
+ "name": "Mêda",
+ "slug": "meda",
+ "district": "Guarda",
+ "zone": 5,
+ "grille_km": 88,
+ "price": {
+ "desloc": 30,
+ "desde": 100,
+ "h2": 170
+ },
+ "indexable": true,
+ "route_km": 88.2,
+ "route_min": 90,
+ "lat": 40.930394,
+ "lon": -7.251758,
+ "drive_time_status": "osrm_2026_12_01",
+ "hub": false
+ },
+ {
  "name": "Vila Pouca de Aguiar",
  "slug": "vila-pouca-de-aguiar",
  "district": "Vila Real",
@@ -415,6 +434,25 @@
  "drive_time_status": "real_tomtom"
  },
  {
+ "name": "Figueira de Castelo Rodrigo",
+ "slug": "figueira-de-castelo-rodrigo",
+ "district": "Guarda",
+ "zone": 6,
+ "grille_km": 99,
+ "price": {
+ "desloc": 30,
+ "desde": 100,
+ "h2": 170
+ },
+ "indexable": true,
+ "route_km": 99.2,
+ "route_min": 94,
+ "lat": 40.89751,
+ "lon": -6.96279,
+ "drive_time_status": "osrm_2026_12_01",
+ "hub": false
+ },
+ {
  "name": "Boticas",
  "slug": "boticas",
  "district": "Vila Real",
@@ -449,6 +487,44 @@
  "lat": 41.210045,
  "lon": -7.78473,
  "drive_time_status": "real_tomtom"
+ },
+ {
+ "name": "Pinhel",
+ "slug": "pinhel",
+ "district": "Guarda",
+ "zone": 6,
+ "grille_km": 104,
+ "price": {
+ "desloc": 30,
+ "desde": 100,
+ "h2": 170
+ },
+ "indexable": true,
+ "route_km": 103.7,
+ "route_min": 112,
+ "lat": 40.779428,
+ "lon": -7.103199,
+ "drive_time_status": "osrm_2026_12_01",
+ "hub": false
+ },
+ {
+ "name": "Trancoso",
+ "slug": "trancoso",
+ "district": "Guarda",
+ "zone": 6,
+ "grille_km": 105,
+ "price": {
+ "desloc": 30,
+ "desde": 100,
+ "h2": 170
+ },
+ "indexable": true,
+ "route_km": 104.9,
+ "route_min": 94,
+ "lat": 40.778486,
+ "lon": -7.3491,
+ "drive_time_status": "osrm_2026_12_01",
+ "hub": false
  },
  {
  "name": "Tabuaço",
@@ -559,6 +635,44 @@
  "drive_time_status": "real_tomtom"
  },
  {
+ "name": "Tarouca",
+ "slug": "tarouca",
+ "district": "Viseu",
+ "zone": 6,
+ "grille_km": 118,
+ "price": {
+ "desloc": 30,
+ "desde": 100,
+ "h2": 170
+ },
+ "indexable": true,
+ "route_km": 117.6,
+ "route_min": 84,
+ "lat": 41.01624,
+ "lon": -7.775238,
+ "drive_time_status": "osrm_2026_12_01",
+ "hub": false
+ },
+ {
+ "name": "Amarante",
+ "slug": "amarante",
+ "district": "Porto",
+ "zone": 6,
+ "grille_km": 118,
+ "price": {
+ "desloc": 30,
+ "desde": 100,
+ "h2": 170
+ },
+ "indexable": true,
+ "route_km": 118.3,
+ "route_min": 81,
+ "lat": 41.269932,
+ "lon": -8.080456,
+ "drive_time_status": "osrm_2026_12_01",
+ "hub": false
+ },
+ {
  "name": "Ribeira de Pena",
  "slug": "ribeira-de-pena",
  "district": "Vila Real",
@@ -575,6 +689,101 @@
  "lat": 41.52171,
  "lon": -7.795143,
  "drive_time_status": "real_tomtom"
+ },
+ {
+ "name": "Almeida",
+ "slug": "almeida",
+ "district": "Guarda",
+ "zone": 6,
+ "grille_km": 121,
+ "price": {
+ "desloc": 30,
+ "desde": 100,
+ "h2": 170
+ },
+ "indexable": true,
+ "route_km": 121.3,
+ "route_min": 115,
+ "lat": 40.726077,
+ "lon": -6.906574,
+ "drive_time_status": "osrm_2026_12_01",
+ "hub": false
+ },
+ {
+ "name": "Celorico da Beira",
+ "slug": "celorico-da-beira",
+ "district": "Guarda",
+ "zone": 6,
+ "grille_km": 122,
+ "price": {
+ "desloc": 30,
+ "desde": 100,
+ "h2": 170
+ },
+ "indexable": true,
+ "route_km": 122.4,
+ "route_min": 106,
+ "lat": 40.635884,
+ "lon": -7.392845,
+ "drive_time_status": "osrm_2026_12_01",
+ "hub": false
+ },
+ {
+ "name": "Guarda",
+ "slug": "guarda",
+ "district": "Guarda",
+ "zone": 6,
+ "grille_km": 124,
+ "price": {
+ "desloc": 30,
+ "desde": 100,
+ "h2": 170
+ },
+ "indexable": true,
+ "route_km": 123.6,
+ "route_min": 118,
+ "lat": 40.537841,
+ "lon": -7.266296,
+ "drive_time_status": "osrm_2026_12_01",
+ "hub": false
+ },
+ {
+ "name": "Aguiar da Beira",
+ "slug": "aguiar-da-beira",
+ "district": "Guarda",
+ "zone": 6,
+ "grille_km": 125,
+ "price": {
+ "desloc": 30,
+ "desde": 100,
+ "h2": 170
+ },
+ "indexable": true,
+ "route_km": 125.0,
+ "route_min": 119,
+ "lat": 40.81718,
+ "lon": -7.54312,
+ "drive_time_status": "osrm_2026_12_01",
+ "hub": false
+ },
+ {
+ "name": "Fornos de Algodres",
+ "slug": "fornos-de-algodres",
+ "district": "Guarda",
+ "zone": 6,
+ "grille_km": 127,
+ "price": {
+ "desloc": 30,
+ "desde": 100,
+ "h2": 170
+ },
+ "indexable": true,
+ "route_km": 127.0,
+ "route_min": 124,
+ "lat": 40.657968,
+ "lon": -7.488089,
+ "drive_time_status": "osrm_2026_12_01",
+ "hub": false
  },
  {
  "name": "Mondim de Basto",
@@ -594,4 +803,4 @@
  "lon": -7.953353,
  "drive_time_status": "real_tomtom"
  }
-]
+ ]

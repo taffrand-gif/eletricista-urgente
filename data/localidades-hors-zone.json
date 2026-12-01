@@ -1,0 +1,290 @@
+{
+ "lot": "EU zones v2 2026-12-01 (correction 44 concelhos ≤130 km)",
+ "source": "Filipe 2026-12-01 (Overpass+Nominatim+OSRM, 308 concelhos PT) ; re-mesure OSRM des localités 2026-12-01",
+ "concelhos_ajoutes": [
+  {
+   "name": "Mêda",
+   "slug": "meda",
+   "route_km": 88.2,
+   "route_min": 90
+  },
+  {
+   "name": "Figueira de Castelo Rodrigo",
+   "slug": "figueira-de-castelo-rodrigo",
+   "route_km": 99.2,
+   "route_min": 94
+  },
+  {
+   "name": "Pinhel",
+   "slug": "pinhel",
+   "route_km": 103.7,
+   "route_min": 112
+  },
+  {
+   "name": "Trancoso",
+   "slug": "trancoso",
+   "route_km": 104.9,
+   "route_min": 94
+  },
+  {
+   "name": "Tarouca",
+   "slug": "tarouca",
+   "route_km": 117.6,
+   "route_min": 84
+  },
+  {
+   "name": "Amarante",
+   "slug": "amarante",
+   "route_km": 118.3,
+   "route_min": 81
+  },
+  {
+   "name": "Almeida",
+   "slug": "almeida",
+   "route_km": 121.3,
+   "route_min": 115
+  },
+  {
+   "name": "Celorico da Beira",
+   "slug": "celorico-da-beira",
+   "route_km": 122.4,
+   "route_min": 106
+  },
+  {
+   "name": "Guarda",
+   "slug": "guarda",
+   "route_km": 123.6,
+   "route_min": 118
+  },
+  {
+   "name": "Aguiar da Beira",
+   "slug": "aguiar-da-beira",
+   "route_km": 125.0,
+   "route_min": 119
+  },
+  {
+   "name": "Fornos de Algodres",
+   "slug": "fornos-de-algodres",
+   "route_km": 127.0,
+   "route_min": 124
+  }
+ ],
+ "localities_reclassed": [
+  {
+   "name": "Mancelos",
+   "nouveau_concelho": "amarante",
+   "km": 11.3
+  },
+  {
+   "name": "Fregim",
+   "nouveau_concelho": "amarante",
+   "km": 5.1
+  },
+  {
+   "name": "Lufrei",
+   "nouveau_concelho": "amarante",
+   "km": 3.7
+  },
+  {
+   "name": "Freixo de Cima",
+   "nouveau_concelho": "amarante",
+   "km": 9.1
+  },
+  {
+   "name": "Freixo de Baixo",
+   "nouveau_concelho": "amarante",
+   "km": 5.5
+  },
+  {
+   "name": "Borba de Godim",
+   "nouveau_concelho": "felgueiras",
+   "km": 8.0
+  },
+  {
+   "name": "Gatão",
+   "nouveau_concelho": "amarante",
+   "km": 3.2
+  },
+  {
+   "name": "Sanche",
+   "nouveau_concelho": "amarante",
+   "km": 10.8
+  },
+  {
+   "name": "Vila Chã do Marão",
+   "nouveau_concelho": "amarante",
+   "km": 7.6
+  },
+  {
+   "name": "Chapa",
+   "nouveau_concelho": "amarante",
+   "km": 9.3
+  },
+  {
+   "name": "Fridão",
+   "nouveau_concelho": "amarante",
+   "km": 9.5
+  },
+  {
+   "name": "Olo",
+   "nouveau_concelho": "amarante",
+   "km": 10.9
+  },
+  {
+   "name": "Canadelo",
+   "nouveau_concelho": "amarante",
+   "km": 16.9
+  },
+  {
+   "name": "Salvador do Monte",
+   "nouveau_concelho": "amarante",
+   "km": 6.8
+  },
+  {
+   "name": "Padronelo",
+   "nouveau_concelho": "amarante",
+   "km": 4.3
+  },
+  {
+   "name": "Jazente",
+   "nouveau_concelho": "amarante",
+   "km": 7.2
+  },
+  {
+   "name": "Carvalho de Rei",
+   "nouveau_concelho": "amarante",
+   "km": 11.0
+  },
+  {
+   "name": "Folhada",
+   "nouveau_concelho": "amarante",
+   "km": 11.1
+  },
+  {
+   "name": "Cepelos",
+   "nouveau_concelho": "amarante",
+   "km": 4.7
+  },
+  {
+   "name": "Gouveia (São Simão)",
+   "nouveau_concelho": "amarante",
+   "km": 9.5
+  },
+  {
+   "name": "Carnicães",
+   "nouveau_concelho": "trancoso",
+   "km": 8.9
+  },
+  {
+   "name": "Freches",
+   "nouveau_concelho": "trancoso",
+   "km": 10.0
+  },
+  {
+   "name": "Vale do Seixo",
+   "nouveau_concelho": "trancoso",
+   "km": 9.1
+  },
+  {
+   "name": "Cogula",
+   "nouveau_concelho": "trancoso",
+   "km": 13.3
+  },
+  {
+   "name": "Tamanhos",
+   "nouveau_concelho": "trancoso",
+   "km": 6.2
+  },
+  {
+   "name": "Ribeira do Freixo",
+   "nouveau_concelho": "trancoso",
+   "km": 7.4
+  },
+  {
+   "name": "Moreira de Rei",
+   "nouveau_concelho": "trancoso",
+   "km": 6.7
+  },
+  {
+   "name": "Castaíde",
+   "nouveau_concelho": "trancoso",
+   "km": 3.8
+  },
+  {
+   "name": "Rio de Mel",
+   "nouveau_concelho": "trancoso",
+   "km": 8.2
+  },
+  {
+   "name": "Terrenho",
+   "nouveau_concelho": "trancoso",
+   "km": 10.9
+  },
+  {
+   "name": "Torre do Terrenho",
+   "nouveau_concelho": "trancoso",
+   "km": 12.9
+  },
+  {
+   "name": "Valdujo",
+   "nouveau_concelho": "trancoso",
+   "km": 11.9
+  },
+  {
+   "name": "Pena Verde",
+   "nouveau_concelho": "aguiar-da-beira",
+   "km": 13.1
+  },
+  {
+   "name": "Eirado",
+   "nouveau_concelho": "aguiar-da-beira",
+   "km": 8.4
+  },
+  {
+   "name": "Queiriz",
+   "nouveau_concelho": "fornos-de-algodres",
+   "km": 10.3
+  },
+  {
+   "name": "Casal do Monte",
+   "nouveau_concelho": "fornos-de-algodres",
+   "km": 11.5
+  },
+  {
+   "name": "Baldos",
+   "nouveau_concelho": "moimenta-da-beira",
+   "km": 8.4
+  },
+  {
+   "name": "Monteiras",
+   "nouveau_concelho": "castro-daire",
+   "km": 9.7
+  },
+  {
+   "name": "Colo de Pito",
+   "nouveau_concelho": "castro-daire",
+   "km": 8.8
+  },
+  {
+   "name": "Mezio",
+   "nouveau_concelho": "castro-daire",
+   "km": 12.0
+  }
+ ],
+ "pages_410": [
+  {
+   "page": "eletricista-vila-garcia",
+   "raison": "Guarda (freguesia sul, 143,8 km)"
+  },
+  {
+   "page": "eletricista-felgueiras",
+   "raison": "Felgueiras (137,1 km, hors zone)"
+  }
+ ],
+ "localites_conservees_concelho_hors_zone": [
+  "Borba de Godim (Felgueiras)",
+  "Baldos (Moimenta da Beira)",
+  "Monteiras/Colo de Pito/Mezio (Castro Daire)",
+  "Folhada (Marco de Canaveses, 131,3 — buffer)"
+ ]
+}
