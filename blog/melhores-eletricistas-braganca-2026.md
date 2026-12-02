@@ -375,17 +375,14 @@ Cobertura completa danos
 ### ✅ Preços Transparentes
 Orçamento escrito detalhado, sem surpresas
 
-### ✅ Garantia 5 Anos
-Material + mão obra
+### ✅ Garantia do fabricante nos equipamentos e peças
+Equipamentos e peças cobertos pelo fabricante.
 
 ### ✅ Disponível Atendimento 24h/7d
-Urgências atendidas em 15-90 min
+A janela de chegada é confirmada por telefone.
 
 ### ✅ Equipamento Profissional
 Megger, multímetro, detetor cabos
-
-### ✅ Reviews 4.9/5
-500+ clientes satisfeitos
 
 ### ✅ Limpeza Garantida
 Proteções + limpeza após trabalho
