@@ -3778,6 +3778,26 @@
       "source": "/eletricista-urgente-pinh%C3%A3o",
       "destination": "/eletricista-urgente-pinhao",
       "statusCode": 301
+    },
+    {
+      "source": "/eletricista-andavas",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-andavas.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-pruoba",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-pruoba.html",
+      "statusCode": 410,
+      "destination": "/"
     }
   ],
   "ignoreCommand": "if bash ./vercel-ignore.sh; then exit 0; else exit 1; fi"
