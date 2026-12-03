@@ -233,14 +233,14 @@ def render_faq(c, slug, loc_data):
         rkm_text = '— route_km TomTom indisponível — rota confirmada por telefone'
         preco_phrase = ('Deslocação fixa de 30 € em dias úteis (9h–17h) ou 50 € à noite, '
                         'fins de semana e feriados. Mão de obra: 70 €/h ou 100 €/h fora do horário útil.')
-        chegar = ('A distância rodoviária desde Macedo de Cavaleiros ainda não está publicada. '
+        chegar = ('A distância rodoviária em Trás-os-Montes ainda não está publicada. '
                   'Confirmamos a janela de chegada por telefone antes da deslocação.')
     else:
-        rkm_text = f'{rkm} km por estrada desde Macedo de Cavaleiros'
+        rkm_text = f'{rkm} km por estrada em Trás-os-Montes'
         preco_phrase = ('Deslocação fixa de 30 € em dias úteis (9h–17h) ou 50 € à noite, '
                         'fins de semana e feriados. Mão de obra: 70 €/h ou 100 €/h fora do horário útil.')
         if rmin is not None:
-            chegar = (f'Em condições normais, a vinda desde Macedo de Cavaleiros até {name} '
+            chegar = (f'Em condições normais, a vinda em Trás-os-Montes até {name} '
                       f'regista {rkm} km por estrada (~{int(rmin)} minutos publicados). Em horário '
                       f'noturno, feriado ou más condições atmosféricas, pode aumentar.')
         else:
