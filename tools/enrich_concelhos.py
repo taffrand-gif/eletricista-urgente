@@ -240,7 +240,7 @@ def faq_entries(c: dict) -> list[dict]:
     km = c.get("route_km") or 0
     minutos = c.get("route_min") or 0
     return [
-        {"q": f"Quanto tempo demora a chegar a {name}?", "a": f"A rota desde Macedo de Cavaleiros é de cerca de {km:.0f} km. A janela de chegada é confirmada por telefone conforme a urgência e as condições do momento; não publicamos promessas de minutos."},
+        {"q": f"Quanto tempo demora a chegar a {name}?", "a": f"A rota em Trás-os-Montes é de cerca de {km:.0f} km. A janela de chegada é confirmada por telefone conforme a urgência e as condições do momento; não publicamos promessas de minutos."},
         {"q": f"Quanto custa deslocação a {name}?", "a": "A deslocação é 30 € em dias úteis (9h–17h) ou 50 € à noite, fins de semana e feriados. A mão de obra é 70 €/h em horário útil ou 100 €/h fora desse horário."},
         {"q": f"Atendem urgências elétricas em {name} 24h?", "a": f"Sim — atendemos curto-circuito, falha de energia, disjuntor que dispara e outras avarias elétricas 24 horas por dia, 7 dias por semana. Ligue +351 932 321 892."},
         {"q": f"Fazem orçamento por escrito em {name} antes de começar?", "a": "Sim — apresentamos orçamento por escrito, discriminando deslocação, mão de obra e material, antes de iniciar a intervenção."},
@@ -504,7 +504,7 @@ def write_concelho(c: dict, neighbors: list[str]) -> str:
  <p><strong>Concelho:</strong> {name}</p>
  <p><strong>Distrito:</strong> {district}</p>
  <p><strong>Deslocação:</strong> <strong>{desloc}€</strong> em dias úteis (9h–17h) ou 50€ à noite, fim de semana e feriados</p>
- <p><strong>Distância desde Macedo de Cavaleiros:</strong> {km:.0f} km ({(km*1.0):.0f} km por estrada)</p>
+ <p><strong>Distância em Trás-os-Montes:</strong> {km:.0f} km ({(km*1.0):.0f} km por estrada)</p>
  <p><strong>Hora de chegada:</strong> confirmada por telefone conforme a urgência e a disponibilidade da equipa.</p>
  <p><strong>Tarifas:</strong> 1ª hora desde {desde}€ · 2h {h2p}€ · {TARIF_HORA}€/h subsequente · IVA isento (art. 53.º CIVA).</p>
 </div>
