@@ -1,4 +1,3 @@
-/concelhos/peso-da-regua	https://eletricista-norte-reparos.pt/concelhos/peso-da-regua
 /distritos/douro	https://eletricista-norte-reparos.pt/distritos/douro
 /eletricista-alfandega-da-fe	https://eletricista-norte-reparos.pt/eletricista-alfandega-da-fe
 /eletricista-alijo	https://eletricista-norte-reparos.pt/eletricista-alijo
