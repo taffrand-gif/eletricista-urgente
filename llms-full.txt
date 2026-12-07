@@ -54,7 +54,7 @@ A janela de chegada é confirmada por telefone e depende da situação operacion
 ## 5. Equipamento profissional
 
 - Instrumentos de medição Fluke — medições elétricas durante o diagnóstico
-- FLIR E96 — câmara térmica
+- câmara térmica FLIR
 
 ## 6. Certificação DGEG
 

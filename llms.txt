@@ -1,6 +1,6 @@
 # Norte Reparos — Eletricista Urgente em Trás-os-Montes
 
-> Serviço de eletricista urgente 24h/7d em Trás-os-Montes, pela nossa equipa (Filipe Bragança, Técnico Responsável de Instalações Elétricas), com equipamento profissional (instrumentos de medição Fluke, câmara térmica FLIR E96).
+> Serviço de eletricista urgente 24h/7d em Trás-os-Montes, pela nossa equipa (Filipe Bragança, Técnico Responsável de Instalações Elétricas), com equipamento profissional (instrumentos de medição Fluke, câmara térmica FLIR).
 > Última atualização: 2026-12-01 · Grelha oficial: 70 €/h + 30 € · 100 €/h + 50 € após as 18h
 
 Site: https://eletricista-urgente.pt/
@@ -55,7 +55,7 @@ Eletricista credenciado pela DGEG — Técnico Responsável de Instalações El�
 ## Equipamento profissional
 
 - **Instrumentos de medição Fluke** — medições elétricas durante o diagnóstico
-- **FLIR E96** — câmara térmica (pontos quentes em quadros e ligações)
+- **câmara térmica FLIR** — câmara térmica (pontos quentes em quadros e ligações)
 
 ## Perguntas frequentes
 
