@@ -72,6 +72,8 @@ PILIER_ELEC = (
     "/zonas-deslocacao",
     "/mapa-do-site",
     "/trabalhar-conosco",
+    # page ville  auto-canonique depuis 2026-12-07
+    "/eletricista-braganca",
     # pages de prix par ville (pilier SEO)
     "/preco-eletricista-urgente-braganca-2026",
     "/preco-eletricista-urgente-chaves-2026",

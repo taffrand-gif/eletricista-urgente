@@ -1,5 +1,4 @@
 /concelhos/braganca	https://eletricista-norte-reparos.pt/concelhos/braganca
-/concelhos/chaves	https://eletricista-norte-reparos.pt/concelhos/chaves
 /concelhos/macedo-de-cavaleiros	https://eletricista-norte-reparos.pt/concelhos/macedo-de-cavaleiros
 /concelhos/peso-da-regua	https://eletricista-norte-reparos.pt/concelhos/peso-da-regua
 /concelhos/vila-real	https://eletricista-norte-reparos.pt/concelhos/vila-real
@@ -12,7 +11,6 @@
 /eletricista-arroios	https://eletricista-norte-reparos.pt/eletricista-arroios
 /eletricista-atalaia	https://eletricista-norte-reparos.pt/eletricista-atalaia
 /eletricista-boticas	https://eletricista-norte-reparos.pt/eletricista-boticas
-/eletricista-braganca	https://eletricista-norte-reparos.pt/eletricista-braganca
 /eletricista-carvalhais	https://eletricista-norte-reparos.pt/eletricista-carvalhais
 /eletricista-casas-do-soeiro	https://eletricista-norte-reparos.pt/eletricista-casas-do-soeiro
 /eletricista-castelo-de-balsamao	https://eletricista-norte-reparos.pt/eletricista-castelo-de-balsamao
