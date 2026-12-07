@@ -1,7 +1,4 @@
-/concelhos/braganca	https://eletricista-norte-reparos.pt/concelhos/braganca
-/concelhos/macedo-de-cavaleiros	https://eletricista-norte-reparos.pt/concelhos/macedo-de-cavaleiros
 /concelhos/peso-da-regua	https://eletricista-norte-reparos.pt/concelhos/peso-da-regua
-/concelhos/vila-real	https://eletricista-norte-reparos.pt/concelhos/vila-real
 /concelhos/vimioso	https://eletricista-norte-reparos.pt/concelhos/vimioso
 /distritos/douro	https://eletricista-norte-reparos.pt/distritos/douro
 /eletricista-alfandega-da-fe	https://eletricista-norte-reparos.pt/eletricista-alfandega-da-fe
