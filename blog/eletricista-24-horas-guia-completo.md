@@ -7,7 +7,7 @@ category: "Urgências"
 excerpt: "Guia completo sobre serviço de eletricista Atendimento 24h/7d em Trás-os-Montes. Tempos de resposta, preços, quando chamar e o que fazer."
 image: "/images-optimized/blog/blog-24h-service.webp"
 metaTitle: "Eletricista 24h Trás-os-Montes | Urgências"
-metaDescription: "Eletricista 24h em Trás-os-Montes. Bragança 15-40min, Mirandela 35-70min. Preços: 70-sob orçamento. Urgências reais. Ligue Contacto por telefone ou WhatsApp!"
+metaDescription: "Eletricista 24h em Trás-os-Montes. Bragança, Mirandela e todo o distrito. Preços: 70-sob orçamento. Urgências reais. Ligue Contacto por telefone ou WhatsApp!"
 keywords: ["eletricista Atendimento 24h/7d", "urgência elétrica noite", "eletricista urgente trás-os-montes", "eletricista domingo noite"]
 schema:
  type: "HowTo"
@@ -19,7 +19,7 @@ schema:
  value: "70-150"
 faqSchema:
  - question: "Quanto tempo  a chegar?"
- answer: "15-40 minutos em Bragança, 30-70 minutos em Mirandela, até 90 minutos em zonas mais afastadas de Trás-os-Montes."
+ answer: "A janela de chegada é confirmada por telefone e depende da situação operacional."
  - question: "Quanto custa eletricista Atendimento 24h/7d?"
  answer: "Dias úteis: 70€/h, Sábados: sob orçamento, Domingos/feriados: sob orçamento, Noite (20h-8h): sob orçamento. Mais deslocação 30-60€."
  - question: "Eletricista 24h trabalha feriados?"
@@ -46,64 +46,9 @@ Avaria elétrica no meio da noite? Sem corrente num domingo? Este guia completo 
 ❌ Técnico sem equipamento adequado
 ❌ Preços abusivos (300-500€ por hora)
 
-## Tempos de Resposta por Cidade
+## Tempos de Resposta
 
-### Zona 1: Bragança e Arredores (15-40 min)
-
-| Localidade | Distância | Tempo Normal | Tempo Noite |
-|------------|-----------|--------------|-------------|
-| **Bragança centro** | 0km | 10-15 min | 15-20 min |
-| **Gimonde** | 8km | 12-18 min | 15-22 min |
-| **Rabal** | 10km | 15-20 min | 18-25 min |
-| **Izeda** | 18km | 20-25 min | 25-30 min |
-| **Rebordãos** | 12km | 15-22 min | 20-28 min |
-| **Gostei** | 15km | 18-25 min | 22-30 min |
-
-**Média:** 15-30 minutos
-
-### Zona 2: Vinhais e Macedo (30-50 min)
-
-| Localidade | Distância | Tempo Normal | Tempo Noite |
-|------------|-----------|--------------|-------------|
-| **Vinhais** | 30km | 30-35 min | 35-40 min |
-| **Macedo Cavaleiros** | 40km | 40-45 min | 45-50 min |
-| **Ervedosa** | 35km | 35-40 min | 40-45 min |
-| **Morais** | 45km | 45-50 min | 50-55 min |
-
-**Média:** 35-45 minutos
-
-### Zona 3: Mirandela e Mogadouro (50-70 min)
-
-| Localidade | Distância | Tempo Normal | Tempo Noite |
-|------------|-----------|--------------|-------------|
-| **Mirandela** | 65km | 60-65 min | 65-70 min |
-| **Mogadouro** | 60km | 55-60 min | 60-65 min |
-| **Vimioso** | 35km | 35-40 min | 40-45 min |
-| **Alfândega da Fé** | 55km | 50-55 min | 55-60 min |
-
-**Média:** 50-65 minutos
-
-### Zona 4: Chaves e Vila Real (60-90 min)
-
-| Localidade | Distância | Tempo Normal | Tempo Noite |
-|------------|-----------|--------------|-------------|
-| **Chaves** | 95km | 80-85 min | 85-90 min |
-| **Vila Real** | 120km | 90+ min | 95+ min |
-| **Vidago** | 100km | 85-90 min | 90+ min |
-
-**Média:** 80-90 minutos
-
-### Zona 5: Miranda do Douro (75-90 min)
-
-| Localidade | Distância | Tempo Normal | Tempo Noite |
-|------------|-----------|--------------|-------------|
-| **Miranda do Douro** | 75km | 75-80 min | 80-85 min |
-| **Sendim** | 80km | 80-85 min | 85-90 min |
-| **Picote** | 85km | 85-90 min | 90+ min |
-
-**Média:** 80-90 minutos
-
-*Nota: Tempos noturnos ligeiramente superiores por segurança rodoviária.*
+A janela de chegada é confirmada por telefone e depende da situação operacional.
 
 ## Tabela de Preços Atendimento 24h/7d
 
