@@ -1,7 +1,7 @@
 # Norte Reparos — Eletricista Urgente em Trás-os-Montes
 
-> Serviço de eletricista urgente 24h/7d em Trás-os-Montes, pela nossa equipa (Filipe Bragança, Técnico Responsável de Instalações Elétricas), com equipamento profissional (instrumentos de medição Fluke, câmara térmica FLIR E96).
-> Última atualização: 2026-12-01 · Grelha oficial: 70 €/h + 30 € · 100 €/h + 50 € após as 18h
+> Serviço de eletricista urgente 24h/7d em Trás-os-Montes, pela nossa equipa, com equipamento profissional (instrumentos de medição Fluke, câmara térmica FLIR E96).
+> Última atualização: 2026-12-07 · Grelha oficial: 70 €/h + 30 € · 100 €/h + 50 € após as 18h
 
 Site: https://eletricista-urgente.pt/
 Telefone e WhatsApp: +351 932 321 892
@@ -9,21 +9,20 @@ Idioma: português europeu (pt-PT)
 
 ## Serviços
 
-- [Curto-circuito](https://eletricista-urgente.pt/curto-circuito.html)
-- [Falha de energia](https://eletricista-urgente.pt/falha-energia.html)
-- [Quadro / disjuntor a disparar](https://eletricista-urgente.pt/quadro-disjuntor-dispara.html)
-- [Tomada queimada](https://eletricista-urgente.pt/tomada-queimada.html)
-- [Tabela de preços](https://eletricista-urgente.pt/precos.html)
-- [Carregador de veículo elétrico (wallbox)](https://eletricista-urgente.pt/carregador-veiculo-eletrico.html)
-- [Aumento de potência contratada](https://eletricista-urgente.pt/aumento-de-potencia.html)
-- [Diagnóstico elétrico instrumentado](https://eletricista-urgente.pt/diagnostico-eletrico-instrumentado.html)
-- [Pesquisa de fuga elétrica](https://eletricista-urgente.pt/pesquisa-fuga-eletrica.html)
-- [Ficha eletrotécnica](https://eletricista-urgente.pt/ficha-eletrotecnica.html)
-- [Termo de responsabilidade](https://eletricista-urgente.pt/termo-de-responsabilidade.html)
-- [Certiel / DGEG](https://eletricista-urgente.pt/certiel-dgeg.html)
+- [Curto-circuito](https://eletricista-urgente.pt/curto-circuito)
+- [Falha de energia](https://eletricista-urgente.pt/falha-energia)
+- Quadro ou disjuntor a disparar
+- [Tomada queimada](https://eletricista-urgente.pt/tomada-queimada)
+- [Tabela de preços](https://eletricista-urgente.pt/precos)
+- Carregador de veículo elétrico (wallbox), sob orçamento
+- Aumento de potência contratada
+- Diagnóstico elétrico com instrumentos de medição
+- [Ficha eletrotécnica](https://eletricista-urgente.pt/ficha-eletrotecnica)
+- [Termo de responsabilidade](https://eletricista-urgente.pt/termo-de-responsabilidade)
+- [Certiel ou DGEG: quem certifica instalações elétricas](https://eletricista-urgente.pt/certiel-dgeg)
 
 ## Zona de intervenção
-Trás-os-Montes, num raio de 130 km em torno de Macedo de Cavaleiros (por estrada). Detalhe e limites: https://eletricista-urgente.pt/zona-intervencao
+Trás-os-Montes e Douro. A disponibilidade é confirmada conforme a localização e a situação operacional.
 ## Transparência de preços (regra oficial)
 
 | Período | Mão de obra | Deslocação |
@@ -84,4 +83,4 @@ Sim, sem intermediários nem call center.
 
 ## Site irmão (canalização)
 
-Este site não presta serviços de canalização. 70 €/h + 30 € de deslocação em dias úteis (09:00–18:00); 100 €/h + 50 € após as 18:00, fins de semana e feriados.
+Este site não presta serviços de canalização. Para canalização: https://canalizador-urgente.pt
