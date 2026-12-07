@@ -32,7 +32,7 @@ Services:
   - Falha de terra ou diferencial
 Equipment:
   - Instrumentos de medição Fluke
-  - FLIR E96 (câmara térmica)
+  - câmara térmica FLIR
 QuotePolicy: Sem orçamento gratuito quando é necessária deslocação; estimativa à distância indicativa, não definitiva
 Billing: Fatura com NIF emitida no final de cada trabalho
 Certifications: Eletricista credenciado pela DGEG — Técnico Responsável de Instalações Elétricas, TRIESP n.º 90062. Execução em Baixa Tensão até 41,4 kVA.
