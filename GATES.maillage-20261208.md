@@ -1,7 +1,7 @@
 # GATES — EU maillage + mots-clés (2026-12-08)
 
 BASE: 5c5339e197
-HEAD: (rempli à la clôture)
+HEAD: d925c1414b (commit de code du lot ; ce commit GATES suit)
 BRANCH: feat/maillage-eu-20261208
 Mesures : `_audit/2026-12-08-maillage-mots-cles/` (crawl.py DOM Playwright + routage vercel.json émulé ; analyze.py)
 
