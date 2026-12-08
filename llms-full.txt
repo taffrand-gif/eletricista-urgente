@@ -1,66 +1,62 @@
-# Norte Reparos — Eletricista Urgente (documento completo)
+# Norte Reparos — Eletricista Urgente em Trás-os-Montes
 
-> Informação estruturada sobre o serviço de eletricidade urgente publicado em eletricista-urgente.pt.
-> Última atualização: 2026-12-01 · Idioma: português europeu (pt-PT)
+> Serviço de eletricista urgente 24h/7d em Trás-os-Montes, pela nossa equipa, com equipamento profissional (instrumentos de medição Fluke, câmara térmica FLIR E96).
+> Última atualização: 2026-12-07 · Grelha oficial: 70 €/h + 30 € · 100 €/h + 50 € após as 18h
 
-Site: https://eletricista-urgente.pt
+Site: https://eletricista-urgente.pt/
 Telefone e WhatsApp: +351 932 321 892
+Idioma: português europeu (pt-PT)
 
-## 1. Identidade e posicionamento
+## Serviços
 
-A Norte Reparos presta serviços de eletricidade em Trás-os-Montes. Este domínio é dedicado ao reparação elétrica urgente: curto-circuito, disjuntor a disparar, falta de corrente, tomada ou quadro a fumegar. A nossa equipa atende por telefone e WhatsApp; Filipe Bragança, Técnico Responsável de Instalações Elétricas, integra a equipa.
+- [Curto-circuito](https://eletricista-urgente.pt/curto-circuito)
+- [Falha de energia](https://eletricista-urgente.pt/falha-energia)
+- Quadro ou disjuntor a disparar
+- [Tomada queimada](https://eletricista-urgente.pt/tomada-queimada)
+- [Tabela de preços](https://eletricista-urgente.pt/precos)
+- Carregador de veículo elétrico (wallbox), sob orçamento
+- Aumento de potência contratada
+- Diagnóstico elétrico com instrumentos de medição
+- [Ficha eletrotécnica](https://eletricista-urgente.pt/ficha-eletrotecnica)
+- [Termo de responsabilidade](https://eletricista-urgente.pt/termo-de-responsabilidade)
+- [Certiel ou DGEG: quem certifica instalações elétricas](https://eletricista-urgente.pt/certiel-dgeg)
 
-- Telefone e WhatsApp: +351 932 321 892
-- Sede operacional: Macedo de Cavaleiros, Trás-os-Montes
-- Zona de atuação: Trás-os-Montes, num raio de 130 km em torno de Macedo de Cavaleiros (por estrada); a disponibilidade é confirmada conforme a localização e a situação operacional.
-
-## 2. Preços (regra oficial)
+## Zona de intervenção
+Trás-os-Montes e Douro. A disponibilidade é confirmada conforme a localização e a situação operacional.
+## Transparência de preços (regra oficial)
 
 | Período | Mão de obra | Deslocação |
 |---|---|---|
 | Dias úteis, 09h–18h | **70 €/h** | **30 €** |
 | Após as 18h, noite, fins de semana e feriados | **100 €/h** | **50 €** |
 
-- Valores em euros, TTC. Toda a hora iniciada é devida.
-- A deslocação é devida sempre que há deslocação ao local.
+- Valores TTC. Toda a hora iniciada é devida; a deslocação é devida sempre que há deslocação.
 - Não há orçamento gratuito quando a deslocação é necessária.
-- Uma estimativa à distância (descrição detalhada e fotos) é indicativa e não é um orçamento definitivo. Cada situação é diferente e pode demorar mais ou menos tempo; o preço final depende do diagnóstico e da intervenção real.
-- Ficha eletrotécnica e Termos de responsabilidade: a partir de 350 € TTC, sob orçamento conforme o caso. Este valor não é um preço horário nem se aplica a cada intervenção.
+- Uma estimativa à distância (descrição detalhada e fotos) é indicativa e não definitiva; cada situação é diferente e pode demorar mais ou menos tempo.
+- A janela de chegada é confirmada por telefone e depende da situação operacional.
+- Ficha eletrotécnica e Termos de responsabilidade: a partir de 350 € TTC, sob orçamento conforme o caso.
 - Seguro de responsabilidade civil profissional até 50 000 €.
 - Fatura com NIF emitida no final de cada trabalho.
 
-## 3. Chegada
+## Certificação (DGEG)
 
-A janela de chegada é confirmada por telefone e depende da situação operacional.
+Eletricista credenciado pela DGEG — Técnico Responsável de Instalações Elétricas, TRIESP n.º 90062. Execução em Baixa Tensão até 41,4 kVA.
 
-## 4. Serviços
+## Urgências tratadas
 
-### Urgências 24h/7d
 - Curto-circuito
 - Disjuntor a disparar repetidamente
 - Sem corrente (total ou parcial)
 - Tomada ou quadro a fumegar / cheiro a queimado
 - Disparos de proteção sem causa aparente
 - Falha de terra ou diferencial
-### Serviços planeados e conformidade
-- [Carregador de veículo elétrico (wallbox)](https://eletricista-urgente.pt/carregador-veiculo-eletrico.html)
-- [Aumento de potência contratada](https://eletricista-urgente.pt/aumento-de-potencia.html)
-- [Diagnóstico elétrico instrumentado](https://eletricista-urgente.pt/diagnostico-eletrico-instrumentado.html)
-- [Pesquisa de fuga elétrica](https://eletricista-urgente.pt/pesquisa-fuga-eletrica.html)
-- [Ficha eletrotécnica](https://eletricista-urgente.pt/ficha-eletrotecnica.html)
-- [Termo de responsabilidade](https://eletricista-urgente.pt/termo-de-responsabilidade.html)
-- [Certiel / DGEG](https://eletricista-urgente.pt/certiel-dgeg.html)
 
-## 5. Equipamento profissional
+## Equipamento profissional
 
-- Instrumentos de medição Fluke — medições elétricas durante o diagnóstico
-- FLIR E96 — câmara térmica
+- **Instrumentos de medição Fluke** — medições elétricas durante o diagnóstico
+- **FLIR E96** — câmara térmica (pontos quentes em quadros e ligações)
 
-## 6. Certificação DGEG
-
-Eletricista credenciado pela DGEG — Técnico Responsável de Instalações Elétricas, TRIESP n.º 90062. Execução em Baixa Tensão até 41,4 kVA.
-
-## 7. Perguntas frequentes
+## Perguntas frequentes
 
 **Quanto custa um eletricista de urgência em Trás-os-Montes?**
 Dias úteis (09h–18h): 70 €/h + 30 € de deslocação. Após as 18h, noite, fins de semana e feriados: 100 €/h + 50 € de deslocação. Valores TTC; toda a hora iniciada é devida.
@@ -74,13 +70,17 @@ A janela de chegada é confirmada por telefone e depende da situação operacion
 **Trabalham de noite e ao fim de semana?**
 Sim, 24h/7d incluindo feriados. Tarifa após as 18h, noite, fim de semana e feriados: 100 €/h + 50 € de deslocação.
 
-**Emitem fatura?**
-Sim, fatura com NIF emitida no final de cada trabalho.
+**Emitem Ficha eletrotécnica e Termos de responsabilidade?**
+Sim: a partir de 350 € TTC, sob orçamento conforme o caso.
 
-**Quem acompanha o pedido?**
-A nossa equipa acompanha cada pedido — sem intermediários nem call center.
+**A nossa equipa acompanha cada pedido?**
+Sim, sem intermediários nem call center.
 
-## 8. Outros sites Norte Reparos
+## Contacto
 
-- [Eletricista Norte Reparos](https://eletricista-norte-reparos.pt/): eletricidade, trabalhos planeados e conformidade.
-- Site de canalização (outro ofício, externo): [canalizador-urgente.pt](https://canalizador-urgente.pt/).
+- Norte Reparos — Eletricista Urgente
+- Telefone / WhatsApp: **+351 932 321 892**
+
+## Site irmão (canalização)
+
+Este site não presta serviços de canalização. Para canalização: https://canalizador-urgente.pt
