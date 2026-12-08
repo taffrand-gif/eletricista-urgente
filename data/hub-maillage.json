@@ -1,0 +1,1231 @@
+{
+ "districts": [
+  {
+   "name": "Bragança",
+   "concelhos": [
+    {
+     "name": "Alfândega da Fé",
+     "slug": "alfandega-da-fe",
+     "links": [
+      {
+       "href": "/concelhos/alfandega-da-fe",
+       "text": "Eletricista urgente em Alfândega da Fé"
+      },
+      {
+       "href": "/eletricista-avaria-eletrica-alfandega-da-fe",
+       "text": "Eletricista Profissional em Avaria Eletrica Alfandega Da Fe"
+      },
+      {
+       "href": "/eletricista-iluminacao-led-alfandega-da-fe",
+       "text": "Eletricista Profissional em Iluminacao Led Alfandega Da Fe"
+      },
+      {
+       "href": "/eletricista-quadro-eletrico-alfandega-da-fe",
+       "text": "Eletricista Profissional em Quadro Eletrico Alfandega Da Fe"
+      }
+     ]
+    },
+    {
+     "name": "Bragança",
+     "slug": "braganca",
+     "links": [
+      {
+       "href": "/eletricista-braganca",
+       "text": "Eletricista Bragança — Preços Fixos"
+      },
+      {
+       "href": "/concelhos/braganca",
+       "text": "Eletricista urgente em Bragança"
+      },
+      {
+       "href": "/eletricista-avaria-eletrica-braganca",
+       "text": "Eletricista Profissional em Avaria Eletrica Braganca"
+      },
+      {
+       "href": "/eletricista-tomada-interruptor-braganca",
+       "text": "Eletricista Profissional em Tomada Interruptor Braganca"
+      },
+      {
+       "href": "/villages/braganca-donai",
+       "text": "⚡ Eletricista Urgente em Donai (Bragança)"
+      },
+      {
+       "href": "/villages/braganca-espinhosela",
+       "text": "⚡ Eletricista Urgente em Espinhosela (Bragança)"
+      },
+      {
+       "href": "/villages/braganca-gimonde",
+       "text": "⚡ Eletricista Urgente em Gimonde (Bragança)"
+      },
+      {
+       "href": "/villages/braganca-nogueira",
+       "text": "⚡ Eletricista Urgente em Nogueira (Bragança)"
+      },
+      {
+       "href": "/villages/braganca-rabal",
+       "text": "⚡ Eletricista Urgente em Rabal (Bragança)"
+      },
+      {
+       "href": "/villages/braganca-sao-pedro-de-sarracenos",
+       "text": "⚡ Eletricista Urgente em São Pedro de Sarracenos (Bragança)"
+      }
+     ]
+    },
+    {
+     "name": "Carrazeda de Ansiães",
+     "slug": "carrazeda-de-ansiaes",
+     "links": [
+      {
+       "href": "/concelhos/carrazeda-de-ansiaes",
+       "text": "Eletricista urgente em Carrazeda de Ansiães"
+      },
+      {
+       "href": "/eletricista-iluminacao-exterior-carrazeda-de-ansiaes",
+       "text": "Eletricista Profissional em Iluminacao Exterior Carrazeda De Ansiaes"
+      },
+      {
+       "href": "/eletricista-certificacao-eletrica-carrazeda-de-ansiaes",
+       "text": "Eletricista Profissional em Inspeção Elétrica Carrazeda De Ansiaes"
+      },
+      {
+       "href": "/eletricista-quadro-eletrico-carrazeda-de-ansiaes",
+       "text": "Eletricista Profissional em Quadro Eletrico Carrazeda De Ansiaes"
+      }
+     ]
+    },
+    {
+     "name": "Freixo de Espada à Cinta",
+     "slug": "freixo-de-espada-a-cinta",
+     "links": [
+      {
+       "href": "/concelhos/freixo-de-espada-a-cinta",
+       "text": "Eletricista urgente em Freixo de Espada à Cinta"
+      },
+      {
+       "href": "/eletricista-iluminacao-exterior-freixo-de-espada-a-cinta",
+       "text": "Eletricista Profissional em Iluminacao Exterior Freixo De Espada A Cinta"
+      },
+      {
+       "href": "/eletricista-iluminacao-led-freixo-de-espada-a-cinta",
+       "text": "Eletricista Profissional em Iluminacao Led Freixo De Espada A Cinta"
+      },
+      {
+       "href": "/eletricista-quadro-eletrico-freixo-de-espada-a-cinta",
+       "text": "Eletricista Profissional em Quadro Eletrico Freixo De Espada A Cinta"
+      },
+      {
+       "href": "/eletricista-urgente-freixo-de-espada-a-cinta",
+       "text": "⚡ Eletricista Urgente Freixo de Espada à Cinta 24h"
+      }
+     ]
+    },
+    {
+     "name": "Macedo de Cavaleiros",
+     "slug": "macedo-de-cavaleiros",
+     "links": [
+      {
+       "href": "/concelhos/macedo-de-cavaleiros",
+       "text": "Eletricista urgente em Macedo de Cavaleiros"
+      },
+      {
+       "href": "/eletricista-avaria-eletrica-macedo-de-cavaleiros",
+       "text": "Eletricista Profissional em Avaria Eletrica Macedo De Cavaleiros"
+      },
+      {
+       "href": "/eletricista-iluminacao-led-macedo-de-cavaleiros",
+       "text": "Eletricista Profissional em Iluminacao Led Macedo De Cavaleiros"
+      },
+      {
+       "href": "/eletricista-quadro-eletrico-macedo-de-cavaleiros",
+       "text": "Eletricista Profissional em Quadro Eletrico Macedo De Cavaleiros"
+      },
+      {
+       "href": "/eletricista-urgente-macedo-de-cavaleiros",
+       "text": "Eletricista urgente em Macedo de Cavaleiros"
+      }
+     ]
+    },
+    {
+     "name": "Miranda do Douro",
+     "slug": "miranda-do-douro",
+     "links": [
+      {
+       "href": "/concelhos/miranda-do-douro",
+       "text": "Eletricista urgente em Miranda do Douro"
+      },
+      {
+       "href": "/eletricista-iluminacao-led-miranda-do-douro",
+       "text": "Eletricista Profissional em Iluminacao Led Miranda Do Douro"
+      },
+      {
+       "href": "/eletricista-urgente-miranda-do-douro",
+       "text": "⚡ Eletricista Urgente Miranda do Douro 24h"
+      }
+     ]
+    },
+    {
+     "name": "Mirandela",
+     "slug": "mirandela",
+     "links": [
+      {
+       "href": "/concelhos/mirandela",
+       "text": "Eletricista urgente em Mirandela"
+      },
+      {
+       "href": "/eletricista-iluminacao-led-mirandela",
+       "text": "Eletricista Profissional em Iluminacao Led Mirandela"
+      },
+      {
+       "href": "/eletricista-urgente-mirandela",
+       "text": "Eletricista urgente em Mirandela"
+      },
+      {
+       "href": "/villages/mirandela-carvalhais",
+       "text": "⚡ Eletricista Urgente em Carvalhais (Mirandela)"
+      },
+      {
+       "href": "/villages/mirandela-cedaes",
+       "text": "⚡ Eletricista Urgente em Cedães (Mirandela)"
+      },
+      {
+       "href": "/villages/mirandela-vale-de-juncal",
+       "text": "⚡ Eletricista Urgente em Vale de Juncal (Mirandela)"
+      },
+      {
+       "href": "/villages/mirandela-vila-nova-das-patas",
+       "text": "⚡ Eletricista Urgente em Vila Nova das Patas (Mirandela)"
+      }
+     ]
+    },
+    {
+     "name": "Mogadouro",
+     "slug": "mogadouro",
+     "links": [
+      {
+       "href": "/concelhos/mogadouro",
+       "text": "Eletricista urgente em Mogadouro"
+      },
+      {
+       "href": "/eletricista-tomada-interruptor-mogadouro",
+       "text": "Eletricista Profissional em Tomada Interruptor Mogadouro"
+      },
+      {
+       "href": "/eletricista-urgente-mogadouro",
+       "text": "⚡ Eletricista Urgente Mogadouro 24h"
+      },
+      {
+       "href": "/villages/mogadouro-brunhoso",
+       "text": "⚡ Eletricista Urgente em Brunhoso (Mogadouro)"
+      },
+      {
+       "href": "/villages/mogadouro-castelo-branco",
+       "text": "⚡ Eletricista Urgente em Castelo Branco (Mogadouro)"
+      },
+      {
+       "href": "/villages/mogadouro-penas-roias",
+       "text": "⚡ Eletricista Urgente em Penas Roias (Mogadouro)"
+      },
+      {
+       "href": "/villages/mogadouro-sampaio",
+       "text": "⚡ Eletricista Urgente em Sampaio (Mogadouro)"
+      },
+      {
+       "href": "/villages/mogadouro-soutelo",
+       "text": "⚡ Eletricista Urgente em Soutelo (Mogadouro)"
+      },
+      {
+       "href": "/villages/mogadouro-vale-da-madre",
+       "text": "⚡ Eletricista Urgente em Vale da Madre (Mogadouro)"
+      },
+      {
+       "href": "/villages/mogadouro-vila-de-rei",
+       "text": "⚡ Eletricista Urgente em Vila de Rei (Mogadouro)"
+      }
+     ]
+    },
+    {
+     "name": "Torre de Moncorvo",
+     "slug": "torre-de-moncorvo",
+     "links": [
+      {
+       "href": "/concelhos/torre-de-moncorvo",
+       "text": "Eletricista urgente em Torre de Moncorvo"
+      },
+      {
+       "href": "/eletricista-iluminacao-exterior-torre-de-moncorvo",
+       "text": "Eletricista Profissional em Iluminacao Exterior Torre De Moncorvo"
+      }
+     ]
+    },
+    {
+     "name": "Vila Flor",
+     "slug": "vila-flor",
+     "links": [
+      {
+       "href": "/concelhos/vila-flor",
+       "text": "Eletricista urgente em Vila Flor"
+      },
+      {
+       "href": "/eletricista-iluminacao-exterior-vila-flor",
+       "text": "Eletricista Profissional em Iluminacao Exterior Vila Flor"
+      },
+      {
+       "href": "/eletricista-iluminacao-led-vila-flor",
+       "text": "Eletricista Profissional em Iluminacao Led Vila Flor"
+      }
+     ]
+    },
+    {
+     "name": "Vimioso",
+     "slug": "vimioso",
+     "links": [
+      {
+       "href": "/concelhos/vimioso",
+       "text": "Eletricista urgente em Vimioso"
+      },
+      {
+       "href": "/eletricista-iluminacao-exterior-vimioso",
+       "text": "Eletricista Profissional em Iluminacao Exterior Vimioso"
+      },
+      {
+       "href": "/eletricista-iluminacao-led-izeda",
+       "text": "Eletricista Profissional em Iluminacao Led Izeda"
+      }
+     ]
+    },
+    {
+     "name": "Vinhais",
+     "slug": "vinhais",
+     "links": [
+      {
+       "href": "/concelhos/vinhais",
+       "text": "Eletricista urgente em Vinhais"
+      },
+      {
+       "href": "/eletricista-avaria-eletrica-vinhais",
+       "text": "Eletricista Profissional em Avaria Eletrica Vinhais"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Guarda",
+   "concelhos": [
+    {
+     "name": "Almeida",
+     "slug": "almeida",
+     "links": [
+      {
+       "href": "/concelhos/almeida",
+       "text": "Eletricista urgente em Almeida"
+      }
+     ]
+    },
+    {
+     "name": "Celorico da Beira",
+     "slug": "celorico-da-beira",
+     "links": [
+      {
+       "href": "/concelhos/celorico-da-beira",
+       "text": "Eletricista urgente em Celorico da Beira"
+      }
+     ]
+    },
+    {
+     "name": "Figueira de Castelo Rodrigo",
+     "slug": "figueira-de-castelo-rodrigo",
+     "links": [
+      {
+       "href": "/concelhos/figueira-de-castelo-rodrigo",
+       "text": "Eletricista urgente em Figueira de Castelo Rodrigo"
+      },
+      {
+       "href": "/eletricista-avaria-eletrica-figueira-de-castelo-rodrigo",
+       "text": "Eletricista Profissional em Avaria Eletrica Figueira De Castelo Rodrigo"
+      },
+      {
+       "href": "/eletricista-quadro-eletrico-figueira-de-castelo-rodrigo",
+       "text": "Eletricista Profissional em Quadro Eletrico Figueira De Castelo Rodrigo"
+      },
+      {
+       "href": "/eletricista-certificacao-eletrica-figueira-de-castelo-rodrigo",
+       "text": "Inspeção Elétrica em Figueira de Castelo Rodrigo — Eletricista Profissional"
+      },
+      {
+       "href": "/eletricista-urgente-figueira-de-castelo-rodrigo",
+       "text": "⚡ Eletricista Urgente Figueira de Castelo Rodrigo 24h"
+      }
+     ]
+    },
+    {
+     "name": "Mêda",
+     "slug": "meda",
+     "links": [
+      {
+       "href": "/concelhos/meda",
+       "text": "Eletricista urgente em Mêda"
+      }
+     ]
+    },
+    {
+     "name": "Pinhel",
+     "slug": "pinhel",
+     "links": [
+      {
+       "href": "/concelhos/pinhel",
+       "text": "Eletricista urgente em Pinhel"
+      }
+     ]
+    },
+    {
+     "name": "Trancoso",
+     "slug": "trancoso",
+     "links": [
+      {
+       "href": "/concelhos/trancoso",
+       "text": "Eletricista urgente em Trancoso"
+      }
+     ]
+    },
+    {
+     "name": "Vila Nova de Foz Côa",
+     "slug": "vila-nova-de-foz-coa",
+     "links": [
+      {
+       "href": "/concelhos/vila-nova-de-foz-coa",
+       "text": "Eletricista urgente em Vila Nova de Foz Côa"
+      },
+      {
+       "href": "/eletricista-iluminacao-exterior-vila-nova-de-foz-coa",
+       "text": "Eletricista Profissional em Iluminacao Exterior Vila Nova De Foz Coa"
+      },
+      {
+       "href": "/eletricista-urgente-freixo-de-numao",
+       "text": "⚡ Eletricista Urgente Freixo de Numão 24h"
+      },
+      {
+       "href": "/eletricista-urgente-vila-nova-de-foz-coa",
+       "text": "⚡ Eletricista Urgente Vila Nova de Foz Coa 24h"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Porto",
+   "concelhos": [
+    {
+     "name": "Amarante",
+     "slug": "amarante",
+     "links": [
+      {
+       "href": "/concelhos/amarante",
+       "text": "Eletricista urgente em Amarante"
+      },
+      {
+       "href": "/eletricista-quadro-eletrico-amarante",
+       "text": "Eletricista Profissional em Quadro Eletrico Amarante"
+      },
+      {
+       "href": "/eletricista-urgente-amarante",
+       "text": "⚡ Eletricista Urgente Amarante 24h"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Vila Real",
+   "concelhos": [
+    {
+     "name": "Alijó",
+     "slug": "alijo",
+     "links": [
+      {
+       "href": "/concelhos/alijo",
+       "text": "Eletricista urgente em Alijó"
+      },
+      {
+       "href": "/eletricista-fuga-corrente-alijo",
+       "text": "Eletricista Profissional em Fuga Corrente Alijo"
+      },
+      {
+       "href": "/eletricista-iluminacao-led-alijo",
+       "text": "Eletricista Profissional em Iluminacao Led Alijo"
+      },
+      {
+       "href": "/eletricista-quadro-eletrico-favaios",
+       "text": "Eletricista Profissional em Quadro Eletrico Favaios"
+      },
+      {
+       "href": "/eletricista-urgente-favaios",
+       "text": "⚡ Eletricista Urgente Favaios 24h"
+      },
+      {
+       "href": "/eletricista-urgente-sanfins-do-douro",
+       "text": "⚡ Eletricista Urgente Sanfins do Douro 24h"
+      }
+     ]
+    },
+    {
+     "name": "Boticas",
+     "slug": "boticas",
+     "links": [
+      {
+       "href": "/concelhos/boticas",
+       "text": "Eletricista urgente em Boticas"
+      },
+      {
+       "href": "/eletricista-iluminacao-exterior-boticas",
+       "text": "Eletricista Profissional em Iluminacao Exterior Boticas"
+      },
+      {
+       "href": "/eletricista-iluminacao-led-boticas",
+       "text": "Eletricista Profissional em Iluminacao Led Boticas"
+      },
+      {
+       "href": "/eletricista-urgente-vidago",
+       "text": "⚡ Eletricista Urgente Vidago 24h"
+      }
+     ]
+    },
+    {
+     "name": "Chaves",
+     "slug": "chaves",
+     "links": [
+      {
+       "href": "/concelhos/chaves",
+       "text": "Eletricista urgente em Chaves"
+      },
+      {
+       "href": "/eletricista-urgente-santo-estevao",
+       "text": "⚡ Eletricista Urgente Santo Estêvão 24h"
+      },
+      {
+       "href": "/villages/chaves-seixal",
+       "text": "⚡ Eletricista Urgente em Seixal (Chaves)"
+      },
+      {
+       "href": "/villages/chaves-vilela-seca",
+       "text": "⚡ Eletricista Urgente em Vilela Seca (Chaves)"
+      }
+     ]
+    },
+    {
+     "name": "Mesão Frio",
+     "slug": "mesao-frio",
+     "links": [
+      {
+       "href": "/concelhos/mesao-frio",
+       "text": "Eletricista urgente em Mesão Frio"
+      },
+      {
+       "href": "/eletricista-avaria-eletrica-santa-marinha-do-zezere",
+       "text": "Eletricista Profissional em Avaria Eletrica Santa Marinha Do Zezere"
+      },
+      {
+       "href": "/eletricista-iluminacao-exterior-mesao-frio",
+       "text": "Eletricista Profissional em Iluminacao Exterior Mesao Frio"
+      },
+      {
+       "href": "/eletricista-iluminacao-led-santa-marinha-do-zezere",
+       "text": "Eletricista Profissional em Iluminacao Led Santa Marinha Do Zezere"
+      },
+      {
+       "href": "/eletricista-urgente-santa-marinha-do-zezere",
+       "text": "⚡ Eletricista Urgente Santa Marinha do Zêzere 24h"
+      },
+      {
+       "href": "/villages/mesao-frio-loivos-do-monte",
+       "text": "⚡ Eletricista Urgente em Loivos do Monte (Mesão Frio)"
+      },
+      {
+       "href": "/villages/mesao-frio-penajoia",
+       "text": "⚡ Eletricista Urgente em Penajoia (Mesão Frio)"
+      },
+      {
+       "href": "/villages/mesao-frio-santa-marinha-do-zezere",
+       "text": "⚡ Eletricista Urgente em Santa Marinha do Zêzere (Mesão Frio)"
+      },
+      {
+       "href": "/villages/mesao-frio-sedielos",
+       "text": "⚡ Eletricista Urgente em Sedielos (Mesão Frio)"
+      },
+      {
+       "href": "/villages/mesao-frio-sao-joao-de-fontoura",
+       "text": "⚡ Eletricista Urgente em São João de Fontoura (Mesão Frio)"
+      },
+      {
+       "href": "/villages/mesao-frio-sao-martinho-de-mouros",
+       "text": "⚡ Eletricista Urgente em São Martinho de Mouros (Mesão Frio)"
+      }
+     ]
+    },
+    {
+     "name": "Mondim de Basto",
+     "slug": "mondim-de-basto",
+     "links": [
+      {
+       "href": "/eletricista-quadro-eletrico-mondim-de-basto",
+       "text": "Eletricista Profissional em Quadro Eletrico Mondim De Basto"
+      },
+      {
+       "href": "/eletricista-tomada-interruptor-mondim-de-basto",
+       "text": "Eletricista Profissional em Tomada Interruptor Mondim De Basto"
+      }
+     ]
+    },
+    {
+     "name": "Montalegre",
+     "slug": "montalegre",
+     "links": [
+      {
+       "href": "/concelhos/montalegre",
+       "text": "Eletricista urgente em Montalegre"
+      },
+      {
+       "href": "/villages/montalegre-covelaes",
+       "text": "⚡ Eletricista Urgente em Covelães (Montalegre)"
+      },
+      {
+       "href": "/villages/montalegre-padornelos",
+       "text": "⚡ Eletricista Urgente em Padornelos (Montalegre)"
+      }
+     ]
+    },
+    {
+     "name": "Murça",
+     "slug": "murca",
+     "links": [
+      {
+       "href": "/concelhos/murca",
+       "text": "Eletricista urgente em Murça"
+      },
+      {
+       "href": "/eletricista-urgente-murca",
+       "text": "⚡ Eletricista Urgente Murça 24h"
+      },
+      {
+       "href": "/villages/murca-carva",
+       "text": "⚡ Eletricista Urgente em Carva (Murça)"
+      },
+      {
+       "href": "/villages/murca-fiolhoso",
+       "text": "⚡ Eletricista Urgente em Fiolhoso (Murça)"
+      },
+      {
+       "href": "/villages/murca-noura",
+       "text": "⚡ Eletricista Urgente em Noura (Murça)"
+      },
+      {
+       "href": "/villages/murca-palheiros",
+       "text": "⚡ Eletricista Urgente em Palheiros (Murça)"
+      },
+      {
+       "href": "/villages/murca-santa-eugenia",
+       "text": "⚡ Eletricista Urgente em Santa Eugénia (Murça)"
+      },
+      {
+       "href": "/villages/murca-valongo-de-milhais",
+       "text": "⚡ Eletricista Urgente em Valongo de Milhais (Murça)"
+      }
+     ]
+    },
+    {
+     "name": "Peso da Régua",
+     "slug": "peso-da-regua",
+     "links": [
+      {
+       "href": "/concelhos/peso-da-regua",
+       "text": "Eletricista urgente em Peso da Régua"
+      },
+      {
+       "href": "/eletricista-quadro-eletrico-peso-da-regua",
+       "text": "Eletricista Profissional em Quadro Eletrico Peso Da Regua"
+      }
+     ]
+    },
+    {
+     "name": "Ribeira de Pena",
+     "slug": "ribeira-de-pena",
+     "links": [
+      {
+       "href": "/concelhos/ribeira-de-pena",
+       "text": "Eletricista urgente em Ribeira de Pena"
+      },
+      {
+       "href": "/eletricista-avaria-eletrica-ribeira-de-pena",
+       "text": "Eletricista Profissional em Avaria Eletrica Ribeira De Pena"
+      },
+      {
+       "href": "/eletricista-certificacao-eletrica-ribeira-de-pena",
+       "text": "Eletricista Profissional em Inspeção Elétrica Ribeira De Pena"
+      },
+      {
+       "href": "/eletricista-tomada-interruptor-ribeira-de-pena",
+       "text": "Eletricista Profissional em Tomada Interruptor Ribeira De Pena"
+      },
+      {
+       "href": "/eletricista-urgente-cerva",
+       "text": "⚡ Eletricista Urgente Cerva 24h"
+      }
+     ]
+    },
+    {
+     "name": "Sabrosa",
+     "slug": "sabrosa",
+     "links": [
+      {
+       "href": "/concelhos/sabrosa",
+       "text": "Eletricista urgente em Sabrosa"
+      },
+      {
+       "href": "/eletricista-avaria-eletrica-sabrosa",
+       "text": "Eletricista Profissional em Avaria Eletrica Sabrosa"
+      },
+      {
+       "href": "/eletricista-avaria-eletrica-sao-martinho-de-anta",
+       "text": "Eletricista Profissional em Avaria Eletrica Sao Martinho De Anta"
+      },
+      {
+       "href": "/eletricista-urgente-sabrosa",
+       "text": "⚡ Eletricista Urgente Sabrosa 24h"
+      }
+     ]
+    },
+    {
+     "name": "Santa Marta de Penaguião",
+     "slug": "santa-marta-de-penaguiao",
+     "links": [
+      {
+       "href": "/concelhos/santa-marta-de-penaguiao",
+       "text": "Eletricista urgente em Santa Marta de Penaguião"
+      },
+      {
+       "href": "/eletricista-fuga-corrente-santa-marta-de-penaguiao",
+       "text": "Eletricista Profissional em Fuga Corrente Santa Marta De Penaguiao"
+      },
+      {
+       "href": "/eletricista-iluminacao-exterior-santa-marta-de-penaguiao",
+       "text": "Eletricista Profissional em Iluminacao Exterior Santa Marta De Penaguiao"
+      },
+      {
+       "href": "/eletricista-certificacao-eletrica-santa-marta-de-penaguiao",
+       "text": "Eletricista Profissional em Inspeção Elétrica Santa Marta De Penaguiao"
+      },
+      {
+       "href": "/eletricista-urgente-santa-marta-de-penaguiao",
+       "text": "⚡ Eletricista Urgente Santa Marta de Penaguião 24h"
+      }
+     ]
+    },
+    {
+     "name": "Valpaços",
+     "slug": "valpacos",
+     "links": [
+      {
+       "href": "/concelhos/valpacos",
+       "text": "Eletricista urgente em Valpaços"
+      },
+      {
+       "href": "/eletricista-avaria-eletrica-carrazedo-de-montenegro",
+       "text": "Eletricista Profissional em Avaria Eletrica Carrazedo De Montenegro"
+      },
+      {
+       "href": "/eletricista-quadro-eletrico-vilarandelo",
+       "text": "Eletricista Profissional em Quadro Eletrico Vilarandelo"
+      },
+      {
+       "href": "/eletricista-urgente-vilarandelo",
+       "text": "⚡ Eletricista Urgente Vilarandelo 24h"
+      },
+      {
+       "href": "/villages/valpacos-bouca",
+       "text": "⚡ Eletricista Urgente em Bouça (Valpaços)"
+      },
+      {
+       "href": "/villages/valpacos-crasto",
+       "text": "⚡ Eletricista Urgente em Crasto (Valpaços)"
+      },
+      {
+       "href": "/villages/valpacos-ervoes",
+       "text": "⚡ Eletricista Urgente em Ervões (Valpaços)"
+      },
+      {
+       "href": "/villages/valpacos-fornos-do-pinhal",
+       "text": "⚡ Eletricista Urgente em Fornos do Pinhal (Valpaços)"
+      },
+      {
+       "href": "/villages/valpacos-santiago-da-ribeira-de-alhariz",
+       "text": "⚡ Eletricista Urgente em Santiago da Ribeira de Alhariz (Valpaços)"
+      }
+     ]
+    },
+    {
+     "name": "Vila Pouca de Aguiar",
+     "slug": "vila-pouca-de-aguiar",
+     "links": [
+      {
+       "href": "/concelhos/vila-pouca-de-aguiar",
+       "text": "Eletricista urgente em Vila Pouca de Aguiar"
+      },
+      {
+       "href": "/eletricista-iluminacao-exterior-vila-pouca-de-aguiar",
+       "text": "Eletricista Profissional em Iluminacao Exterior Vila Pouca De Aguiar"
+      },
+      {
+       "href": "/eletricista-certificacao-eletrica-vila-pouca-de-aguiar",
+       "text": "Eletricista Profissional em Inspeção Elétrica Vila Pouca De Aguiar"
+      }
+     ]
+    },
+    {
+     "name": "Vila Real",
+     "slug": "vila-real",
+     "links": [
+      {
+       "href": "/concelhos/vila-real",
+       "text": "Eletricista urgente em Vila Real"
+      },
+      {
+       "href": "/eletricista-avaria-eletrica-vila-real",
+       "text": "Eletricista Profissional em Avaria Eletrica Vila Real"
+      },
+      {
+       "href": "/eletricista-urgente-moucos",
+       "text": "⚡ Eletricista Urgente Mouçós 24h"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Viseu",
+   "concelhos": [
+    {
+     "name": "Armamar",
+     "slug": "armamar",
+     "links": [
+      {
+       "href": "/concelhos/armamar",
+       "text": "Eletricista urgente em Armamar"
+      },
+      {
+       "href": "/eletricista-iluminacao-exterior-armamar",
+       "text": "Eletricista Profissional em Iluminacao Exterior Armamar"
+      },
+      {
+       "href": "/eletricista-urgente-armamar",
+       "text": "⚡ Eletricista Urgente Armamar 24h"
+      }
+     ]
+    },
+    {
+     "name": "Lamego",
+     "slug": "lamego",
+     "links": [
+      {
+       "href": "/concelhos/lamego",
+       "text": "Eletricista urgente em Lamego"
+      },
+      {
+       "href": "/eletricista-iluminacao-exterior-lamego",
+       "text": "Eletricista Profissional em Iluminacao Exterior Lamego"
+      },
+      {
+       "href": "/eletricista-urgente-lalim",
+       "text": "⚡ Eletricista Urgente Lalim 24h"
+      },
+      {
+       "href": "/villages/lamego-bairro-social-de-alvoracaes",
+       "text": "⚡ Eletricista Urgente em Bairro Social de Alvoraçães (Lamego)"
+      },
+      {
+       "href": "/villages/lamego-cepoes",
+       "text": "⚡ Eletricista Urgente em Cepões (Lamego)"
+      },
+      {
+       "href": "/villages/lamego-gouviaes",
+       "text": "⚡ Eletricista Urgente em Gouviães (Lamego)"
+      },
+      {
+       "href": "/villages/lamego-lalim",
+       "text": "⚡ Eletricista Urgente em Lalim (Lamego)"
+      },
+      {
+       "href": "/villages/lamego-penude",
+       "text": "⚡ Eletricista Urgente em Penude (Lamego)"
+      },
+      {
+       "href": "/villages/lamego-sande",
+       "text": "⚡ Eletricista Urgente em Sande (Lamego)"
+      },
+      {
+       "href": "/villages/lamego-ucanha",
+       "text": "⚡ Eletricista Urgente em Ucanha (Lamego)"
+      },
+      {
+       "href": "/villages/lamego-vila-nova-de-souto-d-el-rei",
+       "text": "⚡ Eletricista Urgente em Vila Nova de Souto d'El-Rei (Lamego)"
+      }
+     ]
+    },
+    {
+     "name": "Penedono",
+     "slug": "penedono",
+     "links": [
+      {
+       "href": "/concelhos/penedono",
+       "text": "Eletricista urgente em Penedono"
+      },
+      {
+       "href": "/eletricista-avaria-eletrica-penedono",
+       "text": "Eletricista Profissional em Avaria Eletrica Penedono"
+      },
+      {
+       "href": "/eletricista-iluminacao-led-penedono",
+       "text": "Eletricista Profissional em Iluminacao Led Penedono"
+      },
+      {
+       "href": "/eletricista-certificacao-eletrica-penedono",
+       "text": "Eletricista Profissional em Inspeção Elétrica Penedono"
+      },
+      {
+       "href": "/eletricista-urgente-penedono",
+       "text": "⚡ Eletricista Urgente Penedono 24h"
+      }
+     ]
+    },
+    {
+     "name": "São João da Pesqueira",
+     "slug": "sao-joao-da-pesqueira",
+     "links": [
+      {
+       "href": "/concelhos/sao-joao-da-pesqueira",
+       "text": "Eletricista urgente em São João da Pesqueira"
+      },
+      {
+       "href": "/eletricista-avaria-eletrica-sao-joao-da-pesqueira",
+       "text": "Eletricista Profissional em Avaria Eletrica Sao Joao Da Pesqueira"
+      },
+      {
+       "href": "/eletricista-avaria-eletrica-trevoes",
+       "text": "Eletricista Profissional em Avaria Eletrica Trevoes"
+      },
+      {
+       "href": "/eletricista-iluminacao-led-sao-joao-da-pesqueira",
+       "text": "Eletricista Profissional em Iluminacao Led Sao Joao Da Pesqueira"
+      },
+      {
+       "href": "/eletricista-tomada-interruptor-sao-joao-da-pesqueira",
+       "text": "Eletricista Profissional em Tomada Interruptor Sao Joao Da Pesqueira"
+      },
+      {
+       "href": "/eletricista-tomada-interruptor-trevoes",
+       "text": "Eletricista Profissional em Tomada Interruptor Trevoes"
+      },
+      {
+       "href": "/eletricista-urgente-ervedosa-do-douro",
+       "text": "⚡ Eletricista Urgente Ervedosa do Douro 24h"
+      },
+      {
+       "href": "/eletricista-urgente-sao-joao-da-pesqueira",
+       "text": "⚡ Eletricista Urgente São João da Pesqueira 24h"
+      }
+     ]
+    },
+    {
+     "name": "Sernancelhe",
+     "slug": "sernancelhe",
+     "links": [
+      {
+       "href": "/concelhos/sernancelhe",
+       "text": "Eletricista urgente em Sernancelhe"
+      },
+      {
+       "href": "/eletricista-iluminacao-led-sernancelhe",
+       "text": "Eletricista Profissional em Iluminacao Led Sernancelhe"
+      },
+      {
+       "href": "/eletricista-certificacao-eletrica-sernancelhe",
+       "text": "Eletricista Profissional em Inspeção Elétrica Sernancelhe"
+      },
+      {
+       "href": "/eletricista-quadro-eletrico-sernancelhe",
+       "text": "Eletricista Profissional em Quadro Eletrico Sernancelhe"
+      },
+      {
+       "href": "/eletricista-tomada-interruptor-sernancelhe",
+       "text": "Eletricista Profissional em Tomada Interruptor Sernancelhe"
+      },
+      {
+       "href": "/villages/sernancelhe-guilheiro",
+       "text": "⚡ Eletricista Urgente em Guilheiro (Sernancelhe)"
+      },
+      {
+       "href": "/villages/sernancelhe-sebadelhe-de-serra",
+       "text": "⚡ Eletricista Urgente em Sebadelhe de Serra (Sernancelhe)"
+      }
+     ]
+    },
+    {
+     "name": "Tabuaço",
+     "slug": "tabuaco",
+     "links": [
+      {
+       "href": "/concelhos/tabuaco",
+       "text": "Eletricista urgente em Tabuaço"
+      }
+     ]
+    },
+    {
+     "name": "Tarouca",
+     "slug": "tarouca",
+     "links": [
+      {
+       "href": "/concelhos/tarouca",
+       "text": "Eletricista urgente em Tarouca"
+      },
+      {
+       "href": "/eletricista-iluminacao-exterior-tarouca",
+       "text": "Eletricista Profissional em Iluminacao Exterior Tarouca"
+      },
+      {
+       "href": "/eletricista-certificacao-eletrica-tarouca",
+       "text": "Inspeção Elétrica em Tarouca — Eletricista Profissional"
+      },
+      {
+       "href": "/eletricista-urgente-sao-joao-de-tarouca",
+       "text": "⚡ Eletricista Urgente São João de Tarouca 24h"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "title": "Urgências e avarias",
+   "links": [
+    {
+     "href": "/blog/curto-circuito-causas",
+     "text": "Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)"
+    },
+    {
+     "href": "/blog/curto-circuito",
+     "text": "Curto-Circuito: O Que É, Causas e Como Prevenir"
+    },
+    {
+     "href": "/blog/disjuntor-desarma",
+     "text": "Disjuntor Desarma Sempre: 7 Causas e Como Resolver (2026)"
+    },
+    {
+     "href": "/blog/disjuntor-desarma-causas",
+     "text": "Disjuntor Desarma: 12 Causas e Como Resolver (2026)"
+    },
+    {
+     "href": "/blog/disjuntor-dispara-noite-causas-solucoes",
+     "text": "Disjuntor Dispara à Noite em Trás-os-Montes: Causas e Soluções"
+    },
+    {
+     "href": "/eletricista-fuga-corrente-pedras-salgadas",
+     "text": "Fuga de Corrente em Pedras Salgadas — Eletricista Profissional"
+    },
+    {
+     "href": "/eletricista-fuga-corrente-trevoes",
+     "text": "Fuga de Corrente em Trevoes — Eletricista Profissional"
+    },
+    {
+     "href": "/preco-eletricista-urgente-braganca-2026",
+     "text": "Preço de Eletricista Urgente em Bragança — 2026"
+    },
+    {
+     "href": "/preco-eletricista-urgente-chaves-2026",
+     "text": "Preço de Eletricista Urgente em Chaves — 2026"
+    },
+    {
+     "href": "/preco-eletricista-urgente-mirandela-2026",
+     "text": "Preço de Eletricista Urgente em Mirandela — 2026"
+    },
+    {
+     "href": "/blog/urgencia-eletrica-o-que-fazer-antes",
+     "text": "Urgência Elétrica: O Que Fazer Antes Eletricista Chegar"
+    },
+    {
+     "href": "/blog/candeeiro-caiu-curto",
+     "text": "⚡ Candeeiro Caiu e Fez Curto: Diagnóstico e orçamento por escrito antes de qualquer intervenção"
+    },
+    {
+     "href": "/blog/curto-circuito-banho",
+     "text": "⚡ Curto-Circuito na Casa de Banho: Diagnóstico e Orçamento por Escrito"
+    },
+    {
+     "href": "/blog/disjuntor-nao-rearma",
+     "text": "⚡ Disjuntor Não Rearma: 5 Causas + Solução Urgente"
+    },
+    {
+     "href": "/eletricista-urgente-marco-de-canaveses",
+     "text": "⚡ Eletricista Urgente Marco de Canaveses 24h"
+    },
+    {
+     "href": "/blog/eletricista-urgente-braganca-24h-premium",
+     "text": "⚡ Emergência Elétrica em Bragança?"
+    },
+    {
+     "href": "/quadro-disjuntor-dispara",
+     "text": "⚡ O Quadro Dispara? Porquê o Disjuntor Salta e Como Resolver"
+    },
+    {
+     "href": "/blog/sem-luz-casa-toda",
+     "text": "⚡ Sem Luz em Casa Toda: Resposta Urgente 24h"
+    }
+   ]
+  },
+  {
+   "title": "Guias práticos",
+   "links": [
+    {
+     "href": "/calculadora-de-preco",
+     "text": "⚡ Calculadora de Preço - Eletricista Urgente"
+    },
+    {
+     "href": "/precos",
+     "text": "💰 Tabela de Preços 2026"
+    }
+   ]
+  },
+  {
+   "title": "Artigos do blog",
+   "links": [
+    {
+     "href": "/blog/alarme-incendio-obrigatorio",
+     "text": "Alarme de Incêndio Obrigatório? Guia Completo 2026"
+    },
+    {
+     "href": "/blog/cabo-eletrico-danificado-arranjar",
+     "text": "Cabo Elétrico Danificado? Como Identificar e Arranjar"
+    },
+    {
+     "href": "/blog/instalar-campainha",
+     "text": "Como Instalar Campainha: Guia Completo (Com e Sem Fios)"
+    },
+    {
+     "href": "/blog/instalar-tomada-exterior",
+     "text": "Como Instalar Tomada no Exterior: Guia Completo IP65 (2026)"
+    },
+    {
+     "href": "/blog/instalar-ventilador-teto",
+     "text": "Como Instalar Ventilador de Teto: Guia Completo Passo a Passo (2026)"
+    },
+    {
+     "href": "/blog/instalar-ventoinha-teto",
+     "text": "Como Instalar Ventoinha de Teto: Guia Completo (2026)"
+    },
+    {
+     "href": "/blog/ligar-placa-inducao",
+     "text": "Como Ligar Placa de Indução: Guia Completo de Instalação"
+    },
+    {
+     "href": "/blog/extensao-eletrica-segura",
+     "text": "Como Usar Extensão Elétrica em Segurança: 10 Regras"
+    },
+    {
+     "href": "/blog/eletricista-vs-bricolagem-quando-chamar",
+     "text": "Eletricista vs Bricolagem: Quando Chamar Profissional"
+    },
+    {
+     "href": "/blog/fusivel-queima-causas",
+     "text": "Fusível Queima: 10 Causas e Como Resolver (2026)"
+    },
+    {
+     "href": "/blog/instalar-detetor-fumo",
+     "text": "Instalar Detetor de Fumo: Guia Completo + Onde Colocar (Salva Vidas)"
+    },
+    {
+     "href": "/blog/instalar-tomada-extra",
+     "text": "Instalar Tomada Extra: Guia Completo e Seguro (2026)"
+    },
+    {
+     "href": "/blog/interruptor-nao-funciona",
+     "text": "Interruptor Não Funciona: 7 Causas e Como Arranjar (2026)"
+    },
+    {
+     "href": "/blog/interruptor-nao-funciona-arranjar",
+     "text": "Interruptor Não Funciona? 7 Causas e Como Arranjar"
+    },
+    {
+     "href": "/blog/luz-pisca-causas-resolver",
+     "text": "Luz Pisca em Casa? 8 Causas e Como Resolver Rápido"
+    },
+    {
+     "href": "/blog/lampada-pisca",
+     "text": "Lâmpada Pisca ou Tremula? 7 Causas e Como Resolver"
+    },
+    {
+     "href": "/blog/lampada-pisca-resolver",
+     "text": "Lâmpada Pisca: 8 Causas e Como Resolver (Guia 2026)"
+    },
+    {
+     "href": "/blog/protecao-sobretensao",
+     "text": "Protetor de Sobretensão: O Que É e Por Que Precisa (2026)"
+    },
+    {
+     "href": "/blog/quadro-eletrico-antigo-modernizar",
+     "text": "Quadro Elétrico Antigo? Quando e Como Modernizar"
+    },
+    {
+     "href": "/blog/cabo-eletrico-tipos",
+     "text": "Tipos de Cabos Elétricos: Guia Completo para Escolher (2026)"
+    },
+    {
+     "href": "/blog/tomada-faisca-perigo",
+     "text": "Tomada Faz Faíscas? 7 Causas e Como Resolver URGENTE"
+    },
+    {
+     "href": "/blog/tomada-nao-funciona",
+     "text": "Tomada Não Funciona: 8 Causas e Soluções (2026)"
+    },
+    {
+     "href": "/blog/diferencial-nao-rearma",
+     "text": "⚡ Diferencial Não Rearma: 6 Causas + Solução"
+    }
+   ]
+  },
+  {
+   "title": "Outras páginas",
+   "links": [
+    {
+     "href": "/eletricista-iluminacao-exterior-marco-de-canaveses",
+     "text": "Eletricista Profissional em Iluminacao Exterior Marco De Canaveses"
+    },
+    {
+     "href": "/eletricista-certificacao-eletrica-carrazedo-de-montenegro",
+     "text": "Inspeção Elétrica em Carrazedo de Montenegro — Eletricista Profissional"
+    },
+    {
+     "href": "/eletricista-certificacao-eletrica-lordelo",
+     "text": "Inspeção Elétrica em Lordelo — Eletricista Profissional"
+    },
+    {
+     "href": "/eletricista-certificacao-eletrica-sanfins-do-douro",
+     "text": "Inspeção Elétrica em Sanfins do Douro — Eletricista Profissional"
+    },
+    {
+     "href": "/perguntas-frequentes",
+     "text": "Perguntas Frequentes"
+    },
+    {
+     "href": "/sobre",
+     "text": "ℹ️ Sobre Nós — Norte Reparos"
+    },
+    {
+     "href": "/indice-a-z",
+     "text": "🗂️ Índice A-Z Completo"
+    }
+   ]
+  }
+ ],
+ "count": 233,
+ "sans_ancre": []
+}
