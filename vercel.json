@@ -1497,6 +1497,11 @@
       "statusCode": 301
     },
     {
+      "source": "/eletricista-urgente-freixo-de-espada-a-cinta",
+      "destination": "/concelhos/freixo-de-espada-a-cinta",
+      "statusCode": 301
+    },
+    {
       "source": "/eletricista-urgente-lamego",
       "destination": "/concelhos/lamego",
       "statusCode": 301
@@ -1512,6 +1517,11 @@
       "statusCode": 301
     },
     {
+      "source": "/eletricista-urgente-murca",
+      "destination": "/concelhos/murca",
+      "statusCode": 301
+    },
+    {
       "source": "/eletricista-urgente-peso-da-regua",
       "destination": "/concelhos/peso-da-regua",
       "statusCode": 301
@@ -1519,6 +1529,11 @@
     {
       "source": "/eletricista-urgente-ribeira-de-pena",
       "destination": "/concelhos/ribeira-de-pena",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-sao-joao-da-pesqueira",
+      "destination": "/concelhos/sao-joao-da-pesqueira",
       "statusCode": 301
     },
     {
@@ -2564,7 +2579,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-freixo-de-espada-a-cinta",
-      "destination": "/eletricista-urgente-freixo-de-espada-a-cinta",
+      "destination": "/concelhos/freixo-de-espada-a-cinta",
       "statusCode": 301
     },
     {
@@ -2659,7 +2674,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-murca",
-      "destination": "/eletricista-urgente-murca",
+      "destination": "/concelhos/murca",
       "statusCode": 301
     },
     {
@@ -2729,7 +2744,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-sao-joao-da-pesqueira",
-      "destination": "/eletricista-urgente-sao-joao-da-pesqueira",
+      "destination": "/concelhos/sao-joao-da-pesqueira",
       "statusCode": 301
     },
     {
@@ -3004,7 +3019,7 @@
     },
     {
       "source": "/eletricista-urgente-mur%C3%A7a",
-      "destination": "/eletricista-urgente-murca",
+      "destination": "/concelhos/murca",
       "statusCode": 301
     },
     {
@@ -3234,7 +3249,7 @@
     },
     {
       "source": "/eletricista-urgente-freixo-de-espada-%C3%A0-cinta",
-      "destination": "/eletricista-urgente-freixo-de-espada-a-cinta",
+      "destination": "/concelhos/freixo-de-espada-a-cinta",
       "statusCode": 301
     },
     {
@@ -3859,7 +3874,7 @@
     },
     {
       "source": "/eletricista-urgente-s%C3%A3o-jo%C3%A3o-da-pesqueira",
-      "destination": "/eletricista-urgente-sao-joao-da-pesqueira",
+      "destination": "/concelhos/sao-joao-da-pesqueira",
       "statusCode": 301
     },
     {
