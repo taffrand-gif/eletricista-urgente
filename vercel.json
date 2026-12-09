@@ -1467,6 +1467,111 @@
   ],
   "redirects": [
     {
+      "source": "/eletricista-urgente-alfandega-da-fe",
+      "destination": "/concelhos/alfandega-da-fe",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-alijo",
+      "destination": "/concelhos/alijo",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-boticas",
+      "destination": "/concelhos/boticas",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-braganca",
+      "destination": "/concelhos/braganca",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-carrazeda-de-ansiaes",
+      "destination": "/concelhos/carrazeda-de-ansiaes",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-chaves",
+      "destination": "/concelhos/chaves",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-lamego",
+      "destination": "/concelhos/lamego",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-mesao-frio",
+      "destination": "/concelhos/mesao-frio",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-montalegre",
+      "destination": "/concelhos/montalegre",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-peso-da-regua",
+      "destination": "/concelhos/peso-da-regua",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-ribeira-de-pena",
+      "destination": "/concelhos/ribeira-de-pena",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-sernancelhe",
+      "destination": "/concelhos/sernancelhe",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-tabuaco",
+      "destination": "/concelhos/tabuaco",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-tarouca",
+      "destination": "/concelhos/tarouca",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-torre-de-moncorvo",
+      "destination": "/concelhos/torre-de-moncorvo",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-valpacos",
+      "destination": "/concelhos/valpacos",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-vila-flor",
+      "destination": "/concelhos/vila-flor",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-vila-pouca-de-aguiar",
+      "destination": "/concelhos/vila-pouca-de-aguiar",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-vila-real",
+      "destination": "/concelhos/vila-real",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-vimioso",
+      "destination": "/concelhos/vimioso",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-vinhais",
+      "destination": "/concelhos/vinhais",
+      "statusCode": 301
+    },
+    {
       "source": "/eletricista-casa-do-povo-e-sede-da-junta-de-freguesia",
       "statusCode": 410,
       "destination": "/"
@@ -2369,12 +2474,12 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-alfandega-da-fe",
-      "destination": "/eletricista-urgente-alfandega-da-fe",
+      "destination": "/concelhos/alfandega-da-fe",
       "statusCode": 301
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-alijo",
-      "destination": "/eletricista-urgente-alijo",
+      "destination": "/concelhos/alijo",
       "statusCode": 301
     },
     {
@@ -2399,7 +2504,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-boticas",
-      "destination": "/eletricista-urgente-boticas",
+      "destination": "/concelhos/boticas",
       "statusCode": 301
     },
     {
@@ -2414,7 +2519,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-carrazeda-de-ansiaes",
-      "destination": "/eletricista-urgente-carrazeda-de-ansiaes",
+      "destination": "/concelhos/carrazeda-de-ansiaes",
       "statusCode": 301
     },
     {
@@ -2434,7 +2539,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-chaves",
-      "destination": "/eletricista-urgente-chaves",
+      "destination": "/concelhos/chaves",
       "statusCode": 301
     },
     {
@@ -2479,7 +2584,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-lamego",
-      "destination": "/eletricista-urgente-lamego",
+      "destination": "/concelhos/lamego",
       "statusCode": 301
     },
     {
@@ -2514,7 +2619,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-mesao-frio",
-      "destination": "/eletricista-urgente-mesao-frio",
+      "destination": "/concelhos/mesao-frio",
       "statusCode": 301
     },
     {
@@ -2544,7 +2649,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-montalegre",
-      "destination": "/eletricista-urgente-montalegre",
+      "destination": "/concelhos/montalegre",
       "statusCode": 301
     },
     {
@@ -2569,7 +2674,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-peso-da-regua",
-      "destination": "/eletricista-urgente-peso-da-regua",
+      "destination": "/concelhos/peso-da-regua",
       "statusCode": 301
     },
     {
@@ -2584,7 +2689,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-ribeira-de-pena",
-      "destination": "/eletricista-urgente-ribeira-de-pena",
+      "destination": "/concelhos/ribeira-de-pena",
       "statusCode": 301
     },
     {
@@ -2649,17 +2754,17 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-sernancelhe",
-      "destination": "/eletricista-urgente-sernancelhe",
+      "destination": "/concelhos/sernancelhe",
       "statusCode": 301
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-tabuaco",
-      "destination": "/eletricista-urgente-tabuaco",
+      "destination": "/concelhos/tabuaco",
       "statusCode": 301
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-tarouca",
-      "destination": "/eletricista-urgente-tarouca",
+      "destination": "/concelhos/tarouca",
       "statusCode": 301
     },
     {
@@ -2669,7 +2774,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-torre-de-moncorvo",
-      "destination": "/eletricista-urgente-torre-de-moncorvo",
+      "destination": "/concelhos/torre-de-moncorvo",
       "statusCode": 301
     },
     {
@@ -2684,7 +2789,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-valpacos",
-      "destination": "/eletricista-urgente-valpacos",
+      "destination": "/concelhos/valpacos",
       "statusCode": 301
     },
     {
@@ -2699,7 +2804,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-vila-flor",
-      "destination": "/eletricista-urgente-vila-flor",
+      "destination": "/concelhos/vila-flor",
       "statusCode": 301
     },
     {
@@ -2714,12 +2819,12 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-vila-pouca-de-aguiar",
-      "destination": "/eletricista-urgente-vila-pouca-de-aguiar",
+      "destination": "/concelhos/vila-pouca-de-aguiar",
       "statusCode": 301
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-vila-real",
-      "destination": "/eletricista-urgente-vila-real",
+      "destination": "/concelhos/vila-real",
       "statusCode": 301
     },
     {
@@ -2734,12 +2839,12 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-vimioso",
-      "destination": "/eletricista-urgente-vimioso",
+      "destination": "/concelhos/vimioso",
       "statusCode": 301
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-vinhais",
-      "destination": "/eletricista-urgente-vinhais",
+      "destination": "/concelhos/vinhais",
       "statusCode": 301
     },
     {
@@ -2764,7 +2869,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-braganca",
-      "destination": "/eletricista-urgente-braganca",
+      "destination": "/concelhos/braganca",
       "statusCode": 301
     },
     {
@@ -2839,7 +2944,7 @@
     },
     {
       "source": "/eletricista-urgente-carrazeda-de-anciaes",
-      "destination": "/eletricista-urgente-carrazeda-de-ansiaes",
+      "destination": "/concelhos/carrazeda-de-ansiaes",
       "statusCode": 301
     },
     {
@@ -2869,12 +2974,12 @@
     },
     {
       "source": "/eletricista-urgente-peso-da-r-gua",
-      "destination": "/eletricista-urgente-peso-da-regua",
+      "destination": "/concelhos/peso-da-regua",
       "statusCode": 301
     },
     {
       "source": "/eletricista-urgente-alij",
-      "destination": "/eletricista-urgente-alijo",
+      "destination": "/concelhos/alijo",
       "statusCode": 301
     },
     {
@@ -3239,7 +3344,7 @@
     },
     {
       "source": "/eletricista-urgente-alij%C3%B3",
-      "destination": "/eletricista-urgente-alijo",
+      "destination": "/concelhos/alijo",
       "statusCode": 301
     },
     {
@@ -3399,7 +3504,7 @@
     },
     {
       "source": "/eletricista-urgente-carrazeda-de-ansi%C3%A3es",
-      "destination": "/eletricista-urgente-carrazeda-de-ansiaes",
+      "destination": "/concelhos/carrazeda-de-ansiaes",
       "statusCode": 301
     },
     {
@@ -3474,7 +3579,7 @@
     },
     {
       "source": "/eletricista-urgente-alf%C3%A2ndega-da-f%C3%A9",
-      "destination": "/eletricista-urgente-alfandega-da-fe",
+      "destination": "/concelhos/alfandega-da-fe",
       "statusCode": 301
     },
     {
@@ -3679,7 +3784,7 @@
     },
     {
       "source": "/eletricista-urgente-tabua%C3%A7o",
-      "destination": "/eletricista-urgente-tabuaco",
+      "destination": "/concelhos/tabuaco",
       "statusCode": 301
     },
     {
