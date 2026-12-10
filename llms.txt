@@ -1,7 +1,7 @@
 # Norte Reparos — Eletricista Urgente em Trás-os-Montes
 
 > Serviço de eletricista urgente 24h/7d em Trás-os-Montes, pela nossa equipa, com equipamento profissional (instrumentos de medição Fluke, câmara térmica FLIR E96).
-> Última atualização: 2026-12-07 · Grelha oficial: 70 €/h + 30 € · 100 €/h + 50 € após as 18h
+> Última atualização: 2026-12-10 · Grelha oficial: 70 €/h + 30 € · 100 €/h + 50 € após as 18h
 
 Site: https://eletricista-urgente.pt/
 Telefone e WhatsApp: +351 932 321 892
@@ -17,9 +17,9 @@ Idioma: português europeu (pt-PT)
 - Carregador de veículo elétrico (wallbox), sob orçamento
 - Aumento de potência contratada
 - Diagnóstico elétrico com instrumentos de medição
-- [Ficha eletrotécnica](https://eletricista-urgente.pt/ficha-eletrotecnica)
-- [Termo de responsabilidade](https://eletricista-urgente.pt/termo-de-responsabilidade)
-- [Certiel ou DGEG: quem certifica instalações elétricas](https://eletricista-urgente.pt/certiel-dgeg)
+- [Ficha eletrotécnica — site de instalação Norte Reparos](https://eletricista-norte-reparos.pt/ficha-eletrotecnica)
+- [Termo de responsabilidade — site de instalação Norte Reparos](https://eletricista-norte-reparos.pt/termo-de-responsabilidade)
+- [Eletricista credenciado DGEG — site de instalação Norte Reparos](https://eletricista-norte-reparos.pt/eletricista-certificado-dgeg)
 
 ## Zona de intervenção
 Trás-os-Montes e Douro. A disponibilidade é confirmada conforme a localização e a situação operacional.
