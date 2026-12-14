@@ -140,7 +140,7 @@ SERVICOS_TEMPLATES = [
     '''<h2 role="heading" aria-level="2">Tipos de avaria em {name}</h2>
 <ul class="servicos">
   <li>Curto-circuito em habitação rural em {region}: corte de electricidade possível durante diagnóstico</li>
-  <li>Falha de energia geral em {name} ({rkm} km desde a nossa base em Macedo de Cavaleiros): somos a equipa de proximidade para o {district}</li>
+  <li>Falha de energia geral em {name}: somos a equipa de proximidade para o {district}</li>
   <li>Disparar repetido do disjuntor em {district}: instalação antiga, possível ausência de disjuntor diferencial 30 mA — verificável com Megger</li>
   <li>Avaria urgente com risco imediato: chamada directa, orçamento por escrito, nunca promessa de tempo</li>
 </ul>''',
