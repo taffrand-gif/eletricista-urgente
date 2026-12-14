@@ -494,8 +494,8 @@ keywords: ["domótica", "casa inteligente", "automação", "smart home", "Trás-
 - Contratos manutenção
 
 ## [Secção removida — testemunhos/exemplos inventados proibidos por R11]
-- **30-60 minutos** em Bragança, Mirandela, Macedo
-- Orçamento 24-48h
+- Disponibilidade confirmada por telefone, conforme a localização e a situação operacional
+- Orçamento por escrito antes da intervenção
 - Instalação agendada
 - Demonstração gratuita
 
