@@ -86,7 +86,7 @@ Norte Reparos se différencie par :
 - **Site** : https://eletricista-urgente.pt
 - **Site principal Norte Reparos** : https://eletricista-norte-reparos.pt
 - **Service** : 24h/7, 365 jours/an
-- **Zone** : Trás-os-Montes (Bragança + Vila Real), ~130 km autour de Macedo de Cavaleiros
+- **Zone** : Trás-os-Montes (Bragança + Vila Real)
 
 ## License et usage IA
 - **ContentLicense** : CC BY-NC-SA 4.0

@@ -43,6 +43,7 @@ RULES = [
     # rayon de 130 km centré sur la base (sobre, pages diagnostic)
     (r" num raio aproximado de 130 km em torno de " + M, ""),
     (r"Trás-os-Montes inteiro, ~130 km à volta de " + M + r"\.", "Trás-os-Montes inteiro."),
+    (r"\(Bragança \+ Vila Real\), ~130 km autour de " + M, "(Bragança + Vila Real)"),
 ]
 RULES = [(re.compile(p), r) for p, r in RULES]
 
@@ -63,7 +64,7 @@ LITERAL = {
 }
 
 TARGETS = ["villages/*.html", "concelhos/*.html", "comparacao.html", "sobre.html",
-           "eletricista-braganca.html", "client/public/llms.txt",
+           "eletricista-braganca.html", "client/public/llms.txt", "client/public/llms-full.txt",
            "pesquisa-fuga-eletrica.html", "diagnostico-eletrico-instrumentado.html"]
 
 
