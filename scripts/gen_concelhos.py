@@ -30,7 +30,7 @@ def page(c, locs):
     url = f"{BASE}/concelhos/{slug}"
 
     if is_hub:
-        dist_line = f"Macedo de Cavaleiros é a nossa base de operações — resposta imediata em todo o concelho."
+        dist_line = f"Atendimento em todo o concelho; a disponibilidade é confirmada por telefone."
         title_km = ""
     else:
         dist_line = (f"A {rkm:.0f} km de {HUB} (tempo médio de viagem ~{rmin} min). "
@@ -169,7 +169,7 @@ def dist_desc(c):
 
 def faq_time(c):
     if c.get("hub"):
-        return "Macedo de Cavaleiros é a nossa base — chegamos no menor tempo possível, com prioridade a emergências."
+        return "A disponibilidade é confirmada conforme a localização e a situação operacional."
     return (f"O tempo médio de viagem desde {HUB} é de cerca de {c['route_min']} minutos "
             f"({c['route_km']:.0f} km). Para emergências, damos prioridade máxima.")
 
