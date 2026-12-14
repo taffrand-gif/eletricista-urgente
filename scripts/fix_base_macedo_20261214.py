@@ -2,8 +2,8 @@
 """Retire la base Macedo des pages servies (décision Filipe 2026-11-29 :
 la base n'est jamais visible ; Macedo reste une ville servie).
 
-Retire : distances « km de Macedo », « base/sede em Macedo », « nossa base »
-(sauf « nossa base na região »). Aucune distance ni zone nouvelle n'est écrite.
+Retire : distances depuis Macedo, mentions de la base ou du siège à Macedo,
+renvois à la base de l'entreprise (sauf la base « na região », sans lieu). Aucune distance ni zone nouvelle n'est écrite.
 Idempotent. --check : liste les fichiers qui changeraient, exit 1 si au moins un.
 """
 import pathlib
