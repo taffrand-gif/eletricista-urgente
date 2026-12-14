@@ -40,6 +40,9 @@ RULES = [
     (r"- Eletricista em " + M + r"\? — Sim, é a nossa ba" + r"se\. Atendimento por telefone\.",
      "- Eletricista em " + M + "? — Sim, " + M + " é uma das localidades servidas. "
      "Atendimento por telefone."),
+    # rayon de 130 km centré sur la base (sobre, pages diagnostic)
+    (r" num raio aproximado de 130 km em torno de " + M, ""),
+    (r"Trás-os-Montes inteiro, ~130 km à volta de " + M + r"\.", "Trás-os-Montes inteiro."),
 ]
 RULES = [(re.compile(p), r) for p, r in RULES]
 
@@ -60,7 +63,14 @@ LITERAL = {
 }
 
 TARGETS = ["villages/*.html", "concelhos/*.html", "comparacao.html", "sobre.html",
-           "eletricista-braganca.html", "client/public/llms.txt"]
+           "eletricista-braganca.html", "client/public/llms.txt",
+           "pesquisa-fuga-eletrica.html", "diagnostico-eletrico-instrumentado.html"]
+
+
+def fix(text):
+    for rx, rep in RULES:
+        text = rx.sub(rep, text)
+    return text
 
 
 def main():
@@ -69,9 +79,7 @@ def main():
     for g in TARGETS:
         for p in sorted(ROOT.glob(g)):
             t = p.read_text(encoding="utf-8")
-            n = t
-            for rx, rep in RULES:
-                n = rx.sub(rep, n)
+            n = fix(t)
             if n != t:
                 changed.append(p.relative_to(ROOT))
                 if not check:
