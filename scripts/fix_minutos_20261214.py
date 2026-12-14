@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Retire les promesses de délai « N-N minutos em …, Macedo » et « Orçamento 24-48h » (blog EU).
+"""Retire les promesses de délai « N-N minutos em …, Macedo » et le délai de devis « 24–48 h » (blog EU).
 Base Macedo jamais visible ; aucune promesse en minutes ; délai de devis absent de BUSINESS-FACTS.
 Remplacement : coverage.public_wording_pt_pt. Idempotent. usage : python3 scripts/fix_minutos_20261214.py [--check]"""
 import pathlib, re, sys
