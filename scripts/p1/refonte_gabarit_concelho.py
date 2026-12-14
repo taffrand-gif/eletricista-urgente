@@ -294,7 +294,7 @@ PORQUE_TEMPLATES = [
     # V2 — focus fiabilité
     '''<h2 role="heading" aria-level="2">Porquê a Norte Reparos como parceiro para {name}</h2>
 <ul>
- <li><strong>Conhecemos a região</strong> — {region_text}, base operacional em Macedo de Cavaleiros.</li>
+ <li><strong>Conhecemos a região</strong> — {region_text}.</li>
  <li><strong>Resposta 24/7</strong> para qualquer avaria eléctrica no concelho de {name} ({district}).</li>
  <li><strong>Discriminação rigorosa</strong>: mão-de-obra 70 €/h ou 100 €/h fora do horário útil, deslocação de 30 € ou 50 € conforme o horário.</li>
  <li><strong>Fatura com NIF + 2 anos de garantia</strong> escrita entregue após a intervenção.</li>

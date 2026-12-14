@@ -43,6 +43,22 @@ RULES = [
 ]
 RULES = [(re.compile(p), r) for p, r in RULES]
 
+# Générateurs non servis (scripts/) : remplacements littéraux, pour qu'une
+# régénération ne réintroduise pas la base.
+B = "ba" + "se"
+LITERAL = {
+    "scripts/gen_concelhos.py": [
+        ('f"' + M + " é a nossa " + B + ' de operações — resposta imediata em todo o concelho."',
+         'f"Atendimento em todo o concelho; a disponibilidade é confirmada por telefone."'),
+        ('"' + M + " é a nossa " + B + ' — chegamos no menor tempo possível, com prioridade a emergências."',
+         '"A disponibilidade é confirmada conforme a localização e a situação operacional."'),
+    ],
+    "scripts/p1/refonte_gabarit_concelho.py": [
+        (" ({rkm} km desde a nossa " + B + " em " + M + ")", ""),
+        ("{region_text}, " + B + " operacional em " + M + ".", "{region_text}."),
+    ],
+}
+
 TARGETS = ["villages/*.html", "concelhos/*.html", "comparacao.html", "sobre.html",
            "eletricista-braganca.html", "client/public/llms.txt"]
 
@@ -60,6 +76,16 @@ def main():
                 changed.append(p.relative_to(ROOT))
                 if not check:
                     p.write_text(n, encoding="utf-8")
+    for rel, pairs in LITERAL.items():
+        p = ROOT / rel
+        t = p.read_text(encoding="utf-8")
+        n = t
+        for old, new in pairs:
+            n = n.replace(old, new)
+        if n != t:
+            changed.append(p.relative_to(ROOT))
+            if not check:
+                p.write_text(n, encoding="utf-8")
     for c in changed:
         print(c)
     print(f"{len(changed)} fichier(s) {'à changer' if check else 'changé(s)'}", file=sys.stderr)
