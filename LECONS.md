@@ -241,7 +241,7 @@ git diff <base>..HEAD | python3 -c "import sys, re; print(len(re.findall(rb'tel:
 ```
 <p data-p1="answer-first" style="...">
   <strong>Em X (Distrito)</strong>, a deslocação é <strong>XX€</strong> —
-  YY km de Macedo de Cavaleiros (ZN). Tarifa horária 70 €, orçamento por
+  YY km de «Macedo de Cavaleiros» (ZN). Tarifa horária 70 €, orçamento por
   escrito antes de qualquer trabalho. Contacto: <strong><a href="tel:+351····1892">+351 932 321 892</a></strong>.
 </p>
 ```
