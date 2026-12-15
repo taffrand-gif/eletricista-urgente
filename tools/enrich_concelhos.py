@@ -203,7 +203,7 @@ def intro_unique(c: dict) -> str:
     name = c["name"]
     km = c.get("route_km") or 0
     minutos = c.get("route_min") or 0
-    dist_str = (f"em {km:.0f} km (rota desde a base em Macedo de Cavaleiros)" if km > 0 else "na base operacional")
+    dist_str = "mediante confirmação por telefone"
     return (
         f"Sim, atendemos urgências elétricas em {name} 24h/7d. "
         f"Curto-circuito, disjuntor que dispara ou falha de energia geral: "
@@ -533,7 +533,7 @@ def write_concelho(c: dict, neighbors: list[str]) -> str:
 <p style="font-size:.8rem;color:#666">Hora de trabalho {TARIF_HORA}€ (mão de obra) em dias úteis ou 100€/h fora desse horário · IVA isento ao abrigo do art. 53.º do CIVA. Preço desde/{h2p}€ referido acima diz respeito à 1.ª hora / 2 horas; deslocação incluída, seja qual for a localidade servida.</p>
 
 <h2 role="heading" aria-level="2">Bairros servidos no concelho de {name}</h2>
-<p>Exemplos de localidades onde chegamos a partir da nossa base em Macedo de Cavaleiros (dados TomTom reais, indicative):</p>
+<p>Exemplos de localidades onde chegamos:</p>
 <table>
  <thead><tr><th>Localidade</th><th>Distância (km)</th></tr></thead>
  <tbody>
@@ -559,7 +559,7 @@ def write_concelho(c: dict, neighbors: list[str]) -> str:
  <li><strong>Equipamento profissional:</strong> multímetro Fluke, detetor de tensão sem contacto, câmara térmica FLIR, testador de isolamento Megger.</li>
  <li><strong>Fatura com NIF</strong> e <strong>garantia 2 anos</strong> sobre mão de obra e peças.</li>
  <li><strong>Seguro de responsabilidade civil</strong> cobrindo a intervenção.</li>
- <li><strong>Conhecemos a região:</strong> base em Macedo de Cavaleiros, cobertura total Trás-os-Montes e Douro.</li>
+ <li><strong>Conhecemos a região:</strong> cobertura total Trás-os-Montes e Douro.</li>
 </ul>
 
 <div class="footer-links" role="navigation" aria-label="Links relacionados">
