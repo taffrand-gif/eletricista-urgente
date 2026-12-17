@@ -1,0 +1,586 @@
+{
+ "eletricista-abacas": {
+  "name": "Abaças",
+  "page": "/eletricista-abacas",
+  "cname": "Vila Real",
+  "concelho": "/concelhos/vila-real",
+  "freg": [
+   [
+    "/eletricista-andraes",
+    "Andrães"
+   ],
+   [
+    "/eletricista-lamas-de-olo",
+    "Lamas de Olo"
+   ],
+   [
+    "/eletricista-lordelo",
+    "Lordelo"
+   ]
+  ]
+ },
+ "eletricista-alvarelhos": {
+  "name": "Alvarelhos",
+  "page": "/eletricista-alvarelhos",
+  "cname": "Valpaços",
+  "concelho": "/concelhos/valpacos",
+  "freg": [
+   [
+    "/eletricista-sao-pedro-de-veiga-de-lila",
+    "São Pedro de Veiga de Lila"
+   ]
+  ]
+ },
+ "eletricista-andraes": {
+  "name": "Andrães",
+  "page": "/eletricista-andraes",
+  "cname": "Vila Real",
+  "concelho": "/concelhos/vila-real",
+  "freg": [
+   [
+    "/eletricista-abacas",
+    "Abaças"
+   ],
+   [
+    "/eletricista-lamas-de-olo",
+    "Lamas de Olo"
+   ],
+   [
+    "/eletricista-lordelo",
+    "Lordelo"
+   ]
+  ]
+ },
+ "eletricista-aveloso": {
+  "name": "Aveloso",
+  "page": "/eletricista-aveloso",
+  "cname": "Mêda",
+  "concelho": "/concelhos/meda",
+  "freg": []
+ },
+ "eletricista-belver": {
+  "name": "Belver",
+  "page": "/eletricista-belver",
+  "cname": "Carrazeda de Ansiães",
+  "concelho": "/concelhos/carrazeda-de-ansiaes",
+  "freg": []
+ },
+ "eletricista-cepoes": {
+  "name": "Cepões",
+  "page": "/eletricista-cepoes",
+  "cname": "Lamego",
+  "concelho": "/concelhos/lamego",
+  "freg": [
+   [
+    "/eletricista-lalim",
+    "Lalim"
+   ],
+   [
+    "/eletricista-melcoes",
+    "Melcões"
+   ]
+  ]
+ },
+ "eletricista-chacim": {
+  "name": "Chacim",
+  "page": "/eletricista-chacim",
+  "cname": null,
+  "concelho": null,
+  "freg": []
+ },
+ "eletricista-curalha": {
+  "name": "Curalha",
+  "page": "/eletricista-curalha",
+  "cname": "Chaves",
+  "concelho": "/concelhos/chaves",
+  "freg": [
+   [
+    "/eletricista-lama-de-arcos",
+    "Lama de Arcos"
+   ],
+   [
+    "/eletricista-mairos",
+    "Mairos"
+   ],
+   [
+    "/eletricista-outeiro-seco",
+    "Outeiro Seco"
+   ],
+   [
+    "/eletricista-povoa-de-agracoes",
+    "Póvoa de Agrações"
+   ],
+   [
+    "/eletricista-santo-antonio-de-monforte",
+    "Santo António de Monforte"
+   ],
+   [
+    "/eletricista-vilar-de-nantes",
+    "Vilar de Nantes"
+   ]
+  ]
+ },
+ "eletricista-escarigo": {
+  "name": "Escarigo",
+  "page": "/eletricista-escarigo",
+  "cname": "Figueira de Castelo Rodrigo",
+  "concelho": "/concelhos/figueira-de-castelo-rodrigo",
+  "freg": []
+ },
+ "eletricista-freixedas": {
+  "name": "Freixedas",
+  "page": "/eletricista-freixedas",
+  "cname": "Pinhel",
+  "concelho": "/concelhos/pinhel",
+  "freg": []
+ },
+ "eletricista-godim": {
+  "name": "Godim",
+  "page": "/eletricista-godim",
+  "cname": "Peso da Régua",
+  "concelho": "/concelhos/peso-da-regua",
+  "freg": []
+ },
+ "eletricista-gouviaes": {
+  "name": "Gouviães",
+  "page": "/eletricista-gouviaes",
+  "cname": "Tarouca",
+  "concelho": "/concelhos/tarouca",
+  "freg": []
+ },
+ "eletricista-horta": {
+  "name": "Horta",
+  "page": "/eletricista-horta",
+  "cname": "Vila Nova de Foz Côa",
+  "concelho": "/concelhos/vila-nova-de-foz-coa",
+  "freg": []
+ },
+ "eletricista-lajeosa-do-mondego": {
+  "name": "Lajeosa do Mondego",
+  "page": "/eletricista-lajeosa-do-mondego",
+  "cname": "Celorico da Beira",
+  "concelho": "/concelhos/celorico-da-beira",
+  "freg": [
+   [
+    "/eletricista-ratoeira",
+    "Ratoeira"
+   ]
+  ]
+ },
+ "eletricista-lalim": {
+  "name": "Lalim",
+  "page": "/eletricista-lalim",
+  "cname": "Lamego",
+  "concelho": "/concelhos/lamego",
+  "freg": [
+   [
+    "/eletricista-cepoes",
+    "Cepões"
+   ],
+   [
+    "/eletricista-melcoes",
+    "Melcões"
+   ]
+  ]
+ },
+ "eletricista-lama-de-arcos": {
+  "name": "Lama de Arcos",
+  "page": "/eletricista-lama-de-arcos",
+  "cname": "Chaves",
+  "concelho": "/concelhos/chaves",
+  "freg": [
+   [
+    "/eletricista-curalha",
+    "Curalha"
+   ],
+   [
+    "/eletricista-mairos",
+    "Mairos"
+   ],
+   [
+    "/eletricista-outeiro-seco",
+    "Outeiro Seco"
+   ],
+   [
+    "/eletricista-povoa-de-agracoes",
+    "Póvoa de Agrações"
+   ],
+   [
+    "/eletricista-santo-antonio-de-monforte",
+    "Santo António de Monforte"
+   ],
+   [
+    "/eletricista-vilar-de-nantes",
+    "Vilar de Nantes"
+   ]
+  ]
+ },
+ "eletricista-lamalonga": {
+  "name": "Lamalonga",
+  "page": "/eletricista-lamalonga",
+  "cname": null,
+  "concelho": null,
+  "freg": []
+ },
+ "eletricista-lamas-de-olo": {
+  "name": "Lamas de Olo",
+  "page": "/eletricista-lamas-de-olo",
+  "cname": "Vila Real",
+  "concelho": "/concelhos/vila-real",
+  "freg": [
+   [
+    "/eletricista-abacas",
+    "Abaças"
+   ],
+   [
+    "/eletricista-andraes",
+    "Andrães"
+   ],
+   [
+    "/eletricista-lordelo",
+    "Lordelo"
+   ]
+  ]
+ },
+ "eletricista-lamas-de-orelhao": {
+  "name": "Lamas de Orelhão",
+  "page": "/eletricista-lamas-de-orelhao",
+  "cname": "Mirandela",
+  "concelho": "/concelhos/mirandela",
+  "freg": [
+   [
+    "/eletricista-vale-de-gouvinhas",
+    "Vale de Gouvinhas"
+   ]
+  ]
+ },
+ "eletricista-larinho": {
+  "name": "Larinho",
+  "page": "/eletricista-larinho",
+  "cname": "Torre de Moncorvo",
+  "concelho": "/concelhos/torre-de-moncorvo",
+  "freg": []
+ },
+ "eletricista-lordelo": {
+  "name": "Lordelo",
+  "page": "/eletricista-lordelo",
+  "cname": "Vila Real",
+  "concelho": "/concelhos/vila-real",
+  "freg": [
+   [
+    "/eletricista-abacas",
+    "Abaças"
+   ],
+   [
+    "/eletricista-andraes",
+    "Andrães"
+   ],
+   [
+    "/eletricista-lamas-de-olo",
+    "Lamas de Olo"
+   ]
+  ]
+ },
+ "eletricista-mairos": {
+  "name": "Mairos",
+  "page": "/eletricista-mairos",
+  "cname": "Chaves",
+  "concelho": "/concelhos/chaves",
+  "freg": [
+   [
+    "/eletricista-curalha",
+    "Curalha"
+   ],
+   [
+    "/eletricista-lama-de-arcos",
+    "Lama de Arcos"
+   ],
+   [
+    "/eletricista-outeiro-seco",
+    "Outeiro Seco"
+   ],
+   [
+    "/eletricista-povoa-de-agracoes",
+    "Póvoa de Agrações"
+   ],
+   [
+    "/eletricista-santo-antonio-de-monforte",
+    "Santo António de Monforte"
+   ],
+   [
+    "/eletricista-vilar-de-nantes",
+    "Vilar de Nantes"
+   ]
+  ]
+ },
+ "eletricista-melcoes": {
+  "name": "Melcões",
+  "page": "/eletricista-melcoes",
+  "cname": "Lamego",
+  "concelho": "/concelhos/lamego",
+  "freg": [
+   [
+    "/eletricista-cepoes",
+    "Cepões"
+   ],
+   [
+    "/eletricista-lalim",
+    "Lalim"
+   ]
+  ]
+ },
+ "eletricista-moimenta": {
+  "name": "Moimenta",
+  "page": "/eletricista-moimenta",
+  "cname": "Vinhais",
+  "concelho": "/concelhos/vinhais",
+  "freg": []
+ },
+ "eletricista-outeiro-seco": {
+  "name": "Outeiro Seco",
+  "page": "/eletricista-outeiro-seco",
+  "cname": "Chaves",
+  "concelho": "/concelhos/chaves",
+  "freg": [
+   [
+    "/eletricista-curalha",
+    "Curalha"
+   ],
+   [
+    "/eletricista-lama-de-arcos",
+    "Lama de Arcos"
+   ],
+   [
+    "/eletricista-mairos",
+    "Mairos"
+   ],
+   [
+    "/eletricista-povoa-de-agracoes",
+    "Póvoa de Agrações"
+   ],
+   [
+    "/eletricista-santo-antonio-de-monforte",
+    "Santo António de Monforte"
+   ],
+   [
+    "/eletricista-vilar-de-nantes",
+    "Vilar de Nantes"
+   ]
+  ]
+ },
+ "eletricista-paradinha-nova": {
+  "name": "Paradinha Nova",
+  "page": "/eletricista-paradinha-nova",
+  "cname": "Bragança",
+  "concelho": "/concelhos/braganca",
+  "freg": [
+   [
+    "/eletricista-rabal",
+    "Rabal"
+   ],
+   [
+    "/eletricista-sao-juliao-de-palacios",
+    "São Julião de Palácios"
+   ]
+  ]
+ },
+ "eletricista-povoa-de-agracoes": {
+  "name": "Póvoa de Agrações",
+  "page": "/eletricista-povoa-de-agracoes",
+  "cname": "Chaves",
+  "concelho": "/concelhos/chaves",
+  "freg": [
+   [
+    "/eletricista-curalha",
+    "Curalha"
+   ],
+   [
+    "/eletricista-lama-de-arcos",
+    "Lama de Arcos"
+   ],
+   [
+    "/eletricista-mairos",
+    "Mairos"
+   ],
+   [
+    "/eletricista-outeiro-seco",
+    "Outeiro Seco"
+   ],
+   [
+    "/eletricista-santo-antonio-de-monforte",
+    "Santo António de Monforte"
+   ],
+   [
+    "/eletricista-vilar-de-nantes",
+    "Vilar de Nantes"
+   ]
+  ]
+ },
+ "eletricista-rabal": {
+  "name": "Rabal",
+  "page": "/eletricista-rabal",
+  "cname": "Bragança",
+  "concelho": "/concelhos/braganca",
+  "freg": [
+   [
+    "/eletricista-paradinha-nova",
+    "Paradinha Nova"
+   ],
+   [
+    "/eletricista-sao-juliao-de-palacios",
+    "São Julião de Palácios"
+   ]
+  ]
+ },
+ "eletricista-ratoeira": {
+  "name": "Ratoeira",
+  "page": "/eletricista-ratoeira",
+  "cname": "Celorico da Beira",
+  "concelho": "/concelhos/celorico-da-beira",
+  "freg": [
+   [
+    "/eletricista-lajeosa-do-mondego",
+    "Lajeosa do Mondego"
+   ]
+  ]
+ },
+ "eletricista-santa-eugenia": {
+  "name": "Santa Eugénia",
+  "page": "/eletricista-santa-eugenia",
+  "cname": "Alijó",
+  "concelho": "/concelhos/alijo",
+  "freg": []
+ },
+ "eletricista-santo-antonio-de-monforte": {
+  "name": "Santo António de Monforte",
+  "page": "/eletricista-santo-antonio-de-monforte",
+  "cname": "Chaves",
+  "concelho": "/concelhos/chaves",
+  "freg": [
+   [
+    "/eletricista-curalha",
+    "Curalha"
+   ],
+   [
+    "/eletricista-lama-de-arcos",
+    "Lama de Arcos"
+   ],
+   [
+    "/eletricista-mairos",
+    "Mairos"
+   ],
+   [
+    "/eletricista-outeiro-seco",
+    "Outeiro Seco"
+   ],
+   [
+    "/eletricista-povoa-de-agracoes",
+    "Póvoa de Agrações"
+   ],
+   [
+    "/eletricista-vilar-de-nantes",
+    "Vilar de Nantes"
+   ]
+  ]
+ },
+ "eletricista-sao-juliao-de-palacios": {
+  "name": "São Julião de Palácios",
+  "page": "/eletricista-sao-juliao-de-palacios",
+  "cname": "Bragança",
+  "concelho": "/concelhos/braganca",
+  "freg": [
+   [
+    "/eletricista-paradinha-nova",
+    "Paradinha Nova"
+   ],
+   [
+    "/eletricista-rabal",
+    "Rabal"
+   ]
+  ]
+ },
+ "eletricista-sao-pedro-de-veiga-de-lila": {
+  "name": "São Pedro de Veiga de Lila",
+  "page": "/eletricista-sao-pedro-de-veiga-de-lila",
+  "cname": "Valpaços",
+  "concelho": "/concelhos/valpacos",
+  "freg": [
+   [
+    "/eletricista-alvarelhos",
+    "Alvarelhos"
+   ]
+  ]
+ },
+ "eletricista-sao-romao": {
+  "name": "São Romão",
+  "page": "/eletricista-sao-romao",
+  "cname": "Armamar",
+  "concelho": "/concelhos/armamar",
+  "freg": []
+ },
+ "eletricista-vale-de-gouvinhas": {
+  "name": "Vale de Gouvinhas",
+  "page": "/eletricista-vale-de-gouvinhas",
+  "cname": "Mirandela",
+  "concelho": "/concelhos/mirandela",
+  "freg": [
+   [
+    "/eletricista-lamas-de-orelhao",
+    "Lamas de Orelhão"
+   ]
+  ]
+ },
+ "eletricista-varzea-de-trevoes": {
+  "name": "Várzea de Trevões",
+  "page": "/eletricista-varzea-de-trevoes",
+  "cname": "São João da Pesqueira",
+  "concelho": "/concelhos/sao-joao-da-pesqueira",
+  "freg": []
+ },
+ "eletricista-vilar-chao": {
+  "name": "Vilar Chão",
+  "page": "/eletricista-vilar-chao",
+  "cname": "Alfândega da Fé",
+  "concelho": "/concelhos/alfandega-da-fe",
+  "freg": []
+ },
+ "eletricista-vilar-de-nantes": {
+  "name": "Vilar de Nantes",
+  "page": "/eletricista-vilar-de-nantes",
+  "cname": "Chaves",
+  "concelho": "/concelhos/chaves",
+  "freg": [
+   [
+    "/eletricista-curalha",
+    "Curalha"
+   ],
+   [
+    "/eletricista-lama-de-arcos",
+    "Lama de Arcos"
+   ],
+   [
+    "/eletricista-mairos",
+    "Mairos"
+   ],
+   [
+    "/eletricista-outeiro-seco",
+    "Outeiro Seco"
+   ],
+   [
+    "/eletricista-povoa-de-agracoes",
+    "Póvoa de Agrações"
+   ],
+   [
+    "/eletricista-santo-antonio-de-monforte",
+    "Santo António de Monforte"
+   ]
+  ]
+ },
+ "eletricista-vreia-de-jales": {
+  "name": "Vreia de Jales",
+  "page": "/eletricista-vreia-de-jales",
+  "cname": "Vila Pouca de Aguiar",
+  "concelho": "/concelhos/vila-pouca-de-aguiar",
+  "freg": []
+ }
+}
