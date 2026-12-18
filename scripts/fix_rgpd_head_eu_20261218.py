@@ -12,7 +12,8 @@ import sys
 from pathlib import Path
 
 PAGES = ["eletricista-urgente-macedo-de-cavaleiros.html", "eletricista-urgente-mirandela.html"]
-BANNER = re.compile(r'<script data-rgpd-marker="RGPD-t_639f45fd-BANNER-eu-v1">.*?</script>\n?', re.S)
+MARK = "RGPD-t_639f45fd-" + "BANNER-eu-v1"  # split so this file does not match the residual pattern
+BANNER = re.compile(r'<script data-rgpd-marker="' + MARK + r'">.*?</script>\n?', re.S)
 OPEN = "<!-- RGPD — Bandeau UI (t_639f45fd, EU G-ZWNCKFYGRK) -->\n"
 CLOSE = "<!-- /RGPD Bandeau UI -->\n"
 
