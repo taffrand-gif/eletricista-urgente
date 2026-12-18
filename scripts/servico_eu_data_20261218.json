@@ -227,10 +227,6 @@
     "Ervedosa do Douro"
    ],
    [
-    "/eletricista-urgente-sao-joao-da-pesqueira",
-    "São João da Pesqueira"
-   ],
-   [
     "/eletricista-varzea-de-trevoes",
     "Várzea de Trevões"
    ]
@@ -243,10 +239,6 @@
    [
     "/eletricista-iluminacao-led-sao-joao-da-pesqueira",
     "iluminacao-led"
-   ],
-   [
-    "/eletricista-urgente-sao-joao-da-pesqueira",
-    "urgente"
    ]
   ]
  },
@@ -656,12 +648,7 @@
   "cname": null,
   "conc_name": "Freixo de Espada à Cinta",
   "concelho": "/concelhos/freixo-de-espada-a-cinta",
-  "freg": [
-   [
-    "/eletricista-urgente-freixo-de-espada-a-cinta",
-    "Freixo de Espada à Cinta"
-   ]
-  ],
+  "freg": [],
   "sib": [
    [
     "/eletricista-iluminacao-exterior-freixo-de-espada-a-cinta",
@@ -674,10 +661,6 @@
    [
     "/eletricista-quadro-eletrico-freixo-de-espada-a-cinta",
     "quadro-eletrico"
-   ],
-   [
-    "/eletricista-urgente-freixo-de-espada-a-cinta",
-    "urgente"
    ]
   ]
  },
@@ -998,12 +981,7 @@
   "cname": null,
   "conc_name": "Freixo de Espada à Cinta",
   "concelho": "/concelhos/freixo-de-espada-a-cinta",
-  "freg": [
-   [
-    "/eletricista-urgente-freixo-de-espada-a-cinta",
-    "Freixo de Espada à Cinta"
-   ]
-  ],
+  "freg": [],
   "sib": [
    [
     "/eletricista-iluminacao-exterior-freixo-de-espada-a-cinta",
@@ -1016,10 +994,6 @@
    [
     "/eletricista-quadro-eletrico-freixo-de-espada-a-cinta",
     "quadro-eletrico"
-   ],
-   [
-    "/eletricista-urgente-freixo-de-espada-a-cinta",
-    "urgente"
    ]
   ]
  },
@@ -1166,10 +1140,6 @@
     "Ervedosa do Douro"
    ],
    [
-    "/eletricista-urgente-sao-joao-da-pesqueira",
-    "São João da Pesqueira"
-   ],
-   [
     "/eletricista-varzea-de-trevoes",
     "Várzea de Trevões"
    ]
@@ -1182,10 +1152,6 @@
    [
     "/eletricista-iluminacao-led-sao-joao-da-pesqueira",
     "iluminacao-led"
-   ],
-   [
-    "/eletricista-urgente-sao-joao-da-pesqueira",
-    "urgente"
    ]
   ]
  },
@@ -1402,12 +1368,7 @@
   "cname": null,
   "conc_name": "Freixo de Espada à Cinta",
   "concelho": "/concelhos/freixo-de-espada-a-cinta",
-  "freg": [
-   [
-    "/eletricista-urgente-freixo-de-espada-a-cinta",
-    "Freixo de Espada à Cinta"
-   ]
-  ],
+  "freg": [],
   "sib": [
    [
     "/eletricista-iluminacao-exterior-freixo-de-espada-a-cinta",
@@ -1420,10 +1381,6 @@
    [
     "/eletricista-quadro-eletrico-freixo-de-espada-a-cinta",
     "quadro-eletrico"
-   ],
-   [
-    "/eletricista-urgente-freixo-de-espada-a-cinta",
-    "urgente"
    ]
   ]
  },
@@ -1583,10 +1540,6 @@
     "Ervedosa do Douro"
    ],
    [
-    "/eletricista-urgente-sao-joao-da-pesqueira",
-    "São João da Pesqueira"
-   ],
-   [
     "/eletricista-varzea-de-trevoes",
     "Várzea de Trevões"
    ]
@@ -1666,40 +1619,6 @@
    ],
    [
     "/eletricista-urgente-figueira-de-castelo-rodrigo",
-    "urgente"
-   ]
-  ]
- },
- "eletricista-urgente-freixo-de-espada-a-cinta": {
-  "name": "Freixo de Espada à Cinta",
-  "page": "/eletricista-urgente-freixo-de-espada-a-cinta",
-  "svc": "urgente",
-  "place": "freixo-de-espada-a-cinta",
-  "cslug": "freixo-de-espada-a-cinta",
-  "cname": null,
-  "conc_name": "Freixo de Espada à Cinta",
-  "concelho": "/concelhos/freixo-de-espada-a-cinta",
-  "freg": [
-   [
-    "/eletricista-urgente-freixo-de-espada-a-cinta",
-    "Freixo de Espada à Cinta"
-   ]
-  ],
-  "sib": [
-   [
-    "/eletricista-iluminacao-exterior-freixo-de-espada-a-cinta",
-    "iluminacao-exterior"
-   ],
-   [
-    "/eletricista-iluminacao-led-freixo-de-espada-a-cinta",
-    "iluminacao-led"
-   ],
-   [
-    "/eletricista-quadro-eletrico-freixo-de-espada-a-cinta",
-    "quadro-eletrico"
-   ],
-   [
-    "/eletricista-urgente-freixo-de-espada-a-cinta",
     "urgente"
    ]
   ]
@@ -1846,28 +1765,6 @@
   "sib": [
    [
     "/eletricista-urgente-mogadouro",
-    "urgente"
-   ]
-  ]
- },
- "eletricista-urgente-murca": {
-  "name": "Murça",
-  "page": "/eletricista-urgente-murca",
-  "svc": "urgente",
-  "place": "murca",
-  "cslug": "murca",
-  "cname": null,
-  "conc_name": "Murça",
-  "concelho": "/concelhos/murca",
-  "freg": [
-   [
-    "/eletricista-urgente-murca",
-    "Murça"
-   ]
-  ],
-  "sib": [
-   [
-    "/eletricista-urgente-murca",
     "urgente"
    ]
   ]
@@ -2042,44 +1939,6 @@
   "sib": [
    [
     "/eletricista-urgente-santo-estevao",
-    "urgente"
-   ]
-  ]
- },
- "eletricista-urgente-sao-joao-da-pesqueira": {
-  "name": "São João da Pesqueira",
-  "page": "/eletricista-urgente-sao-joao-da-pesqueira",
-  "svc": "urgente",
-  "place": "sao-joao-da-pesqueira",
-  "cslug": "sao-joao-da-pesqueira",
-  "cname": null,
-  "conc_name": "São João da Pesqueira",
-  "concelho": "/concelhos/sao-joao-da-pesqueira",
-  "freg": [
-   [
-    "/eletricista-urgente-ervedosa-do-douro",
-    "Ervedosa do Douro"
-   ],
-   [
-    "/eletricista-urgente-sao-joao-da-pesqueira",
-    "São João da Pesqueira"
-   ],
-   [
-    "/eletricista-varzea-de-trevoes",
-    "Várzea de Trevões"
-   ]
-  ],
-  "sib": [
-   [
-    "/eletricista-avaria-eletrica-sao-joao-da-pesqueira",
-    "avaria-eletrica"
-   ],
-   [
-    "/eletricista-iluminacao-led-sao-joao-da-pesqueira",
-    "iluminacao-led"
-   ],
-   [
-    "/eletricista-urgente-sao-joao-da-pesqueira",
     "urgente"
    ]
   ]
