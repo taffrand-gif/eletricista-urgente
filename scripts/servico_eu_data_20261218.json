@@ -1,0 +1,2040 @@
+{
+ "eletricista-avaria-eletrica-alfandega-da-fe": {
+  "name": "Alfândega da Fé",
+  "page": "/eletricista-avaria-eletrica-alfandega-da-fe",
+  "svc": "avaria-eletrica",
+  "place": "alfandega-da-fe",
+  "cslug": "alfandega-da-fe",
+  "cname": null,
+  "conc_name": "Alfândega da Fé",
+  "concelho": "/concelhos/alfandega-da-fe",
+  "freg": [
+   [
+    "/eletricista-vilar-chao",
+    "Vilar Chão"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-alfandega-da-fe",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-led-alfandega-da-fe",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-quadro-eletrico-alfandega-da-fe",
+    "quadro-eletrico"
+   ]
+  ]
+ },
+ "eletricista-avaria-eletrica-braganca": {
+  "name": "Bragança",
+  "page": "/eletricista-avaria-eletrica-braganca",
+  "svc": "avaria-eletrica",
+  "place": "braganca",
+  "cslug": "braganca",
+  "cname": null,
+  "conc_name": "Bragança",
+  "concelho": "/concelhos/braganca",
+  "freg": [
+   [
+    "/eletricista-paradinha-nova",
+    "Paradinha Nova"
+   ],
+   [
+    "/eletricista-rabal",
+    "Rabal"
+   ],
+   [
+    "/eletricista-sao-juliao-de-palacios",
+    "São Julião de Palácios"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-braganca",
+    "avaria-eletrica"
+   ]
+  ]
+ },
+ "eletricista-avaria-eletrica-figueira-de-castelo-rodrigo": {
+  "name": "Figueira de Castelo Rodrigo",
+  "page": "/eletricista-avaria-eletrica-figueira-de-castelo-rodrigo",
+  "svc": "avaria-eletrica",
+  "place": "figueira-de-castelo-rodrigo",
+  "cslug": "figueira-de-castelo-rodrigo",
+  "cname": null,
+  "conc_name": "Figueira de Castelo Rodrigo",
+  "concelho": "/concelhos/figueira-de-castelo-rodrigo",
+  "freg": [
+   [
+    "/eletricista-escarigo",
+    "Escarigo"
+   ],
+   [
+    "/eletricista-urgente-figueira-de-castelo-rodrigo",
+    "Figueira de Castelo Rodrigo"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-figueira-de-castelo-rodrigo",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-certificacao-eletrica-figueira-de-castelo-rodrigo",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-quadro-eletrico-figueira-de-castelo-rodrigo",
+    "quadro-eletrico"
+   ],
+   [
+    "/eletricista-urgente-figueira-de-castelo-rodrigo",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-avaria-eletrica-macedo-de-cavaleiros": {
+  "name": "Macedo de Cavaleiros",
+  "page": "/eletricista-avaria-eletrica-macedo-de-cavaleiros",
+  "svc": "avaria-eletrica",
+  "place": "macedo-de-cavaleiros",
+  "cslug": "macedo-de-cavaleiros",
+  "cname": null,
+  "conc_name": "Macedo de Cavaleiros",
+  "concelho": "/concelhos/macedo-de-cavaleiros",
+  "freg": [
+   [
+    "/eletricista-urgente-macedo-de-cavaleiros",
+    "Macedo de Cavaleiros"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-macedo-de-cavaleiros",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-led-macedo-de-cavaleiros",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-quadro-eletrico-macedo-de-cavaleiros",
+    "quadro-eletrico"
+   ],
+   [
+    "/eletricista-urgente-macedo-de-cavaleiros",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-avaria-eletrica-penedono": {
+  "name": "Penedono",
+  "page": "/eletricista-avaria-eletrica-penedono",
+  "svc": "avaria-eletrica",
+  "place": "penedono",
+  "cslug": "penedono",
+  "cname": null,
+  "conc_name": "Penedono",
+  "concelho": "/concelhos/penedono",
+  "freg": [
+   [
+    "/eletricista-urgente-penedono",
+    "Penedono"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-penedono",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-certificacao-eletrica-penedono",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-led-penedono",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-urgente-penedono",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-avaria-eletrica-ribeira-de-pena": {
+  "name": "Ribeira de Pena",
+  "page": "/eletricista-avaria-eletrica-ribeira-de-pena",
+  "svc": "avaria-eletrica",
+  "place": "ribeira-de-pena",
+  "cslug": "ribeira-de-pena",
+  "cname": null,
+  "conc_name": "Ribeira de Pena",
+  "concelho": "/concelhos/ribeira-de-pena",
+  "freg": [],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-ribeira-de-pena",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-certificacao-eletrica-ribeira-de-pena",
+    "certificacao-eletrica"
+   ]
+  ]
+ },
+ "eletricista-avaria-eletrica-sabrosa": {
+  "name": "Sabrosa",
+  "page": "/eletricista-avaria-eletrica-sabrosa",
+  "svc": "avaria-eletrica",
+  "place": "sabrosa",
+  "cslug": "sabrosa",
+  "cname": null,
+  "conc_name": "Sabrosa",
+  "concelho": "/concelhos/sabrosa",
+  "freg": [
+   [
+    "/eletricista-urgente-sabrosa",
+    "Sabrosa"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-sabrosa",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-urgente-sabrosa",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-avaria-eletrica-sao-joao-da-pesqueira": {
+  "name": "São João da Pesqueira",
+  "page": "/eletricista-avaria-eletrica-sao-joao-da-pesqueira",
+  "svc": "avaria-eletrica",
+  "place": "sao-joao-da-pesqueira",
+  "cslug": "sao-joao-da-pesqueira",
+  "cname": null,
+  "conc_name": "São João da Pesqueira",
+  "concelho": "/concelhos/sao-joao-da-pesqueira",
+  "freg": [
+   [
+    "/eletricista-urgente-ervedosa-do-douro",
+    "Ervedosa do Douro"
+   ],
+   [
+    "/eletricista-varzea-de-trevoes",
+    "Várzea de Trevões"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-sao-joao-da-pesqueira",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-led-sao-joao-da-pesqueira",
+    "iluminacao-led"
+   ]
+  ]
+ },
+ "eletricista-avaria-eletrica-vila-real": {
+  "name": "Vila Real",
+  "page": "/eletricista-avaria-eletrica-vila-real",
+  "svc": "avaria-eletrica",
+  "place": "vila-real",
+  "cslug": "vila-real",
+  "cname": null,
+  "conc_name": "Vila Real",
+  "concelho": "/concelhos/vila-real",
+  "freg": [
+   [
+    "/eletricista-abacas",
+    "Abaças"
+   ],
+   [
+    "/eletricista-andraes",
+    "Andrães"
+   ],
+   [
+    "/eletricista-lamas-de-olo",
+    "Lamas de Olo"
+   ],
+   [
+    "/eletricista-lordelo",
+    "Lordelo"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-vila-real",
+    "avaria-eletrica"
+   ]
+  ]
+ },
+ "eletricista-avaria-eletrica-vinhais": {
+  "name": "Vinhais",
+  "page": "/eletricista-avaria-eletrica-vinhais",
+  "svc": "avaria-eletrica",
+  "place": "vinhais",
+  "cslug": "vinhais",
+  "cname": null,
+  "conc_name": "Vinhais",
+  "concelho": "/concelhos/vinhais",
+  "freg": [
+   [
+    "/eletricista-moimenta",
+    "Moimenta"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-vinhais",
+    "avaria-eletrica"
+   ]
+  ]
+ },
+ "eletricista-certificacao-eletrica-carrazeda-de-ansiaes": {
+  "name": "Carrazeda de Ansiães",
+  "page": "/eletricista-certificacao-eletrica-carrazeda-de-ansiaes",
+  "svc": "certificacao-eletrica",
+  "place": "carrazeda-de-ansiaes",
+  "cslug": "carrazeda-de-ansiaes",
+  "cname": null,
+  "conc_name": "Carrazeda de Ansiães",
+  "concelho": "/concelhos/carrazeda-de-ansiaes",
+  "freg": [
+   [
+    "/eletricista-belver",
+    "Belver"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-certificacao-eletrica-carrazeda-de-ansiaes",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-exterior-carrazeda-de-ansiaes",
+    "iluminacao-exterior"
+   ],
+   [
+    "/eletricista-quadro-eletrico-carrazeda-de-ansiaes",
+    "quadro-eletrico"
+   ]
+  ]
+ },
+ "eletricista-certificacao-eletrica-figueira-de-castelo-rodrigo": {
+  "name": "Figueira de Castelo Rodrigo",
+  "page": "/eletricista-certificacao-eletrica-figueira-de-castelo-rodrigo",
+  "svc": "certificacao-eletrica",
+  "place": "figueira-de-castelo-rodrigo",
+  "cslug": "figueira-de-castelo-rodrigo",
+  "cname": null,
+  "conc_name": "Figueira de Castelo Rodrigo",
+  "concelho": "/concelhos/figueira-de-castelo-rodrigo",
+  "freg": [
+   [
+    "/eletricista-escarigo",
+    "Escarigo"
+   ],
+   [
+    "/eletricista-urgente-figueira-de-castelo-rodrigo",
+    "Figueira de Castelo Rodrigo"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-figueira-de-castelo-rodrigo",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-certificacao-eletrica-figueira-de-castelo-rodrigo",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-quadro-eletrico-figueira-de-castelo-rodrigo",
+    "quadro-eletrico"
+   ],
+   [
+    "/eletricista-urgente-figueira-de-castelo-rodrigo",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-certificacao-eletrica-penedono": {
+  "name": "Penedono",
+  "page": "/eletricista-certificacao-eletrica-penedono",
+  "svc": "certificacao-eletrica",
+  "place": "penedono",
+  "cslug": "penedono",
+  "cname": null,
+  "conc_name": "Penedono",
+  "concelho": "/concelhos/penedono",
+  "freg": [
+   [
+    "/eletricista-urgente-penedono",
+    "Penedono"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-penedono",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-certificacao-eletrica-penedono",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-led-penedono",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-urgente-penedono",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-certificacao-eletrica-ribeira-de-pena": {
+  "name": "Ribeira de Pena",
+  "page": "/eletricista-certificacao-eletrica-ribeira-de-pena",
+  "svc": "certificacao-eletrica",
+  "place": "ribeira-de-pena",
+  "cslug": "ribeira-de-pena",
+  "cname": null,
+  "conc_name": "Ribeira de Pena",
+  "concelho": "/concelhos/ribeira-de-pena",
+  "freg": [],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-ribeira-de-pena",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-certificacao-eletrica-ribeira-de-pena",
+    "certificacao-eletrica"
+   ]
+  ]
+ },
+ "eletricista-certificacao-eletrica-sanfins-do-douro": {
+  "name": "Sanfins do Douro",
+  "page": "/eletricista-certificacao-eletrica-sanfins-do-douro",
+  "svc": "certificacao-eletrica",
+  "place": "sanfins-do-douro",
+  "cslug": "alijo",
+  "cname": "Alijó",
+  "conc_name": "Alijó",
+  "concelho": "/concelhos/alijo",
+  "freg": [
+   [
+    "/eletricista-urgente-favaios",
+    "Favaios"
+   ],
+   [
+    "/eletricista-urgente-sanfins-do-douro",
+    "Sanfins do Douro"
+   ],
+   [
+    "/eletricista-santa-eugenia",
+    "Santa Eugénia"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-certificacao-eletrica-sanfins-do-douro",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-urgente-sanfins-do-douro",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-certificacao-eletrica-santa-marta-de-penaguiao": {
+  "name": "Santa Marta de Penaguião",
+  "page": "/eletricista-certificacao-eletrica-santa-marta-de-penaguiao",
+  "svc": "certificacao-eletrica",
+  "place": "santa-marta-de-penaguiao",
+  "cslug": "santa-marta-de-penaguiao",
+  "cname": null,
+  "conc_name": "Santa Marta de Penaguião",
+  "concelho": "/concelhos/santa-marta-de-penaguiao",
+  "freg": [
+   [
+    "/eletricista-urgente-santa-marta-de-penaguiao",
+    "Santa Marta de Penaguião"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-certificacao-eletrica-santa-marta-de-penaguiao",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-exterior-santa-marta-de-penaguiao",
+    "iluminacao-exterior"
+   ],
+   [
+    "/eletricista-urgente-santa-marta-de-penaguiao",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-certificacao-eletrica-sernancelhe": {
+  "name": "Sernancelhe",
+  "page": "/eletricista-certificacao-eletrica-sernancelhe",
+  "svc": "certificacao-eletrica",
+  "place": "sernancelhe",
+  "cslug": "sernancelhe",
+  "cname": null,
+  "conc_name": "Sernancelhe",
+  "concelho": "/concelhos/sernancelhe",
+  "freg": [],
+  "sib": [
+   [
+    "/eletricista-certificacao-eletrica-sernancelhe",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-led-sernancelhe",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-quadro-eletrico-sernancelhe",
+    "quadro-eletrico"
+   ]
+  ]
+ },
+ "eletricista-certificacao-eletrica-tarouca": {
+  "name": "Tarouca",
+  "page": "/eletricista-certificacao-eletrica-tarouca",
+  "svc": "certificacao-eletrica",
+  "place": "tarouca",
+  "cslug": "tarouca",
+  "cname": null,
+  "conc_name": "Tarouca",
+  "concelho": "/concelhos/tarouca",
+  "freg": [
+   [
+    "/eletricista-gouviaes",
+    "Gouviães"
+   ],
+   [
+    "/eletricista-urgente-sao-joao-de-tarouca",
+    "São João de Tarouca"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-certificacao-eletrica-tarouca",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-exterior-tarouca",
+    "iluminacao-exterior"
+   ]
+  ]
+ },
+ "eletricista-certificacao-eletrica-vila-pouca-de-aguiar": {
+  "name": "Vila Pouca de Aguiar",
+  "page": "/eletricista-certificacao-eletrica-vila-pouca-de-aguiar",
+  "svc": "certificacao-eletrica",
+  "place": "vila-pouca-de-aguiar",
+  "cslug": "vila-pouca-de-aguiar",
+  "cname": null,
+  "conc_name": "Vila Pouca de Aguiar",
+  "concelho": "/concelhos/vila-pouca-de-aguiar",
+  "freg": [
+   [
+    "/eletricista-vreia-de-jales",
+    "Vreia de Jales"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-certificacao-eletrica-vila-pouca-de-aguiar",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-exterior-vila-pouca-de-aguiar",
+    "iluminacao-exterior"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-exterior-armamar": {
+  "name": "Armamar",
+  "page": "/eletricista-iluminacao-exterior-armamar",
+  "svc": "iluminacao-exterior",
+  "place": "armamar",
+  "cslug": "armamar",
+  "cname": null,
+  "conc_name": "Armamar",
+  "concelho": "/concelhos/armamar",
+  "freg": [
+   [
+    "/eletricista-sao-romao",
+    "São Romão"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-iluminacao-exterior-armamar",
+    "iluminacao-exterior"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-exterior-boticas": {
+  "name": "Boticas",
+  "page": "/eletricista-iluminacao-exterior-boticas",
+  "svc": "iluminacao-exterior",
+  "place": "boticas",
+  "cslug": "boticas",
+  "cname": null,
+  "conc_name": "Boticas",
+  "concelho": "/concelhos/boticas",
+  "freg": [],
+  "sib": [
+   [
+    "/eletricista-iluminacao-exterior-boticas",
+    "iluminacao-exterior"
+   ],
+   [
+    "/eletricista-iluminacao-led-boticas",
+    "iluminacao-led"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-exterior-carrazeda-de-ansiaes": {
+  "name": "Carrazeda de Ansiães",
+  "page": "/eletricista-iluminacao-exterior-carrazeda-de-ansiaes",
+  "svc": "iluminacao-exterior",
+  "place": "carrazeda-de-ansiaes",
+  "cslug": "carrazeda-de-ansiaes",
+  "cname": null,
+  "conc_name": "Carrazeda de Ansiães",
+  "concelho": "/concelhos/carrazeda-de-ansiaes",
+  "freg": [
+   [
+    "/eletricista-belver",
+    "Belver"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-certificacao-eletrica-carrazeda-de-ansiaes",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-exterior-carrazeda-de-ansiaes",
+    "iluminacao-exterior"
+   ],
+   [
+    "/eletricista-quadro-eletrico-carrazeda-de-ansiaes",
+    "quadro-eletrico"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-exterior-freixo-de-espada-a-cinta": {
+  "name": "Freixo de Espada à Cinta",
+  "page": "/eletricista-iluminacao-exterior-freixo-de-espada-a-cinta",
+  "svc": "iluminacao-exterior",
+  "place": "freixo-de-espada-a-cinta",
+  "cslug": "freixo-de-espada-a-cinta",
+  "cname": null,
+  "conc_name": "Freixo de Espada à Cinta",
+  "concelho": "/concelhos/freixo-de-espada-a-cinta",
+  "freg": [],
+  "sib": [
+   [
+    "/eletricista-iluminacao-exterior-freixo-de-espada-a-cinta",
+    "iluminacao-exterior"
+   ],
+   [
+    "/eletricista-iluminacao-led-freixo-de-espada-a-cinta",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-quadro-eletrico-freixo-de-espada-a-cinta",
+    "quadro-eletrico"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-exterior-lamego": {
+  "name": "Lamego",
+  "page": "/eletricista-iluminacao-exterior-lamego",
+  "svc": "iluminacao-exterior",
+  "place": "lamego",
+  "cslug": "lamego",
+  "cname": null,
+  "conc_name": "Lamego",
+  "concelho": "/concelhos/lamego",
+  "freg": [
+   [
+    "/eletricista-cepoes",
+    "Cepões"
+   ],
+   [
+    "/eletricista-lalim",
+    "Lalim"
+   ],
+   [
+    "/eletricista-melcoes",
+    "Melcões"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-iluminacao-exterior-lamego",
+    "iluminacao-exterior"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-exterior-mesao-frio": {
+  "name": "Mesão Frio",
+  "page": "/eletricista-iluminacao-exterior-mesao-frio",
+  "svc": "iluminacao-exterior",
+  "place": "mesao-frio",
+  "cslug": "mesao-frio",
+  "cname": null,
+  "conc_name": "Mesão Frio",
+  "concelho": "/concelhos/mesao-frio",
+  "freg": [],
+  "sib": [
+   [
+    "/eletricista-iluminacao-exterior-mesao-frio",
+    "iluminacao-exterior"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-exterior-santa-marta-de-penaguiao": {
+  "name": "Santa Marta de Penaguião",
+  "page": "/eletricista-iluminacao-exterior-santa-marta-de-penaguiao",
+  "svc": "iluminacao-exterior",
+  "place": "santa-marta-de-penaguiao",
+  "cslug": "santa-marta-de-penaguiao",
+  "cname": null,
+  "conc_name": "Santa Marta de Penaguião",
+  "concelho": "/concelhos/santa-marta-de-penaguiao",
+  "freg": [
+   [
+    "/eletricista-urgente-santa-marta-de-penaguiao",
+    "Santa Marta de Penaguião"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-certificacao-eletrica-santa-marta-de-penaguiao",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-exterior-santa-marta-de-penaguiao",
+    "iluminacao-exterior"
+   ],
+   [
+    "/eletricista-urgente-santa-marta-de-penaguiao",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-exterior-tarouca": {
+  "name": "Tarouca",
+  "page": "/eletricista-iluminacao-exterior-tarouca",
+  "svc": "iluminacao-exterior",
+  "place": "tarouca",
+  "cslug": "tarouca",
+  "cname": null,
+  "conc_name": "Tarouca",
+  "concelho": "/concelhos/tarouca",
+  "freg": [
+   [
+    "/eletricista-gouviaes",
+    "Gouviães"
+   ],
+   [
+    "/eletricista-urgente-sao-joao-de-tarouca",
+    "São João de Tarouca"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-certificacao-eletrica-tarouca",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-exterior-tarouca",
+    "iluminacao-exterior"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-exterior-torre-de-moncorvo": {
+  "name": "Torre de Moncorvo",
+  "page": "/eletricista-iluminacao-exterior-torre-de-moncorvo",
+  "svc": "iluminacao-exterior",
+  "place": "torre-de-moncorvo",
+  "cslug": "torre-de-moncorvo",
+  "cname": null,
+  "conc_name": "Torre de Moncorvo",
+  "concelho": "/concelhos/torre-de-moncorvo",
+  "freg": [
+   [
+    "/eletricista-larinho",
+    "Larinho"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-iluminacao-exterior-torre-de-moncorvo",
+    "iluminacao-exterior"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-exterior-vila-flor": {
+  "name": "Vila Flor",
+  "page": "/eletricista-iluminacao-exterior-vila-flor",
+  "svc": "iluminacao-exterior",
+  "place": "vila-flor",
+  "cslug": "vila-flor",
+  "cname": null,
+  "conc_name": "Vila Flor",
+  "concelho": "/concelhos/vila-flor",
+  "freg": [],
+  "sib": [
+   [
+    "/eletricista-iluminacao-exterior-vila-flor",
+    "iluminacao-exterior"
+   ],
+   [
+    "/eletricista-iluminacao-led-vila-flor",
+    "iluminacao-led"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-exterior-vila-nova-de-foz-coa": {
+  "name": "Vila Nova de Foz Côa",
+  "page": "/eletricista-iluminacao-exterior-vila-nova-de-foz-coa",
+  "svc": "iluminacao-exterior",
+  "place": "vila-nova-de-foz-coa",
+  "cslug": "vila-nova-de-foz-coa",
+  "cname": null,
+  "conc_name": "Vila Nova de Foz Côa",
+  "concelho": "/concelhos/vila-nova-de-foz-coa",
+  "freg": [
+   [
+    "/eletricista-urgente-freixo-de-numao",
+    "Freixo de Numão"
+   ],
+   [
+    "/eletricista-horta",
+    "Horta"
+   ],
+   [
+    "/eletricista-urgente-vila-nova-de-foz-coa",
+    "Vila Nova de Foz Côa"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-iluminacao-exterior-vila-nova-de-foz-coa",
+    "iluminacao-exterior"
+   ],
+   [
+    "/eletricista-urgente-vila-nova-de-foz-coa",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-exterior-vila-pouca-de-aguiar": {
+  "name": "Vila Pouca de Aguiar",
+  "page": "/eletricista-iluminacao-exterior-vila-pouca-de-aguiar",
+  "svc": "iluminacao-exterior",
+  "place": "vila-pouca-de-aguiar",
+  "cslug": "vila-pouca-de-aguiar",
+  "cname": null,
+  "conc_name": "Vila Pouca de Aguiar",
+  "concelho": "/concelhos/vila-pouca-de-aguiar",
+  "freg": [
+   [
+    "/eletricista-vreia-de-jales",
+    "Vreia de Jales"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-certificacao-eletrica-vila-pouca-de-aguiar",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-exterior-vila-pouca-de-aguiar",
+    "iluminacao-exterior"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-exterior-vimioso": {
+  "name": "Vimioso",
+  "page": "/eletricista-iluminacao-exterior-vimioso",
+  "svc": "iluminacao-exterior",
+  "place": "vimioso",
+  "cslug": "vimioso",
+  "cname": null,
+  "conc_name": "Vimioso",
+  "concelho": "/concelhos/vimioso",
+  "freg": [],
+  "sib": [
+   [
+    "/eletricista-iluminacao-exterior-vimioso",
+    "iluminacao-exterior"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-led-alfandega-da-fe": {
+  "name": "Alfândega da Fé",
+  "page": "/eletricista-iluminacao-led-alfandega-da-fe",
+  "svc": "iluminacao-led",
+  "place": "alfandega-da-fe",
+  "cslug": "alfandega-da-fe",
+  "cname": null,
+  "conc_name": "Alfândega da Fé",
+  "concelho": "/concelhos/alfandega-da-fe",
+  "freg": [
+   [
+    "/eletricista-vilar-chao",
+    "Vilar Chão"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-alfandega-da-fe",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-led-alfandega-da-fe",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-quadro-eletrico-alfandega-da-fe",
+    "quadro-eletrico"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-led-alijo": {
+  "name": "Alijó",
+  "page": "/eletricista-iluminacao-led-alijo",
+  "svc": "iluminacao-led",
+  "place": "alijo",
+  "cslug": "alijo",
+  "cname": null,
+  "conc_name": "Alijó",
+  "concelho": "/concelhos/alijo",
+  "freg": [
+   [
+    "/eletricista-urgente-favaios",
+    "Favaios"
+   ],
+   [
+    "/eletricista-urgente-sanfins-do-douro",
+    "Sanfins do Douro"
+   ],
+   [
+    "/eletricista-santa-eugenia",
+    "Santa Eugénia"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-iluminacao-led-alijo",
+    "iluminacao-led"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-led-boticas": {
+  "name": "Boticas",
+  "page": "/eletricista-iluminacao-led-boticas",
+  "svc": "iluminacao-led",
+  "place": "boticas",
+  "cslug": "boticas",
+  "cname": null,
+  "conc_name": "Boticas",
+  "concelho": "/concelhos/boticas",
+  "freg": [],
+  "sib": [
+   [
+    "/eletricista-iluminacao-exterior-boticas",
+    "iluminacao-exterior"
+   ],
+   [
+    "/eletricista-iluminacao-led-boticas",
+    "iluminacao-led"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-led-freixo-de-espada-a-cinta": {
+  "name": "Freixo de Espada à Cinta",
+  "page": "/eletricista-iluminacao-led-freixo-de-espada-a-cinta",
+  "svc": "iluminacao-led",
+  "place": "freixo-de-espada-a-cinta",
+  "cslug": "freixo-de-espada-a-cinta",
+  "cname": null,
+  "conc_name": "Freixo de Espada à Cinta",
+  "concelho": "/concelhos/freixo-de-espada-a-cinta",
+  "freg": [],
+  "sib": [
+   [
+    "/eletricista-iluminacao-exterior-freixo-de-espada-a-cinta",
+    "iluminacao-exterior"
+   ],
+   [
+    "/eletricista-iluminacao-led-freixo-de-espada-a-cinta",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-quadro-eletrico-freixo-de-espada-a-cinta",
+    "quadro-eletrico"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-led-macedo-de-cavaleiros": {
+  "name": "Macedo de Cavaleiros",
+  "page": "/eletricista-iluminacao-led-macedo-de-cavaleiros",
+  "svc": "iluminacao-led",
+  "place": "macedo-de-cavaleiros",
+  "cslug": "macedo-de-cavaleiros",
+  "cname": null,
+  "conc_name": "Macedo de Cavaleiros",
+  "concelho": "/concelhos/macedo-de-cavaleiros",
+  "freg": [
+   [
+    "/eletricista-urgente-macedo-de-cavaleiros",
+    "Macedo de Cavaleiros"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-macedo-de-cavaleiros",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-led-macedo-de-cavaleiros",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-quadro-eletrico-macedo-de-cavaleiros",
+    "quadro-eletrico"
+   ],
+   [
+    "/eletricista-urgente-macedo-de-cavaleiros",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-led-miranda-do-douro": {
+  "name": "Miranda do Douro",
+  "page": "/eletricista-iluminacao-led-miranda-do-douro",
+  "svc": "iluminacao-led",
+  "place": "miranda-do-douro",
+  "cslug": "miranda-do-douro",
+  "cname": null,
+  "conc_name": "Miranda do Douro",
+  "concelho": "/concelhos/miranda-do-douro",
+  "freg": [
+   [
+    "/eletricista-urgente-miranda-do-douro",
+    "Miranda do Douro"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-iluminacao-led-miranda-do-douro",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-urgente-miranda-do-douro",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-led-mirandela": {
+  "name": "Mirandela",
+  "page": "/eletricista-iluminacao-led-mirandela",
+  "svc": "iluminacao-led",
+  "place": "mirandela",
+  "cslug": "mirandela",
+  "cname": null,
+  "conc_name": "Mirandela",
+  "concelho": "/concelhos/mirandela",
+  "freg": [
+   [
+    "/eletricista-lamas-de-orelhao",
+    "Lamas de Orelhão"
+   ],
+   [
+    "/eletricista-urgente-mirandela",
+    "Mirandela"
+   ],
+   [
+    "/eletricista-vale-de-gouvinhas",
+    "Vale de Gouvinhas"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-iluminacao-led-mirandela",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-urgente-mirandela",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-led-penedono": {
+  "name": "Penedono",
+  "page": "/eletricista-iluminacao-led-penedono",
+  "svc": "iluminacao-led",
+  "place": "penedono",
+  "cslug": "penedono",
+  "cname": null,
+  "conc_name": "Penedono",
+  "concelho": "/concelhos/penedono",
+  "freg": [
+   [
+    "/eletricista-urgente-penedono",
+    "Penedono"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-penedono",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-certificacao-eletrica-penedono",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-led-penedono",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-urgente-penedono",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-led-sao-joao-da-pesqueira": {
+  "name": "São João da Pesqueira",
+  "page": "/eletricista-iluminacao-led-sao-joao-da-pesqueira",
+  "svc": "iluminacao-led",
+  "place": "sao-joao-da-pesqueira",
+  "cslug": "sao-joao-da-pesqueira",
+  "cname": null,
+  "conc_name": "São João da Pesqueira",
+  "concelho": "/concelhos/sao-joao-da-pesqueira",
+  "freg": [
+   [
+    "/eletricista-urgente-ervedosa-do-douro",
+    "Ervedosa do Douro"
+   ],
+   [
+    "/eletricista-varzea-de-trevoes",
+    "Várzea de Trevões"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-sao-joao-da-pesqueira",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-led-sao-joao-da-pesqueira",
+    "iluminacao-led"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-led-sernancelhe": {
+  "name": "Sernancelhe",
+  "page": "/eletricista-iluminacao-led-sernancelhe",
+  "svc": "iluminacao-led",
+  "place": "sernancelhe",
+  "cslug": "sernancelhe",
+  "cname": null,
+  "conc_name": "Sernancelhe",
+  "concelho": "/concelhos/sernancelhe",
+  "freg": [],
+  "sib": [
+   [
+    "/eletricista-certificacao-eletrica-sernancelhe",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-led-sernancelhe",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-quadro-eletrico-sernancelhe",
+    "quadro-eletrico"
+   ]
+  ]
+ },
+ "eletricista-iluminacao-led-vila-flor": {
+  "name": "Vila Flor",
+  "page": "/eletricista-iluminacao-led-vila-flor",
+  "svc": "iluminacao-led",
+  "place": "vila-flor",
+  "cslug": "vila-flor",
+  "cname": null,
+  "conc_name": "Vila Flor",
+  "concelho": "/concelhos/vila-flor",
+  "freg": [],
+  "sib": [
+   [
+    "/eletricista-iluminacao-exterior-vila-flor",
+    "iluminacao-exterior"
+   ],
+   [
+    "/eletricista-iluminacao-led-vila-flor",
+    "iluminacao-led"
+   ]
+  ]
+ },
+ "eletricista-quadro-eletrico-alfandega-da-fe": {
+  "name": "Alfândega da Fé",
+  "page": "/eletricista-quadro-eletrico-alfandega-da-fe",
+  "svc": "quadro-eletrico",
+  "place": "alfandega-da-fe",
+  "cslug": "alfandega-da-fe",
+  "cname": null,
+  "conc_name": "Alfândega da Fé",
+  "concelho": "/concelhos/alfandega-da-fe",
+  "freg": [
+   [
+    "/eletricista-vilar-chao",
+    "Vilar Chão"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-alfandega-da-fe",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-led-alfandega-da-fe",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-quadro-eletrico-alfandega-da-fe",
+    "quadro-eletrico"
+   ]
+  ]
+ },
+ "eletricista-quadro-eletrico-amarante": {
+  "name": "Amarante",
+  "page": "/eletricista-quadro-eletrico-amarante",
+  "svc": "quadro-eletrico",
+  "place": "amarante",
+  "cslug": "amarante",
+  "cname": null,
+  "conc_name": "Amarante",
+  "concelho": "/concelhos/amarante",
+  "freg": [
+   [
+    "/eletricista-urgente-amarante",
+    "Amarante"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-quadro-eletrico-amarante",
+    "quadro-eletrico"
+   ],
+   [
+    "/eletricista-urgente-amarante",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-quadro-eletrico-carrazeda-de-ansiaes": {
+  "name": "Carrazeda de Ansiães",
+  "page": "/eletricista-quadro-eletrico-carrazeda-de-ansiaes",
+  "svc": "quadro-eletrico",
+  "place": "carrazeda-de-ansiaes",
+  "cslug": "carrazeda-de-ansiaes",
+  "cname": null,
+  "conc_name": "Carrazeda de Ansiães",
+  "concelho": "/concelhos/carrazeda-de-ansiaes",
+  "freg": [
+   [
+    "/eletricista-belver",
+    "Belver"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-certificacao-eletrica-carrazeda-de-ansiaes",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-exterior-carrazeda-de-ansiaes",
+    "iluminacao-exterior"
+   ],
+   [
+    "/eletricista-quadro-eletrico-carrazeda-de-ansiaes",
+    "quadro-eletrico"
+   ]
+  ]
+ },
+ "eletricista-quadro-eletrico-favaios": {
+  "name": "Favaios",
+  "page": "/eletricista-quadro-eletrico-favaios",
+  "svc": "quadro-eletrico",
+  "place": "favaios",
+  "cslug": "alijo",
+  "cname": "Alijó",
+  "conc_name": "Alijó",
+  "concelho": "/concelhos/alijo",
+  "freg": [
+   [
+    "/eletricista-urgente-favaios",
+    "Favaios"
+   ],
+   [
+    "/eletricista-urgente-sanfins-do-douro",
+    "Sanfins do Douro"
+   ],
+   [
+    "/eletricista-santa-eugenia",
+    "Santa Eugénia"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-quadro-eletrico-favaios",
+    "quadro-eletrico"
+   ],
+   [
+    "/eletricista-urgente-favaios",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-quadro-eletrico-figueira-de-castelo-rodrigo": {
+  "name": "Figueira de Castelo Rodrigo",
+  "page": "/eletricista-quadro-eletrico-figueira-de-castelo-rodrigo",
+  "svc": "quadro-eletrico",
+  "place": "figueira-de-castelo-rodrigo",
+  "cslug": "figueira-de-castelo-rodrigo",
+  "cname": null,
+  "conc_name": "Figueira de Castelo Rodrigo",
+  "concelho": "/concelhos/figueira-de-castelo-rodrigo",
+  "freg": [
+   [
+    "/eletricista-escarigo",
+    "Escarigo"
+   ],
+   [
+    "/eletricista-urgente-figueira-de-castelo-rodrigo",
+    "Figueira de Castelo Rodrigo"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-figueira-de-castelo-rodrigo",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-certificacao-eletrica-figueira-de-castelo-rodrigo",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-quadro-eletrico-figueira-de-castelo-rodrigo",
+    "quadro-eletrico"
+   ],
+   [
+    "/eletricista-urgente-figueira-de-castelo-rodrigo",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-quadro-eletrico-freixo-de-espada-a-cinta": {
+  "name": "Freixo de Espada à Cinta",
+  "page": "/eletricista-quadro-eletrico-freixo-de-espada-a-cinta",
+  "svc": "quadro-eletrico",
+  "place": "freixo-de-espada-a-cinta",
+  "cslug": "freixo-de-espada-a-cinta",
+  "cname": null,
+  "conc_name": "Freixo de Espada à Cinta",
+  "concelho": "/concelhos/freixo-de-espada-a-cinta",
+  "freg": [],
+  "sib": [
+   [
+    "/eletricista-iluminacao-exterior-freixo-de-espada-a-cinta",
+    "iluminacao-exterior"
+   ],
+   [
+    "/eletricista-iluminacao-led-freixo-de-espada-a-cinta",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-quadro-eletrico-freixo-de-espada-a-cinta",
+    "quadro-eletrico"
+   ]
+  ]
+ },
+ "eletricista-quadro-eletrico-macedo-de-cavaleiros": {
+  "name": "Macedo de Cavaleiros",
+  "page": "/eletricista-quadro-eletrico-macedo-de-cavaleiros",
+  "svc": "quadro-eletrico",
+  "place": "macedo-de-cavaleiros",
+  "cslug": "macedo-de-cavaleiros",
+  "cname": null,
+  "conc_name": "Macedo de Cavaleiros",
+  "concelho": "/concelhos/macedo-de-cavaleiros",
+  "freg": [
+   [
+    "/eletricista-urgente-macedo-de-cavaleiros",
+    "Macedo de Cavaleiros"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-macedo-de-cavaleiros",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-led-macedo-de-cavaleiros",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-quadro-eletrico-macedo-de-cavaleiros",
+    "quadro-eletrico"
+   ],
+   [
+    "/eletricista-urgente-macedo-de-cavaleiros",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-quadro-eletrico-peso-da-regua": {
+  "name": "Peso da Régua",
+  "page": "/eletricista-quadro-eletrico-peso-da-regua",
+  "svc": "quadro-eletrico",
+  "place": "peso-da-regua",
+  "cslug": "peso-da-regua",
+  "cname": null,
+  "conc_name": "Peso da Régua",
+  "concelho": "/concelhos/peso-da-regua",
+  "freg": [
+   [
+    "/eletricista-godim",
+    "Godim"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-quadro-eletrico-peso-da-regua",
+    "quadro-eletrico"
+   ]
+  ]
+ },
+ "eletricista-quadro-eletrico-sernancelhe": {
+  "name": "Sernancelhe",
+  "page": "/eletricista-quadro-eletrico-sernancelhe",
+  "svc": "quadro-eletrico",
+  "place": "sernancelhe",
+  "cslug": "sernancelhe",
+  "cname": null,
+  "conc_name": "Sernancelhe",
+  "concelho": "/concelhos/sernancelhe",
+  "freg": [],
+  "sib": [
+   [
+    "/eletricista-certificacao-eletrica-sernancelhe",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-led-sernancelhe",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-quadro-eletrico-sernancelhe",
+    "quadro-eletrico"
+   ]
+  ]
+ },
+ "eletricista-quadro-eletrico-vilarandelo": {
+  "name": "Vilarandelo",
+  "page": "/eletricista-quadro-eletrico-vilarandelo",
+  "svc": "quadro-eletrico",
+  "place": "vilarandelo",
+  "cslug": "valpacos",
+  "cname": "Valpaços",
+  "conc_name": "Valpaços",
+  "concelho": "/concelhos/valpacos",
+  "freg": [
+   [
+    "/eletricista-alvarelhos",
+    "Alvarelhos"
+   ],
+   [
+    "/eletricista-sao-pedro-de-veiga-de-lila",
+    "São Pedro de Veiga de Lila"
+   ],
+   [
+    "/eletricista-urgente-vilarandelo",
+    "Vilarandelo"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-quadro-eletrico-vilarandelo",
+    "quadro-eletrico"
+   ],
+   [
+    "/eletricista-urgente-vilarandelo",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-urgente-amarante": {
+  "name": "Amarante",
+  "page": "/eletricista-urgente-amarante",
+  "svc": "urgente",
+  "place": "amarante",
+  "cslug": "amarante",
+  "cname": null,
+  "conc_name": "Amarante",
+  "concelho": "/concelhos/amarante",
+  "freg": [
+   [
+    "/eletricista-urgente-amarante",
+    "Amarante"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-quadro-eletrico-amarante",
+    "quadro-eletrico"
+   ],
+   [
+    "/eletricista-urgente-amarante",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-urgente-ervedosa-do-douro": {
+  "name": "Ervedosa do Douro",
+  "page": "/eletricista-urgente-ervedosa-do-douro",
+  "svc": "urgente",
+  "place": "ervedosa-do-douro",
+  "cslug": "sao-joao-da-pesqueira",
+  "cname": "São João da Pesqueira",
+  "conc_name": "São João da Pesqueira",
+  "concelho": "/concelhos/sao-joao-da-pesqueira",
+  "freg": [
+   [
+    "/eletricista-urgente-ervedosa-do-douro",
+    "Ervedosa do Douro"
+   ],
+   [
+    "/eletricista-varzea-de-trevoes",
+    "Várzea de Trevões"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-urgente-ervedosa-do-douro",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-urgente-favaios": {
+  "name": "Favaios",
+  "page": "/eletricista-urgente-favaios",
+  "svc": "urgente",
+  "place": "favaios",
+  "cslug": "alijo",
+  "cname": "Alijó",
+  "conc_name": "Alijó",
+  "concelho": "/concelhos/alijo",
+  "freg": [
+   [
+    "/eletricista-urgente-favaios",
+    "Favaios"
+   ],
+   [
+    "/eletricista-urgente-sanfins-do-douro",
+    "Sanfins do Douro"
+   ],
+   [
+    "/eletricista-santa-eugenia",
+    "Santa Eugénia"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-quadro-eletrico-favaios",
+    "quadro-eletrico"
+   ],
+   [
+    "/eletricista-urgente-favaios",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-urgente-figueira-de-castelo-rodrigo": {
+  "name": "Figueira de Castelo Rodrigo",
+  "page": "/eletricista-urgente-figueira-de-castelo-rodrigo",
+  "svc": "urgente",
+  "place": "figueira-de-castelo-rodrigo",
+  "cslug": "figueira-de-castelo-rodrigo",
+  "cname": null,
+  "conc_name": "Figueira de Castelo Rodrigo",
+  "concelho": "/concelhos/figueira-de-castelo-rodrigo",
+  "freg": [
+   [
+    "/eletricista-escarigo",
+    "Escarigo"
+   ],
+   [
+    "/eletricista-urgente-figueira-de-castelo-rodrigo",
+    "Figueira de Castelo Rodrigo"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-figueira-de-castelo-rodrigo",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-certificacao-eletrica-figueira-de-castelo-rodrigo",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-quadro-eletrico-figueira-de-castelo-rodrigo",
+    "quadro-eletrico"
+   ],
+   [
+    "/eletricista-urgente-figueira-de-castelo-rodrigo",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-urgente-freixo-de-numao": {
+  "name": "Freixo de Numão",
+  "page": "/eletricista-urgente-freixo-de-numao",
+  "svc": "urgente",
+  "place": "freixo-de-numao",
+  "cslug": "vila-nova-de-foz-coa",
+  "cname": "Vila Nova de Foz Côa",
+  "conc_name": "Vila Nova de Foz Côa",
+  "concelho": "/concelhos/vila-nova-de-foz-coa",
+  "freg": [
+   [
+    "/eletricista-urgente-freixo-de-numao",
+    "Freixo de Numão"
+   ],
+   [
+    "/eletricista-horta",
+    "Horta"
+   ],
+   [
+    "/eletricista-urgente-vila-nova-de-foz-coa",
+    "Vila Nova de Foz Côa"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-urgente-freixo-de-numao",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-urgente-macedo-de-cavaleiros": {
+  "name": "Macedo de Cavaleiros",
+  "page": "/eletricista-urgente-macedo-de-cavaleiros",
+  "svc": "urgente",
+  "place": "macedo-de-cavaleiros",
+  "cslug": "macedo-de-cavaleiros",
+  "cname": null,
+  "conc_name": "Macedo de Cavaleiros",
+  "concelho": "/concelhos/macedo-de-cavaleiros",
+  "freg": [
+   [
+    "/eletricista-urgente-macedo-de-cavaleiros",
+    "Macedo de Cavaleiros"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-macedo-de-cavaleiros",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-led-macedo-de-cavaleiros",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-quadro-eletrico-macedo-de-cavaleiros",
+    "quadro-eletrico"
+   ],
+   [
+    "/eletricista-urgente-macedo-de-cavaleiros",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-urgente-miranda-do-douro": {
+  "name": "Miranda do Douro",
+  "page": "/eletricista-urgente-miranda-do-douro",
+  "svc": "urgente",
+  "place": "miranda-do-douro",
+  "cslug": "miranda-do-douro",
+  "cname": null,
+  "conc_name": "Miranda do Douro",
+  "concelho": "/concelhos/miranda-do-douro",
+  "freg": [
+   [
+    "/eletricista-urgente-miranda-do-douro",
+    "Miranda do Douro"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-iluminacao-led-miranda-do-douro",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-urgente-miranda-do-douro",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-urgente-mirandela": {
+  "name": "Mirandela",
+  "page": "/eletricista-urgente-mirandela",
+  "svc": "urgente",
+  "place": "mirandela",
+  "cslug": "mirandela",
+  "cname": null,
+  "conc_name": "Mirandela",
+  "concelho": "/concelhos/mirandela",
+  "freg": [
+   [
+    "/eletricista-lamas-de-orelhao",
+    "Lamas de Orelhão"
+   ],
+   [
+    "/eletricista-urgente-mirandela",
+    "Mirandela"
+   ],
+   [
+    "/eletricista-vale-de-gouvinhas",
+    "Vale de Gouvinhas"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-iluminacao-led-mirandela",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-urgente-mirandela",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-urgente-mogadouro": {
+  "name": "Mogadouro",
+  "page": "/eletricista-urgente-mogadouro",
+  "svc": "urgente",
+  "place": "mogadouro",
+  "cslug": "mogadouro",
+  "cname": null,
+  "conc_name": "Mogadouro",
+  "concelho": "/concelhos/mogadouro",
+  "freg": [
+   [
+    "/eletricista-urgente-mogadouro",
+    "Mogadouro"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-urgente-mogadouro",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-urgente-penedono": {
+  "name": "Penedono",
+  "page": "/eletricista-urgente-penedono",
+  "svc": "urgente",
+  "place": "penedono",
+  "cslug": "penedono",
+  "cname": null,
+  "conc_name": "Penedono",
+  "concelho": "/concelhos/penedono",
+  "freg": [
+   [
+    "/eletricista-urgente-penedono",
+    "Penedono"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-penedono",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-certificacao-eletrica-penedono",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-led-penedono",
+    "iluminacao-led"
+   ],
+   [
+    "/eletricista-urgente-penedono",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-urgente-sabrosa": {
+  "name": "Sabrosa",
+  "page": "/eletricista-urgente-sabrosa",
+  "svc": "urgente",
+  "place": "sabrosa",
+  "cslug": "sabrosa",
+  "cname": null,
+  "conc_name": "Sabrosa",
+  "concelho": "/concelhos/sabrosa",
+  "freg": [
+   [
+    "/eletricista-urgente-sabrosa",
+    "Sabrosa"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-avaria-eletrica-sabrosa",
+    "avaria-eletrica"
+   ],
+   [
+    "/eletricista-urgente-sabrosa",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-urgente-sanfins-do-douro": {
+  "name": "Sanfins do Douro",
+  "page": "/eletricista-urgente-sanfins-do-douro",
+  "svc": "urgente",
+  "place": "sanfins-do-douro",
+  "cslug": "alijo",
+  "cname": "Alijó",
+  "conc_name": "Alijó",
+  "concelho": "/concelhos/alijo",
+  "freg": [
+   [
+    "/eletricista-urgente-favaios",
+    "Favaios"
+   ],
+   [
+    "/eletricista-urgente-sanfins-do-douro",
+    "Sanfins do Douro"
+   ],
+   [
+    "/eletricista-santa-eugenia",
+    "Santa Eugénia"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-certificacao-eletrica-sanfins-do-douro",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-urgente-sanfins-do-douro",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-urgente-santa-marta-de-penaguiao": {
+  "name": "Santa Marta de Penaguião",
+  "page": "/eletricista-urgente-santa-marta-de-penaguiao",
+  "svc": "urgente",
+  "place": "santa-marta-de-penaguiao",
+  "cslug": "santa-marta-de-penaguiao",
+  "cname": null,
+  "conc_name": "Santa Marta de Penaguião",
+  "concelho": "/concelhos/santa-marta-de-penaguiao",
+  "freg": [
+   [
+    "/eletricista-urgente-santa-marta-de-penaguiao",
+    "Santa Marta de Penaguião"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-certificacao-eletrica-santa-marta-de-penaguiao",
+    "certificacao-eletrica"
+   ],
+   [
+    "/eletricista-iluminacao-exterior-santa-marta-de-penaguiao",
+    "iluminacao-exterior"
+   ],
+   [
+    "/eletricista-urgente-santa-marta-de-penaguiao",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-urgente-santo-estevao": {
+  "name": "Santo Estêvão",
+  "page": "/eletricista-urgente-santo-estevao",
+  "svc": "urgente",
+  "place": "santo-estevao",
+  "cslug": "chaves",
+  "cname": "Chaves",
+  "conc_name": "Chaves",
+  "concelho": "/concelhos/chaves",
+  "freg": [
+   [
+    "/eletricista-curalha",
+    "Curalha"
+   ],
+   [
+    "/eletricista-lama-de-arcos",
+    "Lama de Arcos"
+   ],
+   [
+    "/eletricista-mairos",
+    "Mairos"
+   ],
+   [
+    "/eletricista-outeiro-seco",
+    "Outeiro Seco"
+   ],
+   [
+    "/eletricista-povoa-de-agracoes",
+    "Póvoa de Agrações"
+   ],
+   [
+    "/eletricista-santo-antonio-de-monforte",
+    "Santo António de Monforte"
+   ],
+   [
+    "/eletricista-urgente-santo-estevao",
+    "Santo Estêvão"
+   ],
+   [
+    "/eletricista-vilar-de-nantes",
+    "Vilar de Nantes"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-urgente-santo-estevao",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-urgente-sao-joao-de-tarouca": {
+  "name": "São João de Tarouca",
+  "page": "/eletricista-urgente-sao-joao-de-tarouca",
+  "svc": "urgente",
+  "place": "sao-joao-de-tarouca",
+  "cslug": "tarouca",
+  "cname": "Tarouca",
+  "conc_name": "Tarouca",
+  "concelho": "/concelhos/tarouca",
+  "freg": [
+   [
+    "/eletricista-gouviaes",
+    "Gouviães"
+   ],
+   [
+    "/eletricista-urgente-sao-joao-de-tarouca",
+    "São João de Tarouca"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-urgente-sao-joao-de-tarouca",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-urgente-vila-nova-de-foz-coa": {
+  "name": "Vila Nova de Foz Côa",
+  "page": "/eletricista-urgente-vila-nova-de-foz-coa",
+  "svc": "urgente",
+  "place": "vila-nova-de-foz-coa",
+  "cslug": "vila-nova-de-foz-coa",
+  "cname": null,
+  "conc_name": "Vila Nova de Foz Côa",
+  "concelho": "/concelhos/vila-nova-de-foz-coa",
+  "freg": [
+   [
+    "/eletricista-urgente-freixo-de-numao",
+    "Freixo de Numão"
+   ],
+   [
+    "/eletricista-horta",
+    "Horta"
+   ],
+   [
+    "/eletricista-urgente-vila-nova-de-foz-coa",
+    "Vila Nova de Foz Côa"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-iluminacao-exterior-vila-nova-de-foz-coa",
+    "iluminacao-exterior"
+   ],
+   [
+    "/eletricista-urgente-vila-nova-de-foz-coa",
+    "urgente"
+   ]
+  ]
+ },
+ "eletricista-urgente-vilarandelo": {
+  "name": "Vilarandelo",
+  "page": "/eletricista-urgente-vilarandelo",
+  "svc": "urgente",
+  "place": "vilarandelo",
+  "cslug": "valpacos",
+  "cname": "Valpaços",
+  "conc_name": "Valpaços",
+  "concelho": "/concelhos/valpacos",
+  "freg": [
+   [
+    "/eletricista-alvarelhos",
+    "Alvarelhos"
+   ],
+   [
+    "/eletricista-sao-pedro-de-veiga-de-lila",
+    "São Pedro de Veiga de Lila"
+   ],
+   [
+    "/eletricista-urgente-vilarandelo",
+    "Vilarandelo"
+   ]
+  ],
+  "sib": [
+   [
+    "/eletricista-quadro-eletrico-vilarandelo",
+    "quadro-eletrico"
+   ],
+   [
+    "/eletricista-urgente-vilarandelo",
+    "urgente"
+   ]
+  ]
+ }
+}
