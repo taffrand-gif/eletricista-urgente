@@ -56,6 +56,35 @@ gtag('consent', 'default', {
   function gtag(){dataLayer.push(arguments);}</script>
 <script src="/call-tracking.js" defer></script>
 <script src="/counter.js" defer></script>
+<style>
+/* Apparence alignée sur ENR (référence visuelle), lot 2026-12-18 */
+@font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/poppins-400.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/poppins-600.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/poppins-700.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/poppins-900.woff2) format("woff2")}
+:root{--font:Poppins,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+body{font-family:var(--font)}
+.hero{padding:6rem 20px 5rem;background-color:var(--elec-ink);background-image:linear-gradient(180deg,rgba(0,0,0,.6),rgba(10,10,26,.82)),url(/images/home/hero-eletricista.jpg);background-image:linear-gradient(180deg,rgba(0,0,0,.6),rgba(10,10,26,.82)),image-set(url(/images/home/hero-eletricista.webp) type("image/webp"),url(/images/home/hero-eletricista.jpg) type("image/jpeg"));background-size:cover;background-position:center}
+.hero::before{display:none}
+.hero h1{font-size:clamp(2.2rem,5.6vw,4.2rem);line-height:1.08;font-weight:900;letter-spacing:-.02em;max-width:1000px;margin:0 auto 1.4rem;color:#fff;background:linear-gradient(180deg,#fff 35%,#FDE68A);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero .sub{font-size:1.15rem;line-height:1.6;max-width:780px;margin:0 auto 2.2rem;color:#E5E7EB}
+.hero .cta-row{gap:1rem;justify-content:center}
+.hero .cta-row a,.cta-final .cta-row a{text-decoration:none;min-height:58px;display:inline-flex;align-items:center;justify-content:center;padding:0 2rem;border-radius:14px;font-size:1.1rem;font-weight:700}
+.btn-call,.btn-whatsapp{border-radius:999px;font-weight:700}
+.btn-secondary{background:rgba(255,255,255,.1);border-color:#fff}
+section.tarif{background:var(--elec-surface-2);border:0;padding:3.5rem 20px}
+.tarif-inner{background:#fff;border-radius:20px;box-shadow:0 4px 20px rgba(0,0,0,.06);border-top:4px solid var(--elec-volt);padding:2.6rem 2rem}
+.tarif h2,.section h2{font-weight:900;letter-spacing:-.01em;font-size:clamp(1.7rem,3.4vw,2.4rem)}
+.prix-base .montant{font-weight:900}
+.garantie-prix{border-radius:14px}
+.artisan-card{border-radius:20px;box-shadow:0 4px 20px rgba(0,0,0,.06)}
+.equip-item,.coverage-item,.faq-item{border-radius:18px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+.equip-item{padding:1.6rem;transition:transform .15s,box-shadow .15s}
+.equip-item:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(26,26,58,.15)}
+.faq-list{max-width:860px;margin:0 auto}
+section.section.dark.cta-final{padding-top:4rem;padding-bottom:4rem}
+@media(max-width:640px){.hero{padding:3.2rem 16px 2.8rem}.hero .cta-row a{width:100%}.tarif-inner{padding:1.6rem 1.1rem;border-radius:16px}}
+</style>
 </head>
 
 <body>
