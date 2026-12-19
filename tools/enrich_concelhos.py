@@ -278,7 +278,7 @@ def local_business_schema(c: dict) -> dict:
         "@context": "https://schema.org", "@type": "LocalBusiness",
         "@id": f"https://eletricista-urgente.pt/#localbusiness-{c['slug']}",
         "name": f"Norte Reparos — Eletricista Urgente {name}", "telephone": "+351 932 321 892",
-        "priceRange": "70 €/h–100 €/h", "address": {"@type": "PostalAddress", "addressLocality": name, "addressRegion": c.get("district", "Trás-os-Montes"), "addressCountry": "PT"},
+        "priceRange": "70 €/h–100 €/h", "address": {"@type": "PostalAddress", "addressRegion": "Trás-os-Montes", "addressCountry": "PT"},
         "geo": {"@type": "GeoCoordinates", "latitude": lat, "longitude": lon},
         "areaServed": {"@type": "AdministrativeArea", "name": f"Concelho de {name}"},
         "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59"},
