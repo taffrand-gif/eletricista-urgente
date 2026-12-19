@@ -18,7 +18,7 @@ START, END = "<!-- cidade:start -->", "<!-- cidade:end -->"
 LD_START, LD_END = "<!-- cidade-ld:start -->", "<!-- cidade-ld:end -->"
 SITE = "https://eletricista-urgente.pt"
 TEL = "+351932321892"
-OR = "#FF6B35"
+OR = "#C2410C"
 
 PRECO = ("70 €/hora + 30 € de deslocação em dias úteis (9h–18h); "
          "100 €/hora + 50 € de deslocação à noite, aos fins de semana e feriados (valores com IVA)")
@@ -84,7 +84,7 @@ def body(c):
     n = c["name"]
     wa = "https://wa.me/351932321892?text=" + quote(f"Olá, preciso de um eletricista urgente em {n}.", safe="")
     btns = (f'<a href="tel:{TEL}" style="{BTN};background:{OR}">📞 Ligar 932 321 892</a>\n'
-            f'<a href="{wa}" style="{BTN};background:#25D366">💬 WhatsApp com fotos</a>')
+            f'<a href="{wa}" style="{BTN};background:#15803d">💬 WhatsApp com fotos</a>')
     cards = "\n".join(
         f'<div style="{CARD}"><h3 style="margin:0 0 8px"><a href="{h}" style="{LINK}">{t}</a></h3>'
         f'<p style="margin:0;line-height:1.55">{d}</p></div>' for h, t, d in PROB)

@@ -14,7 +14,7 @@
   var PHONE = '+351932321892';
   var PHONE_DISPLAY = '932 321 892';
   var WHATSAPP = 'https://wa.me/351932321892?text=Olá%2C%20preciso%20de%20eletricista%20urgente';
-  var COLOR_PRIMARY = '#FF6B35';
+  var COLOR_PRIMARY = '#C2410C';
   var bar = document.createElement('div');
   bar.setAttribute('role', 'navigation');
   bar.setAttribute('aria-label', 'Contacto urgente');
@@ -29,7 +29,7 @@
   waBtn.setAttribute('aria-label', 'WhatsApp');
   waBtn.target = '_blank';
   waBtn.rel = 'noopener noreferrer';
-  waBtn.style.cssText = 'flex:1;display:flex;align-items:center;justify-content:center;gap:6px;background:#25D366;color:white;text-decoration:none;border-radius:8px;font-weight:700;font-size:16px;min-height:48px;font-family:-apple-system,BlinkMacSystemFont,sans-serif';
+  waBtn.style.cssText = 'flex:1;display:flex;align-items:center;justify-content:center;gap:6px;background:#15803d;color:white;text-decoration:none;border-radius:8px;font-weight:700;font-size:16px;min-height:48px;font-family:-apple-system,BlinkMacSystemFont,sans-serif';
   waBtn.innerHTML = '💬 WhatsApp';
   bar.appendChild(phoneBtn);
   bar.appendChild(waBtn);

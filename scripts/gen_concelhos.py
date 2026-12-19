@@ -87,26 +87,26 @@ def page(c, locs):
  <meta property="og:image:width" content="1200">
  <meta property="og:image:height" content="630">
  <meta name="geo.placename" content="{name}, {district}">
- <meta name="theme-color" content="#FF6B35">
+ <meta name="theme-color" content="#C2410C">
  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
  <script type="application/ld+json">
 {schema_json}
  </script>
  <style>
  body {{ font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; line-height: 1.7; color: #333; }}
- h1 {{ color: #FF6B35; border-bottom: 3px solid #FF6B35; padding-bottom: .5rem; }}
- h2 {{ color: #FF6B35; margin-top: 2.5rem; }}
- .info-box {{ background: #f0f9ff; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #FF6B35; margin: 1.5rem 0; }}
+ h1 {{ color: #C2410C; border-bottom: 3px solid #C2410C; padding-bottom: .5rem; }}
+ h2 {{ color: #C2410C; margin-top: 2.5rem; }}
+ .info-box {{ background: #f0f9ff; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #C2410C; margin: 1.5rem 0; }}
  .aldeias-grid {{ columns: 3; column-gap: 1rem; padding-left: 1.2rem; }}
  .aldeias-grid li {{ break-inside: avoid; }}
- .cta {{ background: #FF6B35; color: white; padding: 2rem; border-radius: 8px; margin: 2rem 0; text-align: center; }}
+ .cta {{ background: #C2410C; color: white; padding: 2rem; border-radius: 8px; margin: 2rem 0; text-align: center; }}
  .cta a {{ color: white; font-weight: bold; }}
  </style>
 </head>
 <body role="document">
  <nav role="navigation" style="font-size:.85rem;color:#666;margin-bottom:1rem">
- <a href="/" style="color:#FF6B35;text-decoration:none">Início</a> »
- <a href="/distritos/{district_slug(district)}.html" style="color:#FF6B35;text-decoration:none">{district}</a> »
+ <a href="/" style="color:#C2410C;text-decoration:none">Início</a> »
+ <a href="/distritos/{district_slug(district)}.html" style="color:#C2410C;text-decoration:none">{district}</a> »
  Concelho de {name}
  </nav>
 
