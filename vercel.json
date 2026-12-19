@@ -1467,6 +1467,61 @@
   ],
   "redirects": [
     {
+      "source": "/eletricista-sernancelhe",
+      "destination": "/concelhos/sernancelhe",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-amarante",
+      "destination": "/concelhos/amarante",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-figueira-de-castelo-rodrigo",
+      "destination": "/concelhos/figueira-de-castelo-rodrigo",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-macedo-de-cavaleiros",
+      "destination": "/concelhos/macedo-de-cavaleiros",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-miranda-do-douro",
+      "destination": "/concelhos/miranda-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-mirandela",
+      "destination": "/concelhos/mirandela",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-mogadouro",
+      "destination": "/concelhos/mogadouro",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-penedono",
+      "destination": "/concelhos/penedono",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-sabrosa",
+      "destination": "/concelhos/sabrosa",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-santa-marta-de-penaguiao",
+      "destination": "/concelhos/santa-marta-de-penaguiao",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-vila-nova-de-foz-coa",
+      "destination": "/concelhos/vila-nova-de-foz-coa",
+      "statusCode": 301
+    },
+    {
       "source": "/eletricista-armamar",
       "destination": "/concelhos/armamar",
       "statusCode": 301
@@ -2584,7 +2639,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-figueira-de-castelo-rodrigo",
-      "destination": "/eletricista-urgente-figueira-de-castelo-rodrigo",
+      "destination": "/concelhos/figueira-de-castelo-rodrigo",
       "statusCode": 301
     },
     {
@@ -2629,7 +2684,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-macedo-de-cavaleiros",
-      "destination": "/eletricista-urgente-macedo-de-cavaleiros",
+      "destination": "/concelhos/macedo-de-cavaleiros",
       "statusCode": 301
     },
     {
@@ -2649,17 +2704,17 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-miranda-do-douro",
-      "destination": "/eletricista-urgente-miranda-do-douro",
+      "destination": "/concelhos/miranda-do-douro",
       "statusCode": 301
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-mirandela",
-      "destination": "/eletricista-urgente-mirandela",
+      "destination": "/concelhos/mirandela",
       "statusCode": 301
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-mogadouro",
-      "destination": "/eletricista-urgente-mogadouro",
+      "destination": "/concelhos/mogadouro",
       "statusCode": 301
     },
     {
@@ -2694,7 +2749,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-penedono",
-      "destination": "/eletricista-urgente-penedono",
+      "destination": "/concelhos/penedono",
       "statusCode": 301
     },
     {
@@ -2719,7 +2774,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-sabrosa",
-      "destination": "/eletricista-urgente-sabrosa",
+      "destination": "/concelhos/sabrosa",
       "statusCode": 301
     },
     {
@@ -2739,7 +2794,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-santa-marta-de-penaguiao",
-      "destination": "/eletricista-urgente-santa-marta-de-penaguiao",
+      "destination": "/concelhos/santa-marta-de-penaguiao",
       "statusCode": 301
     },
     {
@@ -2839,7 +2894,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-vila-nova-de-foz-coa",
-      "destination": "/eletricista-urgente-vila-nova-de-foz-coa",
+      "destination": "/concelhos/vila-nova-de-foz-coa",
       "statusCode": 301
     },
     {
