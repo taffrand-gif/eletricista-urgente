@@ -1467,6 +1467,16 @@
   ],
   "redirects": [
     {
+      "source": "/eletricista-armamar",
+      "destination": "/concelhos/armamar",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-urgente-armamar",
+      "destination": "/concelhos/armamar",
+      "statusCode": 301
+    },
+    {
       "source": "/eletricista-urgente-alfandega-da-fe",
       "destination": "/concelhos/alfandega-da-fe",
       "statusCode": 301
@@ -2514,7 +2524,7 @@
     },
     {
       "source": "/eletricista-carregador-veiculo-eletrico-armamar",
-      "destination": "/eletricista-urgente-armamar",
+      "destination": "/concelhos/armamar",
       "statusCode": 301
     },
     {
