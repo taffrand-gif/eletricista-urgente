@@ -240,12 +240,24 @@ def ld(c):
 LD_RE = re.compile(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>\s*', re.S)
 
 
+def fit(title, desc):
+    """Lot 7 meta (2026-12-19) : title <= 65, description <= 160."""
+    if len(title) > 65 and title.endswith(" | Norte Reparos"):
+        title = title[:-len(" | Norte Reparos")]
+    if len(desc) > 160 and desc.endswith(" 932 321 892."):
+        desc = desc[:-len(" 932 321 892.")]
+        if len(desc) > 160:
+            desc = desc.replace("disjuntor que dispara", "disjuntor disparado")
+    return title, desc
+
+
 def fix(h, c):
     n = c["name"]
     s = SV[c["svc"]]
     title = f"{s['t']} em {n} · 24h/7 dias | Norte Reparos"
     desc = (f"{s['h'].format(n=n)}: " + ("sem luz, curto-circuito, disjuntor que dispara. " if s["lead"] is None else "eletricista 24h/7 dias. ") +
             "70 €/h + 30 € deslocação (dias úteis). Orçamento por escrito. 932 321 892.")
+    title, desc = fit(title, desc)
     if START in h:
         h = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda m: body(c), h, count=1, flags=re.S)
     else:
