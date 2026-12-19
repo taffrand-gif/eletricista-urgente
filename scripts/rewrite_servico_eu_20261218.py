@@ -18,7 +18,7 @@ START, END = "<!-- cidade:start -->", "<!-- cidade:end -->"
 LD_START, LD_END = "<!-- cidade-ld:start -->", "<!-- cidade-ld:end -->"
 SITE = "https://eletricista-urgente.pt"
 TEL = "+351932321892"
-OR = "#FF6B35"
+OR = "#C2410C"
 RGPD_UI = "<!-- RGPD — Bandeau UI"
 
 PRECO = ("70 €/hora + 30 € de deslocação em dias úteis (9h–18h); "
@@ -124,7 +124,7 @@ def body(c):
     n = c["name"]
     wa = "https://wa.me/351932321892?text=" + quote(f"Olá, preciso de um eletricista em {n}: {SVN[c['svc']].lower()}.", safe="")
     btns = (f'<a href="tel:{TEL}" style="{BTN};background:{OR}">📞 Ligar 932 321 892</a>\n'
-            f'<a href="{wa}" style="{BTN};background:#25D366">💬 WhatsApp com fotos</a>')
+            f'<a href="{wa}" style="{BTN};background:#15803d">💬 WhatsApp com fotos</a>')
     s = SV[c["svc"]]
     order = PROB if s["first"] is None else [PROB[s["first"]]] + [x for i, x in enumerate(PROB) if i != s["first"]]
     cards = "\n".join(
