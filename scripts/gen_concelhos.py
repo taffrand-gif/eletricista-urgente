@@ -111,7 +111,7 @@ def page(c, locs):
  Concelho de {name}
  </nav>
 
- <h1 role="heading" aria-level="1">Eletricista Urgente no Concelho de {name}</h1>
+ <div class="eu-bandeau" aria-hidden="true"></div><h1 role="heading" aria-level="1">Eletricista Urgente no Concelho de {name}</h1>
 
  <div class="info-box">
  <p><strong>Concelho:</strong> {name}</p>
