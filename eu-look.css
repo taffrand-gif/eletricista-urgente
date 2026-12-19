@@ -1,0 +1,17 @@
+/* Apparence alignée sur ENR (référence visuelle), lot 2 pages internes EU, 2026-12-19.
+   Couche commune à des gabarits hétérogènes : police, graisse des titres, arrondis.
+   Aucune couleur imposée (les couleurs lisibles viennent du lot 1, #647). */
+@font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/poppins-400.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/poppins-600.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/poppins-700.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/poppins-900.woff2) format("woff2")}
+html body{font-family:Poppins,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+html body h1,html body h2{font-weight:900;letter-spacing:-.015em}
+html body h3{font-weight:700}
+html body .card,html body .price-box,html body .trust-box,html body .evidence-box{border-radius:20px}
+html body .card{box-shadow:0 4px 20px rgba(0,0,0,.06)}
+html body a.cta,html body .cta a,html body a.wa,html body a.call,html body a.whatsapp{border-radius:14px;font-weight:700}
+
+/* Blog : marque et accroche collées sur mobile (.topbar .inner en display:block) : accroche sur sa propre ligne. */
+html body .topbar .inner>span{display:block}
+@media (min-width:641px){html body .topbar .inner>span{display:inline}}

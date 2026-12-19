@@ -102,6 +102,7 @@ def page(c, locs):
  .cta {{ background: #C2410C; color: white; padding: 2rem; border-radius: 8px; margin: 2rem 0; text-align: center; }}
  .cta a {{ color: white; font-weight: bold; }}
  </style>
+<link rel="stylesheet" href="/eu-look.css">
 </head>
 <body role="document">
  <nav role="navigation" style="font-size:.85rem;color:#666;margin-bottom:1rem">
