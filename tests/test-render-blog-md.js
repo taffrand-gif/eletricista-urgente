@@ -35,7 +35,8 @@ try {
   assert.doesNotMatch(html, /\bZ[1-6]\b|\+\s*50\s*%|9h–17h|09:00–17:00/i);
   assert.doesNotMatch(html, /"price":"70"/, 'JSON-LD must not publish a fixed €70 price');
   assert.match(html, /orçamento por escrito antes de qualquer intervenção, sem surpresas/i);
-  assert.match(html, /fala sempre com a mesma pessoa, não um call center/i);
+  assert.match(html, /Na Norte Reparos, a nossa equipa explica o diagnóstico/);
+  assert.doesNotMatch(html, /mesma pessoa|call center|Staff-Seekers/i);
   assert.match(html, /href="tel:\+351932321892"/);
   assert.match(html, /"@type":"EmergencyService"/);
   assert.match(html, /"@type":"Service"/);
