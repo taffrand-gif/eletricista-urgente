@@ -456,10 +456,6 @@ function renderPage(parsed, repoRoot) {
         <p>Na Staff-Seekers / Norte Reparos, <strong>fala sempre com a mesma pessoa, não um call center</strong>. Explicamos o diagnóstico e o trabalho necessário antes de intervir. Emitimos fatura com NIF e damos garantia escrita do trabalho executado.</p>
       </section>
       ${articleHtml}
-      <section class="evidence-box" aria-labelledby="relatos-verificados">
-        <h2 id="relatos-verificados">Relatos de intervenção verificados</h2>
-        <p>Esta secção está preparada para receber apenas intervenções documentadas e autorizadas pelos clientes. Enquanto não dispomos dessa confirmação, não publicamos nomes, locais, preços, fotografias ou histórias de trabalhos.</p>
-      </section>
       <section class="price-box" aria-labelledby="contacto-urgente">
         <h2 id="contacto-urgente">Precisa de ajuda com uma avaria elétrica?</h2>
         <p>Não toque em cabos expostos, tomadas quentes ou componentes com sinais de queimadura. Se for seguro, desligue o circuito e contacte-nos.</p>

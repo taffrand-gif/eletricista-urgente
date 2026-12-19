@@ -41,7 +41,7 @@ try {
   assert.match(html, /"@type":"Service"/);
   assert.match(html, /"@type":"FAQPage"/);
   assert.match(html, /"@type":"HowTo"/);
-  assert.match(html, /Relatos de intervenção verificados/);
+  assert.doesNotMatch(html, /Relatos de intervenção verificados/);
   assert.doesNotMatch(html, /Maria S\.|exemplo real|relatório técnico|certificad[oa] em|resposta prioritária/i);
 
   const safeFindings = auditConformity(html);
