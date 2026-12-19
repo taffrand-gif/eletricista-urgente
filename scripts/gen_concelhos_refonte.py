@@ -55,7 +55,7 @@ def md_to_html(md):
         l = lines[i].rstrip()
         if not l: i += 1; continue
         if l.startswith("# "):
-            out.append(f'<h1>{inline(l[2:])}</h1>')
+            out.append(f'<div class="eu-bandeau" aria-hidden="true"></div><h1>{inline(l[2:])}</h1>')
         elif l.startswith("## "):
             out.append(f"<h2>{inline(l[3:])}</h2>")
         elif l.startswith("[Ligar"):
