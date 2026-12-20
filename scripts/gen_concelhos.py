@@ -106,7 +106,7 @@ def page(c, locs):
 <body role="document">
  <nav role="navigation" style="font-size:.85rem;color:#666;margin-bottom:1rem">
  <a href="/" style="color:#C2410C;text-decoration:none">Início</a> »
- <a href="/distritos/{district_slug(district)}.html" style="color:#C2410C;text-decoration:none">{district}</a> »
+ <a href="/distritos/{district_slug(district)}" style="color:#C2410C;text-decoration:none">{district}</a> »
  Concelho de {name}
  </nav>
 
@@ -152,7 +152,7 @@ def page(c, locs):
  <h2 style="color:#fff">Precisa de eletricista em {name}?</h2>
  <p>📞 <a href="tel:{TEL_RAW}">{TEL}</a></p>
  <p>💬 <a href="https://wa.me/351{TEL_RAW}">WhatsApp</a></p>
- <p><a href="/zonas-deslocacao.html">Zonas de deslocação</a> · <a href="/calculadora-de-preco.html">Calculadora de preço</a></p>
+ <p><a href="/zonas-deslocacao">Zonas de deslocação</a> · <a href="/calculadora-de-preco">Calculadora de preço</a></p>
  </div>
 </body>
 </html>
