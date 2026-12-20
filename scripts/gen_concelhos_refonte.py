@@ -116,7 +116,10 @@ def build(slug):
     head = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">', head)
     head = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">', head)
     head = re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)', lambda m: m.group(1) + fix_ld(m.group(2), title, url) + m.group(3), head, flags=re.S)
-    head = re.sub(r"\s*<style>.*?</style>", "", head, flags=re.S) + "\n" + STYLE + "\n"
+    # call-tracking.js et eu-look.css restent APRÈS le <style> inline (eu-look gagne la cascade).
+    trail = re.findall(r'<script src="/call-tracking\.js" defer></script>|<link rel="stylesheet" href="/eu-look\.css">', head)
+    head = re.sub(r'\n?(?:<script src="/call-tracking\.js" defer></script>|<link rel="stylesheet" href="/eu-look\.css">)', "", head)
+    head = re.sub(r"\s*<style>.*?</style>", "", head, flags=re.S) + "\n" + STYLE + "".join("\n" + t for t in trail) + "\n"
     # Pages sans bandeau RGPD (GA4 chargé sans consentement) : retirer le chargeur
     # statique et reprendre le bandeau + cta-stack d'une page conforme.
     head = re.sub(r'\n?<script async src="https://www\.googletagmanager\.com/gtag/js\?id=[^"]+"></script>',
