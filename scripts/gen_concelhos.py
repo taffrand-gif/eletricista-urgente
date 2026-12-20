@@ -52,7 +52,7 @@ def page(c, locs):
     schema = {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
-        "name": f"Norte Reparos — Eletricista Urgente {name}",
+        "name": "Norte Reparos — Eletricista Urgente",
         "telephone": TEL,
         "priceRange": "70 €/h–100 €/h",
         "address": {"@type": "PostalAddress", "addressRegion": "Trás-os-Montes", "addressCountry": "PT"},
