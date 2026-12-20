@@ -98,6 +98,8 @@ def fix_ld(raw, title, url):
             x["name"] = title; x["url"] = url; x.pop("speakable", None)
         if x.get("@type") == "Service":
             x["name"] = title
+        if x.get("@type") == "LocalBusiness":  # pas de coordonnées ni de bureau par ville (Filipe 2026-12-08)
+            x.pop("geo", None); x["name"] = "Norte Reparos — Eletricista Urgente"
     if "@graph" in d: d["@graph"] = g
     else: d = g[0]
     return json.dumps(d, ensure_ascii=False, separators=(",", ":"))
