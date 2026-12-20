@@ -112,10 +112,6 @@
       {
        "href": "/eletricista-quadro-eletrico-freixo-de-espada-a-cinta",
        "text": "Quadro elétrico em Freixo de Espada à Cinta"
-      },
-      {
-       "href": "/eletricista-urgente-freixo-de-espada-a-cinta",
-       "text": "⚡ Eletricista Urgente Freixo de Espada à Cinta 24h"
       }
      ]
     },
@@ -575,10 +571,6 @@
        "text": "Eletricista urgente em Murça"
       },
       {
-       "href": "/eletricista-urgente-murca",
-       "text": "⚡ Eletricista Urgente Murça 24h"
-      },
-      {
        "href": "/villages/murca-carva",
        "text": "⚡ Eletricista Urgente em Carva (Murça)"
       },
@@ -884,10 +876,6 @@
       {
        "href": "/eletricista-urgente-ervedosa-do-douro",
        "text": "⚡ Eletricista Urgente Ervedosa do Douro 24h"
-      },
-      {
-       "href": "/eletricista-urgente-sao-joao-da-pesqueira",
-       "text": "⚡ Eletricista Urgente São João da Pesqueira 24h"
       }
      ]
     },
@@ -1182,6 +1170,6 @@
    ]
   }
  ],
- "count": 233,
+ "count": 230,
  "sans_ancre": []
 }
