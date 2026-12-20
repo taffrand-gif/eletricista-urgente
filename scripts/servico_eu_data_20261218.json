@@ -74,7 +74,7 @@
     "Escarigo"
    ],
    [
-    "/eletricista-urgente-figueira-de-castelo-rodrigo",
+    "/concelhos/figueira-de-castelo-rodrigo",
     "Figueira de Castelo Rodrigo"
    ]
   ],
@@ -92,7 +92,7 @@
     "quadro-eletrico"
    ],
    [
-    "/eletricista-urgente-figueira-de-castelo-rodrigo",
+    "/concelhos/figueira-de-castelo-rodrigo",
     "urgente"
    ]
   ]
@@ -108,7 +108,7 @@
   "concelho": "/concelhos/macedo-de-cavaleiros",
   "freg": [
    [
-    "/eletricista-urgente-macedo-de-cavaleiros",
+    "/concelhos/macedo-de-cavaleiros",
     "Macedo de Cavaleiros"
    ]
   ],
@@ -126,7 +126,7 @@
     "quadro-eletrico"
    ],
    [
-    "/eletricista-urgente-macedo-de-cavaleiros",
+    "/concelhos/macedo-de-cavaleiros",
     "urgente"
    ]
   ]
@@ -142,7 +142,7 @@
   "concelho": "/concelhos/penedono",
   "freg": [
    [
-    "/eletricista-urgente-penedono",
+    "/concelhos/penedono",
     "Penedono"
    ]
   ],
@@ -160,7 +160,7 @@
     "iluminacao-led"
    ],
    [
-    "/eletricista-urgente-penedono",
+    "/concelhos/penedono",
     "urgente"
    ]
   ]
@@ -197,7 +197,7 @@
   "concelho": "/concelhos/sabrosa",
   "freg": [
    [
-    "/eletricista-urgente-sabrosa",
+    "/concelhos/sabrosa",
     "Sabrosa"
    ]
   ],
@@ -207,7 +207,7 @@
     "avaria-eletrica"
    ],
    [
-    "/eletricista-urgente-sabrosa",
+    "/concelhos/sabrosa",
     "urgente"
    ]
   ]
@@ -343,7 +343,7 @@
     "Escarigo"
    ],
    [
-    "/eletricista-urgente-figueira-de-castelo-rodrigo",
+    "/concelhos/figueira-de-castelo-rodrigo",
     "Figueira de Castelo Rodrigo"
    ]
   ],
@@ -361,7 +361,7 @@
     "quadro-eletrico"
    ],
    [
-    "/eletricista-urgente-figueira-de-castelo-rodrigo",
+    "/concelhos/figueira-de-castelo-rodrigo",
     "urgente"
    ]
   ]
@@ -377,7 +377,7 @@
   "concelho": "/concelhos/penedono",
   "freg": [
    [
-    "/eletricista-urgente-penedono",
+    "/concelhos/penedono",
     "Penedono"
    ]
   ],
@@ -395,7 +395,7 @@
     "iluminacao-led"
    ],
    [
-    "/eletricista-urgente-penedono",
+    "/concelhos/penedono",
     "urgente"
    ]
   ]
@@ -466,7 +466,7 @@
   "concelho": "/concelhos/santa-marta-de-penaguiao",
   "freg": [
    [
-    "/eletricista-urgente-santa-marta-de-penaguiao",
+    "/concelhos/santa-marta-de-penaguiao",
     "Santa Marta de Penaguião"
    ]
   ],
@@ -480,7 +480,7 @@
     "iluminacao-exterior"
    ],
    [
-    "/eletricista-urgente-santa-marta-de-penaguiao",
+    "/concelhos/santa-marta-de-penaguiao",
     "urgente"
    ]
   ]
@@ -722,7 +722,7 @@
   "concelho": "/concelhos/santa-marta-de-penaguiao",
   "freg": [
    [
-    "/eletricista-urgente-santa-marta-de-penaguiao",
+    "/concelhos/santa-marta-de-penaguiao",
     "Santa Marta de Penaguião"
    ]
   ],
@@ -736,7 +736,7 @@
     "iluminacao-exterior"
    ],
    [
-    "/eletricista-urgente-santa-marta-de-penaguiao",
+    "/concelhos/santa-marta-de-penaguiao",
     "urgente"
    ]
   ]
@@ -833,7 +833,7 @@
     "Horta"
    ],
    [
-    "/eletricista-urgente-vila-nova-de-foz-coa",
+    "/concelhos/vila-nova-de-foz-coa",
     "Vila Nova de Foz Côa"
    ]
   ],
@@ -843,7 +843,7 @@
     "iluminacao-exterior"
    ],
    [
-    "/eletricista-urgente-vila-nova-de-foz-coa",
+    "/concelhos/vila-nova-de-foz-coa",
     "urgente"
    ]
   ]
@@ -1008,7 +1008,7 @@
   "concelho": "/concelhos/macedo-de-cavaleiros",
   "freg": [
    [
-    "/eletricista-urgente-macedo-de-cavaleiros",
+    "/concelhos/macedo-de-cavaleiros",
     "Macedo de Cavaleiros"
    ]
   ],
@@ -1026,7 +1026,7 @@
     "quadro-eletrico"
    ],
    [
-    "/eletricista-urgente-macedo-de-cavaleiros",
+    "/concelhos/macedo-de-cavaleiros",
     "urgente"
    ]
   ]
@@ -1042,7 +1042,7 @@
   "concelho": "/concelhos/miranda-do-douro",
   "freg": [
    [
-    "/eletricista-urgente-miranda-do-douro",
+    "/concelhos/miranda-do-douro",
     "Miranda do Douro"
    ]
   ],
@@ -1052,7 +1052,7 @@
     "iluminacao-led"
    ],
    [
-    "/eletricista-urgente-miranda-do-douro",
+    "/concelhos/miranda-do-douro",
     "urgente"
    ]
   ]
@@ -1072,7 +1072,7 @@
     "Lamas de Orelhão"
    ],
    [
-    "/eletricista-urgente-mirandela",
+    "/concelhos/mirandela",
     "Mirandela"
    ],
    [
@@ -1086,7 +1086,7 @@
     "iluminacao-led"
    ],
    [
-    "/eletricista-urgente-mirandela",
+    "/concelhos/mirandela",
     "urgente"
    ]
   ]
@@ -1102,7 +1102,7 @@
   "concelho": "/concelhos/penedono",
   "freg": [
    [
-    "/eletricista-urgente-penedono",
+    "/concelhos/penedono",
     "Penedono"
    ]
   ],
@@ -1120,7 +1120,7 @@
     "iluminacao-led"
    ],
    [
-    "/eletricista-urgente-penedono",
+    "/concelhos/penedono",
     "urgente"
    ]
   ]
@@ -1242,7 +1242,7 @@
   "concelho": "/concelhos/amarante",
   "freg": [
    [
-    "/eletricista-urgente-amarante",
+    "/concelhos/amarante",
     "Amarante"
    ]
   ],
@@ -1252,7 +1252,7 @@
     "quadro-eletrico"
    ],
    [
-    "/eletricista-urgente-amarante",
+    "/concelhos/amarante",
     "urgente"
    ]
   ]
@@ -1336,7 +1336,7 @@
     "Escarigo"
    ],
    [
-    "/eletricista-urgente-figueira-de-castelo-rodrigo",
+    "/concelhos/figueira-de-castelo-rodrigo",
     "Figueira de Castelo Rodrigo"
    ]
   ],
@@ -1354,7 +1354,7 @@
     "quadro-eletrico"
    ],
    [
-    "/eletricista-urgente-figueira-de-castelo-rodrigo",
+    "/concelhos/figueira-de-castelo-rodrigo",
     "urgente"
    ]
   ]
@@ -1395,7 +1395,7 @@
   "concelho": "/concelhos/macedo-de-cavaleiros",
   "freg": [
    [
-    "/eletricista-urgente-macedo-de-cavaleiros",
+    "/concelhos/macedo-de-cavaleiros",
     "Macedo de Cavaleiros"
    ]
   ],
@@ -1413,7 +1413,7 @@
     "quadro-eletrico"
    ],
    [
-    "/eletricista-urgente-macedo-de-cavaleiros",
+    "/concelhos/macedo-de-cavaleiros",
     "urgente"
    ]
   ]
@@ -1499,32 +1499,6 @@
    ]
   ]
  },
- "eletricista-urgente-amarante": {
-  "name": "Amarante",
-  "page": "/eletricista-urgente-amarante",
-  "svc": "urgente",
-  "place": "amarante",
-  "cslug": "amarante",
-  "cname": null,
-  "conc_name": "Amarante",
-  "concelho": "/concelhos/amarante",
-  "freg": [
-   [
-    "/eletricista-urgente-amarante",
-    "Amarante"
-   ]
-  ],
-  "sib": [
-   [
-    "/eletricista-quadro-eletrico-amarante",
-    "quadro-eletrico"
-   ],
-   [
-    "/eletricista-urgente-amarante",
-    "urgente"
-   ]
-  ]
- },
  "eletricista-urgente-ervedosa-do-douro": {
   "name": "Ervedosa do Douro",
   "page": "/eletricista-urgente-ervedosa-do-douro",
@@ -1585,44 +1559,6 @@
    ]
   ]
  },
- "eletricista-urgente-figueira-de-castelo-rodrigo": {
-  "name": "Figueira de Castelo Rodrigo",
-  "page": "/eletricista-urgente-figueira-de-castelo-rodrigo",
-  "svc": "urgente",
-  "place": "figueira-de-castelo-rodrigo",
-  "cslug": "figueira-de-castelo-rodrigo",
-  "cname": null,
-  "conc_name": "Figueira de Castelo Rodrigo",
-  "concelho": "/concelhos/figueira-de-castelo-rodrigo",
-  "freg": [
-   [
-    "/eletricista-escarigo",
-    "Escarigo"
-   ],
-   [
-    "/eletricista-urgente-figueira-de-castelo-rodrigo",
-    "Figueira de Castelo Rodrigo"
-   ]
-  ],
-  "sib": [
-   [
-    "/eletricista-avaria-eletrica-figueira-de-castelo-rodrigo",
-    "avaria-eletrica"
-   ],
-   [
-    "/eletricista-certificacao-eletrica-figueira-de-castelo-rodrigo",
-    "certificacao-eletrica"
-   ],
-   [
-    "/eletricista-quadro-eletrico-figueira-de-castelo-rodrigo",
-    "quadro-eletrico"
-   ],
-   [
-    "/eletricista-urgente-figueira-de-castelo-rodrigo",
-    "urgente"
-   ]
-  ]
- },
  "eletricista-urgente-freixo-de-numao": {
   "name": "Freixo de Numão",
   "page": "/eletricista-urgente-freixo-de-numao",
@@ -1642,189 +1578,13 @@
     "Horta"
    ],
    [
-    "/eletricista-urgente-vila-nova-de-foz-coa",
+    "/concelhos/vila-nova-de-foz-coa",
     "Vila Nova de Foz Côa"
    ]
   ],
   "sib": [
    [
     "/eletricista-urgente-freixo-de-numao",
-    "urgente"
-   ]
-  ]
- },
- "eletricista-urgente-macedo-de-cavaleiros": {
-  "name": "Macedo de Cavaleiros",
-  "page": "/eletricista-urgente-macedo-de-cavaleiros",
-  "svc": "urgente",
-  "place": "macedo-de-cavaleiros",
-  "cslug": "macedo-de-cavaleiros",
-  "cname": null,
-  "conc_name": "Macedo de Cavaleiros",
-  "concelho": "/concelhos/macedo-de-cavaleiros",
-  "freg": [
-   [
-    "/eletricista-urgente-macedo-de-cavaleiros",
-    "Macedo de Cavaleiros"
-   ]
-  ],
-  "sib": [
-   [
-    "/eletricista-avaria-eletrica-macedo-de-cavaleiros",
-    "avaria-eletrica"
-   ],
-   [
-    "/eletricista-iluminacao-led-macedo-de-cavaleiros",
-    "iluminacao-led"
-   ],
-   [
-    "/eletricista-quadro-eletrico-macedo-de-cavaleiros",
-    "quadro-eletrico"
-   ],
-   [
-    "/eletricista-urgente-macedo-de-cavaleiros",
-    "urgente"
-   ]
-  ]
- },
- "eletricista-urgente-miranda-do-douro": {
-  "name": "Miranda do Douro",
-  "page": "/eletricista-urgente-miranda-do-douro",
-  "svc": "urgente",
-  "place": "miranda-do-douro",
-  "cslug": "miranda-do-douro",
-  "cname": null,
-  "conc_name": "Miranda do Douro",
-  "concelho": "/concelhos/miranda-do-douro",
-  "freg": [
-   [
-    "/eletricista-urgente-miranda-do-douro",
-    "Miranda do Douro"
-   ]
-  ],
-  "sib": [
-   [
-    "/eletricista-iluminacao-led-miranda-do-douro",
-    "iluminacao-led"
-   ],
-   [
-    "/eletricista-urgente-miranda-do-douro",
-    "urgente"
-   ]
-  ]
- },
- "eletricista-urgente-mirandela": {
-  "name": "Mirandela",
-  "page": "/eletricista-urgente-mirandela",
-  "svc": "urgente",
-  "place": "mirandela",
-  "cslug": "mirandela",
-  "cname": null,
-  "conc_name": "Mirandela",
-  "concelho": "/concelhos/mirandela",
-  "freg": [
-   [
-    "/eletricista-lamas-de-orelhao",
-    "Lamas de Orelhão"
-   ],
-   [
-    "/eletricista-urgente-mirandela",
-    "Mirandela"
-   ],
-   [
-    "/eletricista-vale-de-gouvinhas",
-    "Vale de Gouvinhas"
-   ]
-  ],
-  "sib": [
-   [
-    "/eletricista-iluminacao-led-mirandela",
-    "iluminacao-led"
-   ],
-   [
-    "/eletricista-urgente-mirandela",
-    "urgente"
-   ]
-  ]
- },
- "eletricista-urgente-mogadouro": {
-  "name": "Mogadouro",
-  "page": "/eletricista-urgente-mogadouro",
-  "svc": "urgente",
-  "place": "mogadouro",
-  "cslug": "mogadouro",
-  "cname": null,
-  "conc_name": "Mogadouro",
-  "concelho": "/concelhos/mogadouro",
-  "freg": [
-   [
-    "/eletricista-urgente-mogadouro",
-    "Mogadouro"
-   ]
-  ],
-  "sib": [
-   [
-    "/eletricista-urgente-mogadouro",
-    "urgente"
-   ]
-  ]
- },
- "eletricista-urgente-penedono": {
-  "name": "Penedono",
-  "page": "/eletricista-urgente-penedono",
-  "svc": "urgente",
-  "place": "penedono",
-  "cslug": "penedono",
-  "cname": null,
-  "conc_name": "Penedono",
-  "concelho": "/concelhos/penedono",
-  "freg": [
-   [
-    "/eletricista-urgente-penedono",
-    "Penedono"
-   ]
-  ],
-  "sib": [
-   [
-    "/eletricista-avaria-eletrica-penedono",
-    "avaria-eletrica"
-   ],
-   [
-    "/eletricista-certificacao-eletrica-penedono",
-    "certificacao-eletrica"
-   ],
-   [
-    "/eletricista-iluminacao-led-penedono",
-    "iluminacao-led"
-   ],
-   [
-    "/eletricista-urgente-penedono",
-    "urgente"
-   ]
-  ]
- },
- "eletricista-urgente-sabrosa": {
-  "name": "Sabrosa",
-  "page": "/eletricista-urgente-sabrosa",
-  "svc": "urgente",
-  "place": "sabrosa",
-  "cslug": "sabrosa",
-  "cname": null,
-  "conc_name": "Sabrosa",
-  "concelho": "/concelhos/sabrosa",
-  "freg": [
-   [
-    "/eletricista-urgente-sabrosa",
-    "Sabrosa"
-   ]
-  ],
-  "sib": [
-   [
-    "/eletricista-avaria-eletrica-sabrosa",
-    "avaria-eletrica"
-   ],
-   [
-    "/eletricista-urgente-sabrosa",
     "urgente"
    ]
   ]
@@ -1859,36 +1619,6 @@
    ],
    [
     "/eletricista-urgente-sanfins-do-douro",
-    "urgente"
-   ]
-  ]
- },
- "eletricista-urgente-santa-marta-de-penaguiao": {
-  "name": "Santa Marta de Penaguião",
-  "page": "/eletricista-urgente-santa-marta-de-penaguiao",
-  "svc": "urgente",
-  "place": "santa-marta-de-penaguiao",
-  "cslug": "santa-marta-de-penaguiao",
-  "cname": null,
-  "conc_name": "Santa Marta de Penaguião",
-  "concelho": "/concelhos/santa-marta-de-penaguiao",
-  "freg": [
-   [
-    "/eletricista-urgente-santa-marta-de-penaguiao",
-    "Santa Marta de Penaguião"
-   ]
-  ],
-  "sib": [
-   [
-    "/eletricista-certificacao-eletrica-santa-marta-de-penaguiao",
-    "certificacao-eletrica"
-   ],
-   [
-    "/eletricista-iluminacao-exterior-santa-marta-de-penaguiao",
-    "iluminacao-exterior"
-   ],
-   [
-    "/eletricista-urgente-santa-marta-de-penaguiao",
     "urgente"
    ]
   ]
@@ -1965,40 +1695,6 @@
   "sib": [
    [
     "/eletricista-urgente-sao-joao-de-tarouca",
-    "urgente"
-   ]
-  ]
- },
- "eletricista-urgente-vila-nova-de-foz-coa": {
-  "name": "Vila Nova de Foz Côa",
-  "page": "/eletricista-urgente-vila-nova-de-foz-coa",
-  "svc": "urgente",
-  "place": "vila-nova-de-foz-coa",
-  "cslug": "vila-nova-de-foz-coa",
-  "cname": null,
-  "conc_name": "Vila Nova de Foz Côa",
-  "concelho": "/concelhos/vila-nova-de-foz-coa",
-  "freg": [
-   [
-    "/eletricista-urgente-freixo-de-numao",
-    "Freixo de Numão"
-   ],
-   [
-    "/eletricista-horta",
-    "Horta"
-   ],
-   [
-    "/eletricista-urgente-vila-nova-de-foz-coa",
-    "Vila Nova de Foz Côa"
-   ]
-  ],
-  "sib": [
-   [
-    "/eletricista-iluminacao-exterior-vila-nova-de-foz-coa",
-    "iluminacao-exterior"
-   ],
-   [
-    "/eletricista-urgente-vila-nova-de-foz-coa",
     "urgente"
    ]
   ]
