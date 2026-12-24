@@ -31,7 +31,7 @@ Frio intenso e humidade são exigentes para uma instalação elétrica. Uma caix
 
 **O que caiu no quadro?** Se foi o diferencial, desligue todos os disjuntores, arme-o e volte a ligá-los um a um. O que o fizer cair outra vez é o circuito com defeito. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
 
-**Há cheiro a queimado?** Desligue o geral e não volte a ligar. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+**Há cheiro a queimado?** Desligue o geral e não volte a ligar. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 
 **A rua tem luz?** Se não tem, contacte a linha de avarias do operador da rede de distribuição pública. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)
 

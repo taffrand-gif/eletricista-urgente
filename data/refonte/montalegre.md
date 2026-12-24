@@ -35,7 +35,7 @@ Os invernos são frios e muito chuvosos: há cerca de 57 dias por ano abaixo de 
 
 - Diferencial em baixo: arme-o com os disjuntores desligados e ligue-os um a um. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
 - Disjuntor que cai sempre: desligue os aparelhos do circuito. → [Disjuntor que desarma](/blog/disjuntor-desarma)
-- Cheiro a queimado: desligue o geral. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+- Cheiro a queimado: desligue o geral. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 - Tomada com faísca: não a use. → [Tomada com faísca](/blog/tomada-faisca-perigo)
 - Casa às escuras: veja se a rua tem luz. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)
 

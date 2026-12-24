@@ -30,7 +30,7 @@ Num concelho de vinha, a eletricidade não está só nas casas. Adegas, armazén
 - **Sem luz** num edifício inteiro, com a rua iluminada. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)
 - **Diferencial** que dispara assim que liga uma máquina. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
 - **Disjuntor** que cai sempre no mesmo circuito. → [Disjuntor que desarma](/blog/disjuntor-desarma)
-- **Cheiro a queimado**, fumo, plástico derretido. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+- **Cheiro a queimado**, fumo, plástico derretido. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 - **Tomada que faísca** ou aquece. → [Tomada com faísca](/blog/tomada-faisca-perigo)
 
 Se a falha apagar também os vizinhos, é da rede de distribuição pública: contacte a linha de avarias do operador da rede.

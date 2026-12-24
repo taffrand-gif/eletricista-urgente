@@ -1466,6 +1466,8 @@
     }
   ],
   "redirects": [
+    {"source": "/blog/curto-circuito", "destination": "/blog/curto-circuito-causas", "statusCode": 301},
+    {"source": "/blog/curto-circuito.html", "destination": "/blog/curto-circuito-causas", "statusCode": 301},
     {"source": "/blog/alarme-incendio-obrigatorio", "statusCode": 410, "destination": "/"},
     {"source": "/blog/alarme-incendio-obrigatorio.html", "statusCode": 410, "destination": "/"},
     {

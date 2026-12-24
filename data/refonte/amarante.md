@@ -32,7 +32,7 @@ Um concelho tão grande tem de tudo: apartamentos na cidade, casas de pedra nas 
 | Casa às escuras | Ver se a rua tem luz. → [Sem luz em casa toda](/blog/sem-luz-casa-toda) |
 | Diferencial em baixo | Ligar os circuitos um a um. → [Diferencial não rearma](/blog/diferencial-nao-rearma) |
 | Disjuntor que salta | Desligar os aparelhos do circuito. → [Disjuntor que desarma](/blog/disjuntor-desarma) |
-| Cheiro a queimado | Desligar o geral. → [Curto-circuito](/blog/curto-circuito) |
+| Cheiro a queimado | Desligar o geral. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas) |
 | Tomada com faísca | Não a usar mais. → [Tomada com faísca](/blog/tomada-faisca-perigo) |
 
 Quando a rua também está às escuras, a avaria é da rede de distribuição pública: contacte a linha de avarias do operador da rede.

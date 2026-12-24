@@ -31,7 +31,7 @@ Numa casa de aldeia que passa parte do ano fechada, a instalação elétrica sof
 |---|---|
 | Casa às escuras | Ver se os vizinhos têm luz. → [Sem luz em casa toda](/blog/sem-luz-casa-toda) |
 | Disjuntor que não fica ligado | Desligar os aparelhos desse circuito. → [Disjuntor que desarma](/blog/disjuntor-desarma) |
-| Fumo ou cheiro a queimado | Desligar o geral e sair de perto. → [Curto-circuito: o que fazer](/blog/curto-circuito) |
+| Fumo ou cheiro a queimado | Desligar o geral e sair de perto. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas) |
 | Faísca numa tomada | Não voltar a usá-la. → [Tomada com faísca](/blog/tomada-faisca-perigo) |
 
 ## A rede pública não é connosco

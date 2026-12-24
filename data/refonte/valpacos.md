@@ -37,7 +37,7 @@ Se a avaria fica do contador para dentro, é instalação particular e intervimo
 
 ## Sinais de perigo
 
-- **Cheiro a plástico queimado** ou fumo. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+- **Cheiro a plástico queimado** ou fumo. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 - **Tomada quente, derretida ou com faísca.** → [Tomada com faísca](/blog/tomada-faisca-perigo)
 - **Diferencial que não arma** nem com tudo desligado. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
 

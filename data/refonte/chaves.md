@@ -34,7 +34,7 @@ Se o disparo é por excesso de carga, distribuir os aparelhos pode bastar. Se ac
 ## Outras urgências
 
 - **Casa às escuras** e rua com luz. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)
-- **Cheiro a queimado ou fumo** num quadro ou numa tomada. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+- **Cheiro a queimado ou fumo** num quadro ou numa tomada. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 - **Tomada enegrecida** ou com faísca. → [Tomada com faísca](/blog/tomada-faisca-perigo)
 - **Diferencial que não volta a armar.** → [Diferencial não rearma](/blog/diferencial-nao-rearma)
 

@@ -30,7 +30,7 @@ Fruta colhida precisa de frio. Uma câmara frigorífica parada, uma bomba de reg
 - **Casa às escuras**, rua com luz. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)
 - **Diferencial** que não arma. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
 - **Disjuntor** que cai a toda a hora. → [Disjuntor que desarma](/blog/disjuntor-desarma)
-- **Fumo ou cheiro a queimado**: desligue o geral. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+- **Fumo ou cheiro a queimado**: desligue o geral. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 - **Tomada com faísca.** → [Tomada com faísca](/blog/tomada-faisca-perigo)
 
 ## Rede pública

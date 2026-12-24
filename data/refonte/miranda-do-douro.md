@@ -33,7 +33,7 @@ Em casa, no inverno, o padrão repete-se: aquecimento ligado muitas horas, ficha
 
 - **Casa às escuras**, com os vizinhos com luz. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)
 - **Diferencial** em baixo que não arma. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
-- **Fumo ou cheiro a queimado**: desligue o geral. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+- **Fumo ou cheiro a queimado**: desligue o geral. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 - **Tomada com faísca** ou quente. → [Tomada com faísca](/blog/tomada-faisca-perigo)
 
 ## Rede pública ou instalação

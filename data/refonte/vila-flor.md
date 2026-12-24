@@ -29,7 +29,7 @@ Num espaço que recebe clientes, uma falha de luz não pode esperar. Ao telefone
 
 ## Quando ligar
 
-- **Fumo ou cheiro a queimado** no quadro, numa tomada ou num aparelho: desligue o geral. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+- **Fumo ou cheiro a queimado** no quadro, numa tomada ou num aparelho: desligue o geral. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 - **Diferencial em baixo** que não arma. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
 - **Disjuntor que salta** a cada tentativa. → [Disjuntor que desarma](/blog/disjuntor-desarma)
 - **Sem luz** só na sua casa. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)

@@ -29,7 +29,7 @@ Muitas casas do concelho recebem visitantes: alojamentos, quintas, pequenos rest
 
 | Problema | Primeiro gesto |
 |---|---|
-| Fumo ou cheiro a queimado | Desligar o geral. → [Curto-circuito](/blog/curto-circuito) |
+| Fumo ou cheiro a queimado | Desligar o geral. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas) |
 | Tomada que faísca | Não voltar a usá-la. → [Tomada com faísca](/blog/tomada-faisca-perigo) |
 | Diferencial que não arma | Ligar os circuitos um a um. → [Diferencial não rearma](/blog/diferencial-nao-rearma) |
 | Disjuntor que cai sempre | Desligar os aparelhos desse circuito. → [Disjuntor que desarma](/blog/disjuntor-desarma) |

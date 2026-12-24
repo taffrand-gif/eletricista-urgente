@@ -30,7 +30,7 @@ Tarouca é cidade da sub-região do Douro, no distrito de Viseu. As nossas regra
 
 ## O que fazer enquanto espera
 
-**Cheiro a queimado.** Desligue o geral. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+**Cheiro a queimado.** Desligue o geral. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 
 **Diferencial que não arma.** Desligue os disjuntores, arme o diferencial e ligue-os um a um. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
 

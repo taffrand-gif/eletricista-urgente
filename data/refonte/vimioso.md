@@ -30,7 +30,7 @@ Sinais de que a instalação precisa de atenção:
 - **tomadas sem terra** em cozinhas e casas de banho;
 - **extensões permanentes** a alimentar aparelhos de potência.
 
-Nenhum destes sinais é, por si só, uma urgência. Mas quando há cheiro a queimado ou uma tomada quente, é. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+Nenhum destes sinais é, por si só, uma urgência. Mas quando há cheiro a queimado ou uma tomada quente, é. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 
 ## Urgências
 

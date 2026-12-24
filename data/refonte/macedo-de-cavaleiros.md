@@ -37,7 +37,7 @@ Se o disjuntor geral cai sempre que liga o aquecimento, pode ser excesso de carg
 
 - **Casa sem luz**, total ou parcial. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)
 - **Diferencial que não rearma.** → [Diferencial não rearma](/blog/diferencial-nao-rearma)
-- **Curto-circuito**, com cheiro a queimado ou fumo. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+- **Curto-circuito**, com cheiro a queimado ou fumo. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 - **Tomada com faísca** ou enegrecida. → [Tomada com faísca](/blog/tomada-faisca-perigo)
 - **Esquentador ou termoacumulador elétrico** sem funcionar.
 

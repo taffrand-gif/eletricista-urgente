@@ -30,7 +30,7 @@ Uma queijaria depende de frio constante e de equipamentos ligados o dia inteiro.
 1. **Sem luz em casa** ou na queijaria, com a rua iluminada. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)
 2. **Diferencial** que não fica armado. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
 3. **Disjuntor** que cai com um equipamento. → [Disjuntor que desarma](/blog/disjuntor-desarma)
-4. **Cheiro a queimado** ou fumo: desligue o geral. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+4. **Cheiro a queimado** ou fumo: desligue o geral. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 5. **Tomada que faísca.** → [Tomada com faísca](/blog/tomada-faisca-perigo)
 
 ## Rede ou instalação?

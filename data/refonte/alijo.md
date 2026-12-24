@@ -29,7 +29,7 @@ Numa quinta, a eletricidade alimenta mais do que a casa: armazém, adega, bomba 
 
 - **Sem luz** na casa, com a rua iluminada. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)
 - **Disjuntor que cai** quando liga um aparelho de potência. → [Disjuntor que desarma](/blog/disjuntor-desarma)
-- **Curto-circuito** com estalido ou cheiro a queimado. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+- **Curto-circuito** com estalido ou cheiro a queimado. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 - **Tomada que faísca** ou está quente ao toque. → [Tomada com faísca](/blog/tomada-faisca-perigo)
 
 ## Se a falha é na rua

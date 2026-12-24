@@ -37,7 +37,7 @@ Em casas de xisto recuperadas, quintas de enoturismo ou casas antigas de aldeia,
 
 ## Outras urgências
 
-- **Cheiro a queimado** no quadro ou numa tomada. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+- **Cheiro a queimado** no quadro ou numa tomada. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 - **Disjuntor que salta** ao ligar o forno ou o aquecimento. → [Disjuntor que desarma](/blog/disjuntor-desarma)
 - **Faísca numa tomada.** → [Tomada com faísca](/blog/tomada-faisca-perigo)
 

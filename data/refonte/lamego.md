@@ -30,7 +30,7 @@ Uma loja sem luz é uma loja fechada. Um restaurante com o quadro em baixo perde
 - **Sem luz em casa ou na loja**, com a rua iluminada. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)
 - **Diferencial em baixo** que não volta a armar. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
 - **Disjuntor** que cai sempre que liga um equipamento. → [Disjuntor que desarma](/blog/disjuntor-desarma)
-- **Cheiro a queimado** ou fumo no quadro. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+- **Cheiro a queimado** ou fumo no quadro. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 - **Tomada com faísca** ou enegrecida. → [Tomada com faísca](/blog/tomada-faisca-perigo)
 
 Se a rua inteira ficou às escuras, a avaria é da rede de distribuição pública: contacte a linha de avarias do operador da rede.

@@ -30,7 +30,7 @@ Numa aldeia histórica, as casas de pedra trazem instalações feitas em épocas
 - **Casa sem luz**, rua com luz. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)
 - **Diferencial** que não fica armado. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
 - **Disjuntor** que dispara de cada vez que liga um aparelho. → [Disjuntor que desarma](/blog/disjuntor-desarma)
-- **Fumo ou cheiro a queimado**: desligue o geral e afaste-se do quadro. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+- **Fumo ou cheiro a queimado**: desligue o geral e afaste-se do quadro. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 - **Tomada com faísca** ou marcas negras. → [Tomada com faísca](/blog/tomada-faisca-perigo)
 
 ## A rua também ficou sem luz?

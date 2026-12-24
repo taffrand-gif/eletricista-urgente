@@ -35,7 +35,7 @@ Uma regra simples: um aquecedor potente deve ter tomada própria, não uma exten
 
 - **Sem luz em casa**, com a rua iluminada. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)
 - **Diferencial** que não volta a armar. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
-- **Cheiro a queimado** ou fumo. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+- **Cheiro a queimado** ou fumo. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 - **Tomada com faísca.** → [Tomada com faísca](/blog/tomada-faisca-perigo)
 
 ## Avaria geral na zona?

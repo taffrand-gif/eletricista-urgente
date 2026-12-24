@@ -34,7 +34,7 @@ Em adegas e oficinas de artesanato, a instalação trabalha mais do que numa cas
 | Casa ou adega sem luz | Ver se a rua tem luz. → [Sem luz em casa toda](/blog/sem-luz-casa-toda) |
 | Diferencial não arma | Ligar os circuitos um a um. → [Diferencial não rearma](/blog/diferencial-nao-rearma) |
 | Disjuntor dispara com uma máquina | Desligar a máquina. → [Disjuntor que desarma](/blog/disjuntor-desarma) |
-| Cheiro a queimado | Desligar o geral. → [Curto-circuito](/blog/curto-circuito) |
+| Cheiro a queimado | Desligar o geral. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas) |
 | Faísca numa tomada | Deixar de a usar. → [Tomada com faísca](/blog/tomada-faisca-perigo) |
 
 Se a rua também ficou às escuras, a avaria é da rede de distribuição pública: contacte a linha de avarias do operador da rede.
