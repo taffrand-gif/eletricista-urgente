@@ -1466,6 +1466,8 @@
     }
   ],
   "redirects": [
+    {"source": "/blog/alarme-incendio-obrigatorio", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/alarme-incendio-obrigatorio.html", "statusCode": 410, "destination": "/"},
     {
       "source": "/eletricista-sernancelhe",
       "destination": "/concelhos/sernancelhe",
