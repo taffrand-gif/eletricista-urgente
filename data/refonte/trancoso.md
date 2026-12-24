@@ -31,7 +31,7 @@ Para si, isso não muda a fatura: a deslocação é igual em todas as 21 fregues
 
 **A casa toda está às escuras.** Veja o diferencial e o geral. → [Sem luz em casa toda](/blog/sem-luz-casa-toda) · [Diferencial não rearma](/blog/diferencial-nao-rearma)
 
-**Há cheiro a queimado ou fumo.** Desligue o geral. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+**Há cheiro a queimado ou fumo.** Desligue o geral. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 
 **Uma tomada faiscou.** Deixe de a usar. → [Tomada com faísca](/blog/tomada-faisca-perigo)
 

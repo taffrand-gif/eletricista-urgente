@@ -33,7 +33,7 @@ Antes de sairmos, fazemos algumas perguntas. As respostas ajudam a levar o mater
 1. **Casa sem luz** com a rua iluminada. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)
 2. **Diferencial que não rearma**, mesmo com os aparelhos desligados. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
 3. **Disjuntor que salta** sempre no mesmo circuito. → [Disjuntor que desarma](/blog/disjuntor-desarma)
-4. **Curto-circuito**, fumo ou cheiro a plástico queimado. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+4. **Curto-circuito**, fumo ou cheiro a plástico queimado. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 5. **Tomada com faísca**, derretida ou enegrecida. → [Tomada com faísca](/blog/tomada-faisca-perigo)
 
 ## Segurança primeiro

@@ -31,7 +31,7 @@ Se o diferencial dispara quando chove ou quando liga um aparelho concreto, anote
 
 ## Quando ligar já
 
-- **Cheiro a queimado** junto a uma tomada, interruptor ou ao quadro: desligue o disjuntor geral e ligue-nos. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+- **Cheiro a queimado** junto a uma tomada, interruptor ou ao quadro: desligue o disjuntor geral e ligue-nos. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 - **Faísca ou tomada derretida.** → [Tomada com faísca](/blog/tomada-faisca-perigo)
 - **Disjuntor que desarma** sempre que volta a ligar. → [Disjuntor que desarma](/blog/disjuntor-desarma)
 - **Casa sem luz** com a rua iluminada. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)

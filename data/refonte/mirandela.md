@@ -29,7 +29,7 @@ Nas casas junto ao rio e nas aldeias do vale, a humidade é inimiga da eletricid
 
 ## O que fazer enquanto espera
 
-**Cheira a queimado?** Desligue o disjuntor geral no quadro. Não toque em fios nem em tomadas quentes. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+**Cheira a queimado?** Desligue o disjuntor geral no quadro. Não toque em fios nem em tomadas quentes. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 
 **Ficou sem luz?** Confirme se os vizinhos também estão às escuras. Se estiverem, a falha é da rede de distribuição: contacte a linha de avarias do operador da rede. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)
 

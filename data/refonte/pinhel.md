@@ -29,7 +29,7 @@ Por isso as chamadas vêm de casas e também de explorações agrícolas: uma bo
 
 | Sinal | O que fazer já |
 |---|---|
-| Fumo, cheiro a queimado | Desligar o geral. → [Curto-circuito](/blog/curto-circuito) |
+| Fumo, cheiro a queimado | Desligar o geral. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas) |
 | Diferencial em baixo | Ligar os circuitos um a um. → [Diferencial não rearma](/blog/diferencial-nao-rearma) |
 | Disjuntor que salta | Desligar os aparelhos do circuito. → [Disjuntor que desarma](/blog/disjuntor-desarma) |
 | Tomada que faísca | Não voltar a usar. → [Tomada com faísca](/blog/tomada-faisca-perigo) |

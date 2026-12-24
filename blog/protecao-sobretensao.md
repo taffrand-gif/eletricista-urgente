@@ -413,7 +413,7 @@ Protetor de sobretensão é **investimento pequeno** (€230-640) que protege **
 ---
 
 **Artigos relacionados:**
-- [Curto-Circuito: O Que É, Causas e Como Prevenir](/blog/curto-circuito)
+- [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 - [Quadro Elétrico Dispara: 7 Causas e Soluções](/blog/quadro-eletrico-dispara)
 - [Quanto Custa um Eletricista em Trás-os-Montes?](/blog/custo-eletricista-tras-os-montes-precos)
 

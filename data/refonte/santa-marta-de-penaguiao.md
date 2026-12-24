@@ -36,7 +36,7 @@ Com estas respostas, sabemos que material levar. Às vezes resolve-se sem desloc
 1. **Casa sem luz**, com a rua iluminada. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)
 2. **Diferencial** que não fica armado. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
 3. **Disjuntor** que cai sempre. → [Disjuntor que desarma](/blog/disjuntor-desarma)
-4. **Curto-circuito**, fumo, cheiro a plástico. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+4. **Curto-circuito**, fumo, cheiro a plástico. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 5. **Tomada com faísca** ou derretida. → [Tomada com faísca](/blog/tomada-faisca-perigo)
 
 Rua inteira às escuras? A falha é da rede de distribuição pública: contacte a linha de avarias do operador da rede.

@@ -27,7 +27,7 @@ Dentro de muralhas, as casas são antigas e as instalações elétricas foram ac
 
 ## Primeiros gestos
 
-**Fumo ou cheiro a queimado.** Desligue o geral, afaste-se do quadro. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+**Fumo ou cheiro a queimado.** Desligue o geral, afaste-se do quadro. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 
 **Diferencial em baixo.** Arme-o com os disjuntores desligados e ligue-os um a um. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
 

@@ -403,6 +403,18 @@ TOTAL: 2.600W → SOBRECARGA 13%!
 - Testar disjuntores
 - Custo: €80-150/ano
 
+## O Que Protege Cada Proteção
+
+A instalação elétrica doméstica tem três níveis de proteção, cada um com uma função diferente:
+
+- **Disjuntores**: protegem os cabos contra sobrecarga e curto-circuito. Desligam o circuito quando a corrente é demasiado alta (10 A para iluminação, 16 A para tomadas, 32–40 A para placa ou forno). Têm de existir em todos os circuitos.
+- **Disjuntor diferencial (30 mA)**: protege as pessoas contra choque elétrico. Deteta a fuga de corrente para a terra e desliga em milésimos de segundo. Obrigatório nas instalações desde 2006.
+- **Protetor de sobretensão**: protege aparelhos e quadro contra picos de tensão (raios, rede). Recomendado em todas as casas, sobretudo rurais e isoladas.
+
+Um curto-circuito que não é travado a tempo pode provocar incêndio, danos nos aparelhos, danos nos cabos e choque elétrico. Estas três proteções são o que os evita.
+
+Qualquer intervenção é precedida de orçamento por escrito.
+
 ## O Que Fazer em Emergência
 
 ### Se Disjuntor Desarma:

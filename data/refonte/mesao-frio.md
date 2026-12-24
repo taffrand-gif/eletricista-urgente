@@ -30,7 +30,7 @@ Em encosta, muitas casas têm anexos, adegas e iluminação exterior espalhados 
 - **Diferencial** que dispara com chuva. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
 - **Casa sem luz**, rua com luz. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)
 - **Disjuntor** que cai num circuito. → [Disjuntor que desarma](/blog/disjuntor-desarma)
-- **Fumo, cheiro a queimado**: desligue o geral. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+- **Fumo, cheiro a queimado**: desligue o geral. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 - **Tomada que faísca.** → [Tomada com faísca](/blog/tomada-faisca-perigo)
 
 ## Falha na rede

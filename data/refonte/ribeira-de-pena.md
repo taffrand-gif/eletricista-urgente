@@ -30,7 +30,7 @@ Vales verdes significam humidade. Em casas de encosta, com anexos e iluminação
 - **Diferencial** que dispara com chuva ou humidade. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
 - **Sem luz em casa**, rua iluminada. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)
 - **Disjuntor** que cai sempre. → [Disjuntor que desarma](/blog/disjuntor-desarma)
-- **Fumo ou cheiro a queimado**: desligue o geral. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+- **Fumo ou cheiro a queimado**: desligue o geral. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 - **Tomada com faísca.** → [Tomada com faísca](/blog/tomada-faisca-perigo)
 
 Se os vizinhos também ficaram sem luz, a avaria é da rede de distribuição pública: contacte a linha de avarias do operador da rede.

@@ -32,7 +32,7 @@ Uma hora começada conta como hora inteira. O material entra no orçamento escri
 - **Sem luz em casa**, com os vizinhos iluminados. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)
 - **Diferencial** que dispara e não arma. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
 - **Disjuntor** que cai ao ligar um aparelho. → [Disjuntor que desarma](/blog/disjuntor-desarma)
-- **Cheiro a queimado** ou fumo. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+- **Cheiro a queimado** ou fumo. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 - **Tomada** quente, negra ou com faísca. → [Tomada com faísca](/blog/tomada-faisca-perigo)
 
 ## Rede pública ou instalação

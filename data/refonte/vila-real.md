@@ -27,7 +27,7 @@ Num apartamento da cidade ou numa casa de serra com portão, iluminação de qui
 
 ## Por ordem de gravidade
 
-**Fumo, cheiro a queimado ou tomada quente.** Desligue o disjuntor geral e afaste-se do quadro. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+**Fumo, cheiro a queimado ou tomada quente.** Desligue o disjuntor geral e afaste-se do quadro. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 
 **Faísca ao ligar uma ficha.** Deixe de usar essa tomada. → [Tomada com faísca](/blog/tomada-faisca-perigo)
 

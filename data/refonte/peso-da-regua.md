@@ -34,7 +34,7 @@ Muitos clientes da Régua recebem visitantes. Num alojamento ou numa quinta de e
 | Edifício inteiro sem luz | [Sem luz em casa toda](/blog/sem-luz-casa-toda) |
 | Diferencial que não arma | [Diferencial não rearma](/blog/diferencial-nao-rearma) |
 | Disjuntor que dispara | [Disjuntor que desarma](/blog/disjuntor-desarma) |
-| Fumo, cheiro a queimado | [Curto-circuito: o que fazer](/blog/curto-circuito) |
+| Fumo, cheiro a queimado | [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas) |
 | Tomada que faísca | [Tomada com faísca](/blog/tomada-faisca-perigo) |
 
 Se a rua também ficou sem luz, a avaria é da rede de distribuição pública: contacte a linha de avarias do operador da rede.

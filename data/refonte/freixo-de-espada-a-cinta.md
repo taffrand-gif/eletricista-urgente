@@ -27,7 +27,7 @@ Numa casa de granito com séculos, a instalação elétrica raramente é toda da
 
 ## Ao primeiro sinal
 
-**Cheiro a queimado ou fumo.** Desligue o geral no quadro. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+**Cheiro a queimado ou fumo.** Desligue o geral no quadro. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 
 **Diferencial em baixo.** Desligue os disjuntores, arme o diferencial e volte a ligá-los um a um. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
 

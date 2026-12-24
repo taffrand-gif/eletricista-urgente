@@ -32,7 +32,7 @@ Depois de uma trovoada ou de um temporal, vale a pena distinguir duas situaçõe
 
 | Situação | O que fazer já |
 |---|---|
-| Cheiro a queimado | Desligar o disjuntor geral. → [Curto-circuito](/blog/curto-circuito) |
+| Cheiro a queimado | Desligar o disjuntor geral. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas) |
 | Tomada com faísca | Não voltar a usá-la. → [Tomada com faísca](/blog/tomada-faisca-perigo) |
 | Disjuntor que cai | Desligar os aparelhos do circuito. → [Disjuntor que desarma](/blog/disjuntor-desarma) |
 | Casa sem luz | Ver se a rua tem luz. → [Sem luz em casa toda](/blog/sem-luz-casa-toda) |

@@ -29,7 +29,7 @@ O rio Tinhela, afluente do Tua, banha o concelho de Murça. São 7 freguesias, e
 2. **Desligue os aparelhos** do circuito afetado e tente rearmar uma vez.
 3. **Voltou a cair?** Não insista: o disparo repetido protege-o de um defeito real. → [Disjuntor que desarma](/blog/disjuntor-desarma)
 4. **Sem nada em baixo e sem luz?** Confirme se os vizinhos têm luz. → [Sem luz em casa toda](/blog/sem-luz-casa-toda)
-5. **Cheiro a queimado, fumo ou estalidos?** Desligue o geral e ligue-nos de imediato. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+5. **Cheiro a queimado, fumo ou estalidos?** Desligue o geral e ligue-nos de imediato. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 
 ## Outras chamadas
 

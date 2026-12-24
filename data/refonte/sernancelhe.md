@@ -27,7 +27,7 @@ Câmaras de frio para fruta, fumeiros, pequenas queijarias: em muitas casas do c
 
 ## Como reagir
 
-1. **Cheiro a queimado ou fumo**: desligue o geral e não volte a ligar. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+1. **Cheiro a queimado ou fumo**: desligue o geral e não volte a ligar. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 2. **Diferencial em baixo**: desligue tudo, arme-o e ligue os circuitos um a um. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
 3. **Disjuntor que cai sempre**: desligue os aparelhos desse circuito. → [Disjuntor que desarma](/blog/disjuntor-desarma)
 4. **Tomada que faísca**: não a use mais. → [Tomada com faísca](/blog/tomada-faisca-perigo)

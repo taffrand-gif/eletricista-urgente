@@ -34,7 +34,7 @@ Uma barragem produz eletricidade para a rede, mas a instalação da sua casa con
 
 1. **Disjuntor que salta** quando liga o aquecimento ou o forno. → [Disjuntor que desarma](/blog/disjuntor-desarma)
 2. **Diferencial em baixo** que não volta a armar. → [Diferencial não rearma](/blog/diferencial-nao-rearma)
-3. **Curto-circuito**, com estalido, fumo ou cheiro a queimado. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+3. **Curto-circuito**, com estalido, fumo ou cheiro a queimado. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 4. **Tomada derretida** ou que faísca. → [Tomada com faísca](/blog/tomada-faisca-perigo)
 5. **Termoacumulador elétrico** sem aquecer.
 

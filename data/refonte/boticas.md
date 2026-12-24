@@ -31,7 +31,7 @@ Numa exploração, a eletricidade não é conforto: é a bomba que dá água aos
 
 **Um disjuntor cai sempre que a bomba arranca.** Não insista: o motor ou o cabo podem estar com defeito. → [Disjuntor que desarma](/blog/disjuntor-desarma)
 
-**Cheiro a queimado.** Desligue o geral. → [Curto-circuito: o que fazer](/blog/curto-circuito)
+**Cheiro a queimado.** Desligue o geral. → [Curto-Circuito: 10 Causas e Como Prevenir (Guia 2026)](/blog/curto-circuito-causas)
 
 **Tomada com faísca.** Não volte a usar. → [Tomada com faísca](/blog/tomada-faisca-perigo)
 
