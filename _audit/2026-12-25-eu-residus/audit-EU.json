@@ -1,0 +1,142 @@
+[
+ {
+  "url": "https://eletricista-urgente.pt/",
+  "status": 200,
+  "title_len": 59,
+  "title_brand": false,
+  "desc_len": 153,
+  "noindex": false,
+  "h1": 1,
+  "ld": [
+   "Electrician",
+   "FAQPage",
+   "LocalBusiness",
+   "Organization",
+   "Person",
+   "ProfessionalService"
+  ],
+  "faq_jsonld": true,
+  "faq_html": true,
+  "breadcrumb": false,
+  "biz": true
+ },
+ {
+  "url": "https://eletricista-urgente.pt/concelhos/tabuaco",
+  "status": 200,
+  "title_len": 34,
+  "title_brand": false,
+  "desc_len": 140,
+  "noindex": false,
+  "h1": 1,
+  "ld": [
+   "LocalBusiness",
+   "Organization",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "faq_jsonld": false,
+  "faq_html": false,
+  "breadcrumb": false,
+  "biz": true
+ },
+ {
+  "url": "https://eletricista-urgente.pt/concelhos/vila-pouca-de-aguiar",
+  "status": 200,
+  "title_len": 47,
+  "title_brand": false,
+  "desc_len": 144,
+  "noindex": false,
+  "h1": 1,
+  "ld": [
+   "LocalBusiness",
+   "Organization",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "faq_jsonld": false,
+  "faq_html": false,
+  "breadcrumb": false,
+  "biz": true
+ },
+ {
+  "url": "https://eletricista-urgente.pt/eletricista-iluminacao-led-freixo-de-espada-a-cinta",
+  "status": 200,
+  "title_len": 55,
+  "title_brand": false,
+  "desc_len": 142,
+  "noindex": false,
+  "h1": 1,
+  "ld": [
+   "BreadcrumbList",
+   "Electrician",
+   "FAQPage",
+   "LocalBusiness",
+   "Organization",
+   "Person",
+   "Service",
+   "WebSite"
+  ],
+  "faq_jsonld": true,
+  "faq_html": true,
+  "breadcrumb": true,
+  "biz": true
+ },
+ {
+  "url": "https://eletricista-urgente.pt/blog/curto-circuito-banho",
+  "status": 200,
+  "title_len": 60,
+  "title_brand": false,
+  "desc_len": 158,
+  "noindex": false,
+  "h1": 1,
+  "ld": [
+   "Article",
+   "FAQPage"
+  ],
+  "faq_jsonld": true,
+  "faq_html": false,
+  "breadcrumb": false,
+  "biz": false
+ },
+ {
+  "url": "https://eletricista-urgente.pt/blog/curto-circuito-causas",
+  "status": 200,
+  "title_len": 39,
+  "title_brand": false,
+  "desc_len": 135,
+  "noindex": false,
+  "h1": 1,
+  "ld": [
+   "BlogPosting",
+   "EmergencyService",
+   "FAQPage",
+   "HowTo",
+   "Service"
+  ],
+  "faq_jsonld": true,
+  "faq_html": false,
+  "breadcrumb": false,
+  "biz": false
+ },
+ {
+  "url": "https://eletricista-urgente.pt/blog/disjuntor-desarma",
+  "status": 200,
+  "title_len": 57,
+  "title_brand": false,
+  "desc_len": 153,
+  "noindex": false,
+  "h1": 1,
+  "ld": [
+   "BlogPosting",
+   "EmergencyService",
+   "FAQPage",
+   "Service"
+  ],
+  "faq_jsonld": true,
+  "faq_html": false,
+  "breadcrumb": false,
+  "biz": false
+ }
+]
