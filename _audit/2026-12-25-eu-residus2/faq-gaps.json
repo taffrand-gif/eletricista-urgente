@@ -1,0 +1,102 @@
+[
+ {
+  "url": "https://eletricista-urgente.pt/concelhos/celorico-da-beira",
+  "status": 200,
+  "title_len": 44,
+  "title_brand": false,
+  "desc_len": 157,
+  "noindex": false,
+  "h1": 1,
+  "ld": [
+   "LocalBusiness",
+   "Organization",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "faq_jsonld": false,
+  "faq_html": false,
+  "breadcrumb": false,
+  "biz": true
+ },
+ {
+  "url": "https://eletricista-urgente.pt/concelhos/chaves",
+  "status": 200,
+  "title_len": 49,
+  "title_brand": true,
+  "desc_len": 143,
+  "noindex": false,
+  "h1": 1,
+  "ld": [
+   "LocalBusiness",
+   "Organization",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "faq_jsonld": false,
+  "faq_html": false,
+  "breadcrumb": false,
+  "biz": true
+ },
+ {
+  "url": "https://eletricista-urgente.pt/concelhos/tabuaco",
+  "status": 200,
+  "title_len": 50,
+  "title_brand": true,
+  "desc_len": 140,
+  "noindex": false,
+  "h1": 1,
+  "ld": [
+   "LocalBusiness",
+   "Organization",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "faq_jsonld": false,
+  "faq_html": false,
+  "breadcrumb": false,
+  "biz": true
+ },
+ {
+  "url": "https://eletricista-urgente.pt/concelhos/valpacos",
+  "status": 200,
+  "title_len": 51,
+  "title_brand": true,
+  "desc_len": 150,
+  "noindex": false,
+  "h1": 1,
+  "ld": [
+   "LocalBusiness",
+   "Organization",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "faq_jsonld": false,
+  "faq_html": false,
+  "breadcrumb": false,
+  "biz": true
+ },
+ {
+  "url": "https://eletricista-urgente.pt/concelhos/vila-pouca-de-aguiar",
+  "status": 200,
+  "title_len": 63,
+  "title_brand": true,
+  "desc_len": 144,
+  "noindex": false,
+  "h1": 1,
+  "ld": [
+   "LocalBusiness",
+   "Organization",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "faq_jsonld": false,
+  "faq_html": false,
+  "breadcrumb": false,
+  "biz": true
+ }
+]

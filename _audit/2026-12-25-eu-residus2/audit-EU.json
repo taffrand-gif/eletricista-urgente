@@ -1,0 +1,62 @@
+[
+ {
+  "url": "https://eletricista-urgente.pt/concelhos/celorico-da-beira",
+  "status": 200,
+  "title_len": 44,
+  "title_brand": false,
+  "desc_len": 157,
+  "noindex": false,
+  "h1": 1,
+  "ld": [
+   "LocalBusiness",
+   "Organization",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "faq_jsonld": false,
+  "faq_html": false,
+  "breadcrumb": false,
+  "biz": true
+ },
+ {
+  "url": "https://eletricista-urgente.pt/eletricista-avaria-eletrica-trevoes",
+  "status": 200,
+  "title_len": 53,
+  "title_brand": false,
+  "desc_len": 113,
+  "noindex": false,
+  "h1": 1,
+  "ld": [
+   "BreadcrumbList",
+   "FAQPage",
+   "LocalBusiness",
+   "Organization",
+   "Person",
+   "Service"
+  ],
+  "faq_jsonld": true,
+  "faq_html": false,
+  "breadcrumb": true,
+  "biz": true
+ },
+ {
+  "url": "https://eletricista-urgente.pt/blog/cabo-eletrico-tipos",
+  "status": 200,
+  "title_len": 60,
+  "title_brand": false,
+  "desc_len": 149,
+  "noindex": false,
+  "h1": 1,
+  "ld": [
+   "BlogPosting",
+   "EmergencyService",
+   "FAQPage",
+   "Service"
+  ],
+  "faq_jsonld": true,
+  "faq_html": false,
+  "breadcrumb": false,
+  "biz": false
+ }
+]
