@@ -1,0 +1,491 @@
+{
+  "base": "f479462d19694ce37bc509c5efc5708a332403f7",
+  "population": 37,
+  "questions": 148,
+  "min_mots": 40,
+  "max_mots": 65,
+  "residual": 0,
+  "pages": [
+    {
+      "url": "https://eletricista-urgente.pt/concelhos",
+      "questions": 4,
+      "words": [
+        52,
+        53,
+        56,
+        52
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/alfandega-da-fe",
+      "questions": 4,
+      "words": [
+        45,
+        46,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/alijo",
+      "questions": 4,
+      "words": [
+        45,
+        46,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/almeida",
+      "questions": 4,
+      "words": [
+        51,
+        45,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/amarante",
+      "questions": 4,
+      "words": [
+        58,
+        45,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/armamar",
+      "questions": 4,
+      "words": [
+        54,
+        45,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/boticas",
+      "questions": 4,
+      "words": [
+        50,
+        45,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/braganca",
+      "questions": 4,
+      "words": [
+        46,
+        59,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/carrazeda-de-ansiaes",
+      "questions": 4,
+      "words": [
+        60,
+        45,
+        48,
+        42
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/figueira-de-castelo-rodrigo",
+      "questions": 4,
+      "words": [
+        56,
+        45,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/freixo-de-espada-a-cinta",
+      "questions": 4,
+      "words": [
+        53,
+        45,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/lamego",
+      "questions": 4,
+      "words": [
+        47,
+        45,
+        48,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/macedo-de-cavaleiros",
+      "questions": 4,
+      "words": [
+        48,
+        65,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/meda",
+      "questions": 4,
+      "words": [
+        50,
+        45,
+        48,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/mesao-frio",
+      "questions": 4,
+      "words": [
+        59,
+        45,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/miranda-do-douro",
+      "questions": 4,
+      "words": [
+        48,
+        45,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/mirandela",
+      "questions": 4,
+      "words": [
+        48,
+        56,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/mogadouro",
+      "questions": 4,
+      "words": [
+        48,
+        51,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/montalegre",
+      "questions": 4,
+      "words": [
+        50,
+        45,
+        60,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/murca",
+      "questions": 4,
+      "words": [
+        45,
+        48,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/penedono",
+      "questions": 4,
+      "words": [
+        51,
+        45,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/peso-da-regua",
+      "questions": 4,
+      "words": [
+        48,
+        45,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/pinhel",
+      "questions": 4,
+      "words": [
+        56,
+        45,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/ribeira-de-pena",
+      "questions": 4,
+      "words": [
+        45,
+        50,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/sabrosa",
+      "questions": 4,
+      "words": [
+        47,
+        46,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/santa-marta-de-penaguiao",
+      "questions": 4,
+      "words": [
+        45,
+        45,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/sao-joao-da-pesqueira",
+      "questions": 4,
+      "words": [
+        52,
+        45,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/sernancelhe",
+      "questions": 4,
+      "words": [
+        53,
+        45,
+        48,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/tarouca",
+      "questions": 4,
+      "words": [
+        45,
+        50,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/torre-de-moncorvo",
+      "questions": 4,
+      "words": [
+        47,
+        56,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/trancoso",
+      "questions": 4,
+      "words": [
+        48,
+        52,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/vila-flor",
+      "questions": 4,
+      "words": [
+        50,
+        45,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/vila-nova-de-foz-coa",
+      "questions": 4,
+      "words": [
+        52,
+        45,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/vila-real",
+      "questions": 4,
+      "words": [
+        49,
+        40,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/vimioso",
+      "questions": 4,
+      "words": [
+        51,
+        45,
+        42,
+        65
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/concelhos/vinhais",
+      "questions": 4,
+      "words": [
+        48,
+        47,
+        48,
+        42
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    },
+    {
+      "url": "https://eletricista-urgente.pt/blog",
+      "questions": 4,
+      "words": [
+        51,
+        48,
+        49,
+        49
+      ],
+      "invariant_hors_faq": "IDENTIQUE_HEAD_OCTET",
+      "jsonld": "VALID",
+      "qr": "IDENTIQUES"
+    }
+  ]
+}

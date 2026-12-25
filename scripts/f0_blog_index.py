@@ -50,6 +50,13 @@ def sub1(pattern, repl, s):
 
 def main():
     tpl = open(TEMPLATE, encoding="utf-8").read()
+    old = open(OUT, encoding="utf-8").read() if os.path.exists(OUT) else ""
+    faq_scripts = re.findall(r'<!-- faqpage:jsonld -->\s*<script type="application/ld\+json"[^>]*>.*?</script>', old, re.S)
+    if len(faq_scripts) > 1:
+        raise ValueError("blog : FAQPage JSON-LD dupliqué")
+    faq_sections = re.findall(r'<!-- faqpage:start -->.*?<!-- faqpage:end -->', old, re.S)
+    if len(faq_sections) > 1:
+        raise ValueError("blog : FAQ visible dupliquée")
     domain = re.search(r'<link rel="canonical" href="(https://[^/"]+)/', tpl).group(1)
     brand = text(re.search(r"<title>(.*?)</title>", tpl, re.S).group(1)).rsplit(" | ", 1)[1]
     vj = json.load(open(os.path.join(ROOT, "vercel.json"), encoding="utf-8"))
@@ -64,9 +71,13 @@ def main():
     page_title = f"{LABEL} | {brand}"
     canon = f"{domain}/blog"
     s = tpl
+    s = re.sub(r'<!-- faqpage:jsonld -->\s*<script type="application/ld\+json"[^>]*>.*?</script>\n?', "", s, flags=re.S)
+    old_descriptions = re.findall(r'\n\s*<meta\s+(?:name|property)="(?:description|og:description|twitter:description)"[^>]*>', old)
     s = sub1(r"<title>.*?</title>", f"<title>{html.escape(page_title)}</title>", s)
     s = re.sub(r'\s*<meta (?:name|property)="(?:description|og:description|twitter:description)"[^>]*>', "", s)
     s = sub1(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{canon}">', s)
+    if old_descriptions:
+        s = re.sub(r'<link rel="canonical" href="[^"]*">', lambda m: m.group(0) + "".join(old_descriptions), s, count=1)
     s = re.sub(r'(<meta property="og:url" content=")[^"]*(">)', lambda m: m.group(1) + canon + m.group(2), s)
     s = re.sub(r'(<meta (?:property|name)="(?:og:title|twitter:title)" content=")[^"]*(">)',
                lambda m: m.group(1) + html.escape(page_title) + m.group(2), s)
@@ -76,15 +87,19 @@ def main():
             {"@type": "ListItem", "position": i, "name": t, "url": domain + u} for i, (t, u) in enumerate(arts, 1)]}}]}
     s = sub1(r'<script type="application/ld\+json"[^>]*>.*?</script>',
              '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>", s)
+    if faq_scripts:
+        s = s.replace("</head>", faq_scripts[0] + "\n</head>", 1)
     s, n = re.subn(r'(<nav role="navigation"[^>]*><a href="/"[^>]*>Início</a> » )[^<]*(</nav>)',
                    lambda m: m.group(1) + LABEL + m.group(2), s, count=1)
     assert n == 1, "gabarit : fil d'Ariane absent"
     cta = re.search(r'<p class="cta-row">.*?</p>', tpl, re.S).group(0)
     lis = "".join(f'<li><a href="{html.escape(u)}">{html.escape(t)}</a></li>' for t, u in arts)
-    main_html = f"<main>\n<h1>{LABEL}</h1>\n{cta}\n<ul>{lis}</ul>\n</main>"
+    faq_section = "\n<h2>Perguntas frequentes</h2>\n" + faq_sections[0] + "\n" if faq_sections else ""
+    closing = faq_section or "\n"
+    main_html = f"<main>\n<h1>{LABEL}</h1>\n{cta}\n<ul>{lis}</ul>{closing}</main>"
     s = sub1(r"<main>.*?</main>", main_html, s)
 
-    old = open(OUT, encoding="utf-8").read() if os.path.exists(OUT) else None
+    old = old if os.path.exists(OUT) else None
     print(f"articles={len(arts)} index={'identique' if old == s else 'a_ecrire'}")
     if "--check" in sys.argv:
         sys.exit(0 if old == s else 1)
