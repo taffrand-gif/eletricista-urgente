@@ -1,0 +1,254 @@
+{
+  "repo": "taffrand-gif/eletricista-urgente",
+  "base": "ec44e5179a91b8d0706ba5a3b31708c9dbb2df86",
+  "branch": "lot/eu-titles-brand-20261225",
+  "audit_source": "/Users/admin/norte-concurrents-2026-12-25/audit_4sites_20261225.json",
+  "audit_sha256": "7c5dc27a51bde35cf892915532a0456564c9e416c670bd9ba65c09d91b7b0a6a",
+  "population_html_tracked": 2099,
+  "audit": 137,
+  "changed_html": 96,
+  "changed_expected": [
+    "blog/cabo-eletrico-danificado-arranjar.html",
+    "blog/candeeiro-caiu-curto.html",
+    "blog/diferencial-nao-rearma.html",
+    "blog/disjuntor-desarma-causas.html",
+    "blog/disjuntor-dispara-noite-causas-solucoes.html",
+    "blog/disjuntor-nao-rearma.html",
+    "blog/eletricista-urgente-braganca-24h-premium.html",
+    "blog/eletricista-vs-bricolagem-quando-chamar.html",
+    "blog/extensao-eletrica-segura.html",
+    "blog/fusivel-queima-causas.html",
+    "blog/instalar-campainha.html",
+    "blog/instalar-detetor-fumo.html",
+    "blog/instalar-tomada-exterior.html",
+    "blog/instalar-tomada-extra.html",
+    "blog/instalar-ventilador-teto.html",
+    "blog/instalar-ventoinha-teto.html",
+    "blog/interruptor-nao-funciona-arranjar.html",
+    "blog/interruptor-nao-funciona.html",
+    "blog/lampada-pisca-resolver.html",
+    "blog/lampada-pisca.html",
+    "blog/ligar-placa-inducao.html",
+    "blog/luz-pisca-causas-resolver.html",
+    "blog/protecao-sobretensao.html",
+    "blog/quadro-eletrico-antigo-modernizar.html",
+    "blog/sem-luz-casa-toda.html",
+    "blog/tomada-faisca-perigo.html",
+    "blog/tomada-nao-funciona.html",
+    "blog/urgencia-eletrica-o-que-fazer-antes.html",
+    "concelhos/alfandega-da-fe.html",
+    "concelhos/almeida.html",
+    "concelhos/amarante.html",
+    "concelhos/armamar.html",
+    "concelhos/boticas.html",
+    "concelhos/carrazeda-de-ansiaes.html",
+    "concelhos/figueira-de-castelo-rodrigo.html",
+    "concelhos/freixo-de-espada-a-cinta.html",
+    "concelhos/lamego.html",
+    "concelhos/macedo-de-cavaleiros.html",
+    "concelhos/meda.html",
+    "concelhos/mesao-frio.html",
+    "concelhos/miranda-do-douro.html",
+    "concelhos/montalegre.html",
+    "concelhos/penedono.html",
+    "concelhos/peso-da-regua.html",
+    "concelhos/pinhel.html",
+    "concelhos/ribeira-de-pena.html",
+    "concelhos/santa-marta-de-penaguiao.html",
+    "concelhos/sao-joao-da-pesqueira.html",
+    "concelhos/sernancelhe.html",
+    "concelhos/tarouca.html",
+    "concelhos/torre-de-moncorvo.html",
+    "concelhos/trancoso.html",
+    "concelhos/vila-nova-de-foz-coa.html",
+    "eletricista-avaria-eletrica-carrazedo-de-montenegro.html",
+    "eletricista-avaria-eletrica-figueira-de-castelo-rodrigo.html",
+    "eletricista-avaria-eletrica-macedo-de-cavaleiros.html",
+    "eletricista-avaria-eletrica-santa-marinha-do-zezere.html",
+    "eletricista-avaria-eletrica-sao-joao-da-pesqueira.html",
+    "eletricista-avaria-eletrica-sao-martinho-de-anta.html",
+    "eletricista-fuga-corrente-alijo.html",
+    "eletricista-fuga-corrente-pedras-salgadas.html",
+    "eletricista-fuga-corrente-santa-marta-de-penaguiao.html",
+    "eletricista-fuga-corrente-trevoes.html",
+    "eletricista-iluminacao-exterior-carrazeda-de-ansiaes.html",
+    "eletricista-iluminacao-exterior-freixo-de-espada-a-cinta.html",
+    "eletricista-iluminacao-exterior-santa-marta-de-penaguiao.html",
+    "eletricista-iluminacao-exterior-torre-de-moncorvo.html",
+    "eletricista-iluminacao-exterior-vila-nova-de-foz-coa.html",
+    "eletricista-iluminacao-exterior-vila-pouca-de-aguiar.html",
+    "eletricista-iluminacao-led-izeda.html",
+    "eletricista-iluminacao-led-macedo-de-cavaleiros.html",
+    "eletricista-iluminacao-led-santa-marinha-do-zezere.html",
+    "eletricista-iluminacao-led-sao-joao-da-pesqueira.html",
+    "eletricista-quadro-eletrico-carrazeda-de-ansiaes.html",
+    "eletricista-quadro-eletrico-figueira-de-castelo-rodrigo.html",
+    "eletricista-quadro-eletrico-freixo-de-espada-a-cinta.html",
+    "eletricista-quadro-eletrico-macedo-de-cavaleiros.html",
+    "eletricista-quadro-eletrico-mondim-de-basto.html",
+    "eletricista-urgente-cerva.html",
+    "eletricista-urgente-ervedosa-do-douro.html",
+    "eletricista-urgente-freixo-de-numao.html",
+    "eletricista-urgente-lalim.html",
+    "eletricista-urgente-moucos.html",
+    "eletricista-urgente-sanfins-do-douro.html",
+    "eletricista-urgente-santa-marinha-do-zezere.html",
+    "eletricista-urgente-sao-joao-de-tarouca.html",
+    "eletricista-urgente-vidago.html",
+    "indice-a-z.html",
+    "perguntas-frequentes.html",
+    "politica-privacidade.html",
+    "preco-eletricista-urgente-braganca-2026.html",
+    "preco-eletricista-urgente-chaves-2026.html",
+    "preco-eletricista-urgente-mirandela-2026.html",
+    "precos.html",
+    "quadro-disjuntor-dispara.html",
+    "sobre.html"
+  ],
+  "avant_audit": {
+    "pages": 137,
+    "titre_sans_marque": 84,
+    "titre_principal_gt65": 0,
+    "description_principale_hors_80_160": 2,
+    "autres_descriptions_hors_80_160": 15,
+    "titre_autre_invalide": 160
+  },
+  "apres_audit": {
+    "pages": 137,
+    "titre_sans_marque": 0,
+    "titre_principal_gt65": 0,
+    "description_principale_hors_80_160": 0,
+    "autres_descriptions_hors_80_160": 0,
+    "titre_autre_invalide": 0
+  },
+  "audit_rapport_prod_desc_hors_80_160": 3,
+  "audit_rapport_faux_absent_lampada_pisca": true,
+  "primary_sitemap": {
+    "pages": 152,
+    "avant": {
+      "pages": 152,
+      "titre_sans_marque": 94,
+      "titre_principal_gt65": 0,
+      "description_principale_hors_80_160": 2,
+      "autres_descriptions_hors_80_160": 16,
+      "titre_autre_invalide": 176
+    },
+    "apres": {
+      "pages": 152,
+      "titre_sans_marque": 10,
+      "titre_principal_gt65": 0,
+      "description_principale_hors_80_160": 0,
+      "autres_descriptions_hors_80_160": 1,
+      "titre_autre_invalide": 16
+    }
+  },
+  "sitemap_extra": {
+    "pages": 156,
+    "apres": {
+      "pages": 156,
+      "titre_sans_marque": 30,
+      "titre_principal_gt65": 0,
+      "description_principale_hors_80_160": 17,
+      "autres_descriptions_hors_80_160": 40,
+      "titre_autre_invalide": 69
+    }
+  },
+  "indexable_root_avant": {
+    "pages": 149,
+    "titre_sans_marque": 55,
+    "titre_principal_gt65": 0,
+    "description_principale_hors_80_160": 5,
+    "autres_descriptions_hors_80_160": 28,
+    "titre_autre_invalide": 140
+  },
+  "indexable_root_apres": {
+    "pages": 149,
+    "titre_sans_marque": 21,
+    "titre_principal_gt65": 0,
+    "description_principale_hors_80_160": 3,
+    "autres_descriptions_hors_80_160": 15,
+    "titre_autre_invalide": 59
+  },
+  "indexable_site_avant": {
+    "pages": 271,
+    "titre_sans_marque": 121,
+    "titre_principal_gt65": 0,
+    "description_principale_hors_80_160": 20,
+    "autres_descriptions_hors_80_160": 58,
+    "titre_autre_invalide": 243
+  },
+  "indexable_site_apres": {
+    "pages": 271,
+    "titre_sans_marque": 37,
+    "titre_principal_gt65": 0,
+    "description_principale_hors_80_160": 18,
+    "autres_descriptions_hors_80_160": 43,
+    "titre_autre_invalide": 83
+  },
+  "hors_audit_octets_identiques": 2003,
+  "noindex_apres": 1828,
+  "invariants_violations": [],
+  "echantillon": {
+    "blog/lampada-pisca.html": {
+      "avant": [
+        "Luz a Piscar em Casa: 7 Causas e Como Resolver"
+      ],
+      "apres": [
+        "Luz a Piscar em Casa: 7 Causas e Como Resolver | Norte Reparos"
+      ],
+      "description_avant_len": 136,
+      "description_apres_len": 136,
+      "body_h1_jsonld_inchange": true
+    },
+    "eletricista-urgente-cerva.html": {
+      "avant": [
+        "🚨 Eletricista Urgente Cerva 24h — 70€/h · Orçamento por escrito"
+      ],
+      "apres": [
+        "Eletricista Urgente Cerva 24h | Norte Reparos"
+      ],
+      "description_avant_len": 158,
+      "description_apres_len": 158,
+      "body_h1_jsonld_inchange": true
+    },
+    "eletricista-urgente-ervedosa-do-douro.html": {
+      "avant": [
+        "Eletricista Urgente em Ervedosa do Douro · 24h/7 dias"
+      ],
+      "apres": [
+        "Eletricista Urgente em Ervedosa do Douro | Norte Reparos"
+      ],
+      "description_avant_len": 151,
+      "description_apres_len": 151,
+      "body_h1_jsonld_inchange": true
+    },
+    "preco-eletricista-urgente-chaves-2026.html": {
+      "avant": [
+        "Preço Eletricista Urgente em Chaves 2026 — 70 €/h em dias úteis"
+      ],
+      "apres": [
+        "Preço Eletricista Urgente em Chaves 2026 | Norte Reparos"
+      ],
+      "description_avant_len": 164,
+      "description_apres_len": 153,
+      "body_h1_jsonld_inchange": true
+    },
+    "quadro-disjuntor-dispara.html": {
+      "avant": [
+        "⚡ Quadro / Disjuntor Dispara — Porquê e Como Resolver · 70€/h"
+      ],
+      "apres": [
+        "Quadro / Disjuntor Dispara | Norte Reparos"
+      ],
+      "description_avant_len": 154,
+      "description_apres_len": 154,
+      "body_h1_jsonld_inchange": true
+    }
+  },
+  "checks": {
+    "check_rc": 0,
+    "second_apply_changed": 0,
+    "git_diff_check_rc": 0,
+    "target_residual": 0
+  }
+}
