@@ -203,7 +203,7 @@ Uma tomada a fazer faíscas **não é um problema pequeno** que pode esperar. É
 ✅ Emergências 24h/7 dias 
 
 ✅ Orçamento grátis sem compromisso 
-✅ Garantia de 2 anos 
+✅ Garantia do fabricante
 ✅  (urgências)
 
 **📞 Ligue Agora:** [Contacto por telefone ou WhatsApp](tel:+351932321892) 

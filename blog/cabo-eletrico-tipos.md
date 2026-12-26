@@ -404,7 +404,7 @@ Escolher o cabo elétrico correto é **essencial para segurança e eficiência**
 ✅ Instalação conforme normas RTIEBT 
 
 ✅ Materiais de qualidade certificados 
-✅ Garantia 2 anos no serviço 
+✅ Os equipamentos e peças têm a garantia do fabricante.
 ✅ Orçamento grátis sem compromisso 
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região
 

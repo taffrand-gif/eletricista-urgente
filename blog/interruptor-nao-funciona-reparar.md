@@ -71,7 +71,7 @@ Em Trás-os-Montes, onde muitas casas têm instalações elétricas antigas (30-
 
 **Custo:** €40-70 (substituir interruptor) 
 **Tempo:** 30 minutos 
-**Garantia:** 2 anos
+**Garantia do fabricante:** 2 anos
 
 ---
 
@@ -356,7 +356,7 @@ O problema é:
 ✅ Emergências 24h/7 dias 
 
 ✅ Orçamento sem compromisso 
-✅ Garantia de 2 anos 
+✅ Garantia do fabricante
 ✅ Atendimento  por telefone
 
 **📞 Ligue Agora:** [Contacto por telefone ou WhatsApp](tel:+351932321892) 

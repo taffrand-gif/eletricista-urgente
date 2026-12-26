@@ -338,7 +338,7 @@ priority: "HIGH DEMAND"
 - Tudo incluído: €50-100/tomada
 - Tempo: 1-2 horas
 - Risco: Zero
-- Garantia: 12 meses
+- Garantia do fabricante:
 - Certificação: Incluída
 - **Total: €50-100 + SEGURANÇA**
 
@@ -458,7 +458,7 @@ R: Instalar 1 tomada €50-100, 2-3 tomadas €100-190. Urgente 24h: +50%. : **9
 
 ## Conclusão: Segurança em Primeiro Lugar
 
-**Adicionar tomadas resolve problema de extensões e melhora conforto.** Mas eletricidade é perigosa - 220V mata. Investimento de €50-100 por tomada com eletricista com experiência garante segurança, legalidade e garantia. Não arrisque sua vida por poupar €50!
+**Adicionar tomadas resolve problema de extensões e melhora conforto.** Mas eletricidade é perigosa - 220V mata. Investimento de €50-100 por tomada com eletricista com experiência garante segurança e legalidade. Não arrisque sua vida por poupar €50!
 
 ### 🚨 Precisa de Mais Tomadas? Ligue JÁ!
 
@@ -468,7 +468,7 @@ R: Instalar 1 tomada €50-100, 2-3 tomadas €100-190. Urgente 24h: +50%. : **9
 - ✅ Instalação de tomadas €50-100/unidade
 - ✅ Circuito novo dedicado €200-400
 
-- ✅ garantia por escrito
+- ✅ garantia do fabricante
 - ✅ Trabalho limpo e profissional
 - ✅ Atendimento 24h/7d (urgências)
 

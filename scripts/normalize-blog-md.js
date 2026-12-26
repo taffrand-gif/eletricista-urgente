@@ -16,7 +16,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { auditConformity } = require('./render-blog-md.js');
+const { auditConformity, normalizeWarrantyPayment } = require('./render-blog-md.js');
 
 const BLOG_DIR = path.join(__dirname, '..', 'blog');
 const DRY_RUN = process.argv.includes('--dry-run');
@@ -231,7 +231,7 @@ function fixCTA(md) {
   md = md.replace(/\bLigue agora:?\s*\+?\d+/gi, 'Contacto:');
   md = md.replace(/\bLigue j[áa]:?\s*\+?\d+/gi, 'Contacto:');
   md = md.replace(/Arranjo no pr[óo]prio dia/gi, 'Intervenção após diagnóstico e orçamento');
-  md = md.replace(/Garantia \d+ meses?/gi, 'garantia por escrito');
+  md = md.replace(/Garantia \d+ meses?/gi, 'garantia do fabricante');
   // "WhatsApp:" → préserver (canal légitime)
   return md;
 }
@@ -273,7 +273,7 @@ function normalize(md) {
   md = fixCTA(md);
   md = stripFakeDates(md);
   md = fixFrontmatter(md);
-  return md;
+  return normalizeWarrantyPayment(md);
 }
 
 // === Main ===

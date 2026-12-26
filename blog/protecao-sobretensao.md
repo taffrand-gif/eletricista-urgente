@@ -400,12 +400,12 @@ Protetor de sobretensão é **investimento pequeno** (€230-640) que protege **
 
 **💬 WhatsApp: [Clique aqui](https://wa.me/351932321892?text=Olá%2C%20quero%20instalar%20protetor%20de%20sobretensão.%20Podem%20ajudar%3F)**
 
-**✅ Garantias :**
+**✅ Garantias dos fabricantes**
 - eletricistas com experiência com 
 - Protetores de qualidade (marcas reconhecidas)
 - Instalação conforme normas
 - Teste completo de funcionamento
-- Garantia de 2 anos no trabalho
+- Os equipamentos e peças têm a garantia do fabricante.
 - Orçamento transparente
 
 **Proteja os seus aparelhos. Instalação profissional garante eficácia e conformidade.**

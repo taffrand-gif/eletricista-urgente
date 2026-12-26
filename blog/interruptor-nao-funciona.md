@@ -281,7 +281,7 @@ Interruptores de escada (comutadores) precisam ligação específica. Se mal lig
 | Configurar interruptor escada | €60-120 |
 | Urgência 24h | +€30-50 |
 
-> 💡 **Interruptor não funciona?** eletricista com experiência: **[932 321 892](tel:+351932321892)** — Diagnóstico rápido, arranjo garantida.
+> 💡 **Interruptor não funciona?** eletricista com experiência: **[932 321 892](tel:+351932321892)** — Diagnóstico e orçamento por escrito.
 
 ## 🛡️ Segurança ao Trabalhar com Interruptores
 
@@ -307,7 +307,7 @@ Interruptores de escada (comutadores) precisam ligação específica. Se mal lig
 - Há sinais de queimadura ou cheiro
 - Múltiplos interruptores não funcionam
 - Suspeita de cabo partido
-- Quer garantia profissional
+- Quer garantia do fabricante nos equipamentos e peças
 
 **Não arrisque eletrocussão!**
 
@@ -409,7 +409,7 @@ Na maioria dos casos, interruptor que não funciona tem **causa identificável e
 - Sinais de queimadura
 - Múltiplos interruptores afetados
 - Suspeita de cabo partido
-- Quer garantia profissional
+- Quer garantia do fabricante nos equipamentos e peças
 
 **SEGURANÇA:**
 ⚠️ SEMPRE desligue disjuntor antes de trabalhar 
@@ -427,7 +427,7 @@ Na maioria dos casos, interruptor que não funciona tem **causa identificável e
 ✅ Diagnóstico rápido Atendimento prioritário 
 ✅ Arranjo ou substituição 
 ✅ Materiais de qualidade em stock 
-✅ Garantia 1 ano no serviço 
+✅ Os equipamentos e peças têm a garantia do fabricante.
 ✅ Preços transparentes 
 ✅  
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região

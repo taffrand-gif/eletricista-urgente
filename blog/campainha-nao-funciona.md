@@ -323,7 +323,7 @@ Interferências de rádio frequência (RF) de outros dispositivos, paredes gross
 
 ## 💰 Custos de Arranjo
 
-### Soluções DIY (Faça Você Mesmo)
+### Soluções DIY (Faça o próprio trabalho)
 
 | Solução | Custo | Dificuldade | Tempo |
 |---------|-------|-------------|-------|
@@ -345,7 +345,7 @@ Interferências de rádio frequência (RF) de outros dispositivos, paredes gross
 | Instalar campainha sem fios | €50-120 |
 | Urgência | +€30-50 |
 
-> 💡 **Campainha não funciona?** Eletricista em Bragança: **[932 321 892](tel:+351932321892)** — Diagnóstico rápido, arranjo garantida.
+> 💡 **Campainha não funciona?** Eletricista em Bragança: **[932 321 892](tel:+351932321892)** — Diagnóstico e orçamento por escrito.
 
 ## 🔍 Diagnóstico Passo a Passo
 
@@ -493,12 +493,12 @@ Na maioria dos casos, campainha que não funciona tem **solução fácil e barat
 ✅ Diagnóstico rápido Atendimento prioritário 
 ✅ Arranjo ou instalação nova 
 ✅ Materiais em stock 
-✅ Garantia 1 ano no serviço 
+✅ Os equipamentos e peças têm a garantia do fabricante.
 ✅ Preços transparentes 
 ✅  
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região
 
-**Não fique sem campainha funcional!** Contacte-nos já para arranjo rápida e garantida.
+**Não fique sem campainha funcional!** Contacte-nos para orçamento por escrito.
 
 ---
 

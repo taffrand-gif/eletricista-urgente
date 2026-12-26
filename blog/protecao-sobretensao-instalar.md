@@ -115,7 +115,7 @@ keywords: ["proteção sobretensão", "DPS", "raios", "picos tensão", "Trás-os
 - 6-8 tomadas
 - Proteção 3000-5000J
 - Proteção linha telefone/rede
-- Garantia equipamentos (até €50,000)
+- Garantia do fabricante dos equipamentos (até €50,000)
 - USB integrado
 - **Recomendado equipamentos caros**
 
@@ -350,7 +350,7 @@ keywords: ["proteção sobretensão", "DPS", "raios", "picos tensão", "Trás-os
 - Régua premium (€60-120)
 - Proteção linha antena/cabo
 - Proteção HDMI
-- Garantia equipamentos
+- Garantia do fabricante dos equipamentos
 
 **Ligações proteger**:
 - Alimentação (tomada)
@@ -413,7 +413,7 @@ keywords: ["proteção sobretensão", "DPS", "raios", "picos tensão", "Trás-os
 - Materiais qualidade
 - Teste funcionamento
 - Certificado instalação
-- Garantia 2 anos
+- Garantia do fabricante
 
 ## [Secção removida — testemunhos/exemplos inventados proibidos por R11]
 - Verificação anual
@@ -441,7 +441,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 932 321 892**
 💬 **[WhatsApp](https://wa.me/351932321892?text=Proteção%20sobretensão)**
 
-** garantida. Proteja equipamentos antes tempestade.**
+** Proteja os equipamentos antes de uma tempestade.**
 
 ---
 

@@ -111,13 +111,13 @@ LEDs baratos têm driver (transformador interno) de má qualidade que não regul
 **Solução: Substituir por lâmpada de qualidade (€5-15)**
 
 **Marcas recomendadas:**
-- **Philips:** €8-15 (excelente qualidade, 5 anos garantia)
-- **Osram:** €7-12 (muito boa, 3 anos garantia)
+- **Philips:** €8-15 (excelente qualidade; garantia do fabricante (5 anos))
+- **Osram:** €7-12 (muito boa; garantia do fabricante (3 anos))
 - **Ledvance:** €6-10 (boa relação qualidade/preço)
 - **Evite:** Marcas desconhecidas < €2
 
 **Dica:** Lâmpadas de qualidade têm:
-✅ Garantia de 2-5 anos 
+✅ Garantia do fabricante
 ✅ Certificação CE 
 ✅ Embalagem com especificações técnicas 
 ✅ Preço razoável (€5-15)
@@ -270,7 +270,7 @@ Use esta tabela para identificar a causa:
 
 ## [Secção removida — testemunhos/exemplos inventados proibidos por R11]
 ✅ **Escolha marcas de qualidade** (Philips, Osram, Ledvance) 
-✅ **Verifique garantia** (mínimo 2 anos) 
+✅ **Verifique a garantia do fabricante** (mínimo 2 anos)
 ✅ **Certificação CE** obrigatória 
 ✅ **Preço razoável** (€5-15, desconfie de < €2) 
 ✅ **Dimerizável** se usar com dimmer 
@@ -340,7 +340,7 @@ Na maioria dos casos, lâmpadas LED a piscar têm **solução simples e barata**
 ✅ Diagnóstico rápido e preciso 
 ✅ Soluções definitivas (não provisórias) 
 ✅ Materiais de qualidade incluídos 
-✅ Garantia 1 ano no serviço 
+✅ Os equipamentos e peças têm a garantia do fabricante.
 ✅  
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região
 

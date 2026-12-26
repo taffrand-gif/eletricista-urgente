@@ -436,12 +436,12 @@ Trocar um fusível é uma tarefa **simples mas que requer atenção absoluta à 
 
 **💬 WhatsApp: [Clique aqui](https://wa.me/351932321892?text=Olá%2C%20o%20fusível%20queima%20constantemente.%20Preciso%20de%20diagnóstico.)**
 
-**✅ Garantias :**
+**✅ Garantias dos fabricantes**
 - eletricistas com experiência com 
 - Diagnóstico preciso com equipamento profissional
 - Soluções definitivas (não temporárias)
 - Orçamento transparente antes de iniciar
-- Garantia de 2 anos no trabalho
+- Os equipamentos e peças têm a garantia do fabricante.
 - Disponível Atendimento 24h/7d para urgências
 
 **Não arrisque. Segurança elétrica não tem preço.**

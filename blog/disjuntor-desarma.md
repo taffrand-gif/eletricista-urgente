@@ -262,7 +262,7 @@ Instalar protetor de sobretensão no quadro (obrigatório desde 2006 em instala�
 
 ## 💰 Custos de Arranjo
 
-### Soluções DIY (Faça Você Mesmo)
+### Soluções DIY (Faça o próprio trabalho)
 
 | Solução | Custo | Dificuldade | Risco |
 |---------|-------|-------------|-------|
@@ -455,7 +455,7 @@ Disjuntor que desarma constantemente é **sinal de problema elétrico** que prec
 ✅ Diagnóstico rápido Atendimento prioritário 
 ✅ Arranjo imediata 
 ✅ Equipamento de deteção profissional 
-✅ Garantia 1 ano no serviço 
+✅ Os equipamentos e peças têm a garantia do fabricante.
 
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região
 

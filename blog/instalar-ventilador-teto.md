@@ -292,7 +292,7 @@ priority: "SEASONAL"
 
 ## 💰 Custos: DIY vs Profissional
 
-### Opção DIY (Faça Você Mesmo)
+### Opção DIY (Faça o próprio trabalho)
 
 **Materiais:**
 - Ventilador simples: €40-120
@@ -320,7 +320,7 @@ priority: "SEASONAL"
 ❌ Risco de queda se fixação inadequada 
 ❌ Risco de eletrocussão 
 ❌ Demora mais tempo 
-❌ Sem garantia profissional
+❌ Sem indicação da garantia do fabricante nos equipamentos e peças
 
 ## [Secção removida — testemunhos/exemplos inventados proibidos por R11]
 **Serviço completo por eletricista com experiência:**
@@ -339,12 +339,12 @@ priority: "SEASONAL"
 ✅ Fixação segura e reforçada 
 ✅ Ligação elétrica conforme normas 
 ✅ Balanceamento das pás 
-✅ Garantia 1-2 anos 
+✅ Garantia do fabricante
 ✅ Limpeza após trabalho
 
 **Tempo de instalação:** 1-2 horas
 
-> 💡 **Quer instalação profissional?** Eletricista em Bragança: **[932 321 892](tel:+351932321892)** — Orçamento grátis, fixação segura garantida.
+> 💡 **Quer instalação profissional?** Eletricista em Bragança: **[932 321 892](tel:+351932321892)** — Orçamento grátis, orçamento por escrito.
 
 ## ⚠️ Erros Comuns a Evitar
 
@@ -452,7 +452,7 @@ Não. Ventilador AC: 50-80W (€0,01-0,02/hora). Ventilador DC: 15-35W (€0,003
 Sim, se fixação inadequada. Por isso é CRÍTICO fixar em viga, betão maciço, ou estrutura reforçada. Nunca fixe só em pladur. Teste com 20kg antes de instalar.
 
 **4. Preciso de eletricista para instalar ventilador?**
-Não é obrigatório se tiver experiência. MAS recomendo profissional se: (1) não tem experiência com eletricidade, (2) teto falso/pladur, (3) precisa passar cabos novos, (4) quer garantia de segurança.
+Não é obrigatório se tiver experiência. MAS recomendo profissional se: (1) não tem experiência com eletricidade, (2) teto falso/pladur, (3) precisa passar cabos novos, (4) quer garantia do fabricante nos equipamentos e peças.
 
 **5. Ventilador faz barulho, é normal?**
 Barulho leve (zumbido suave) é normal. Barulho alto indica: pás desequilibradas, parafusos soltos, rolamentos secos, ou motor defeituoso. Verifique e aperte tudo, use kit de balanceamento.
@@ -479,7 +479,7 @@ Instalar ventilador de teto é **relativamente simples** mas requer **atenção 
 
 **Custos:**
 - DIY: €110-535 (2-4 horas)
-- Profissional: €150-400 (1-2 horas, com garantia)
+- Profissional: €150-400 (1-2 horas, com fatura e garantia do fabricante nos equipamentos e peças)
 
 **Manutenção:** Limpeza mensal + verificação anual = 10-20 anos de vida útil
 
@@ -493,7 +493,7 @@ Instalar ventilador de teto é **relativamente simples** mas requer **atenção 
 ✅ Fixação segura e reforçada 
 ✅ Instalação conforme normas 
 ✅ Balanceamento profissional 
-✅ Garantia 2 anos no serviço 
+✅ Os equipamentos e peças têm a garantia do fabricante.
 ✅ Fornecemos ventiladores de qualidade 
 ✅  
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região

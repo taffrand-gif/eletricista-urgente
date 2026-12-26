@@ -384,7 +384,7 @@ Contacte imediatamente se:
 ### 1. Use Lâmpadas de Qualidade
 - Philips, Osram, Ledvance
 - Evite marcas muito baratas
-- Verifique garantia (mínimo 2 anos)
+- Verifique a garantia do fabricante (mínimo 2 anos)
 
 ### 2. Instalação Correta
 - Aperte bem a lâmpada
@@ -427,7 +427,7 @@ Indica sobrecarga ou cabo subdimensionado. Não é urgente mas deve resolver (cr
 15.000-25.000 horas (10-15 anos com uso 4h/dia). Marcas baratas: 5.000-10.000 horas (3-5 anos).
 
 **8. Lâmpada nova pisca. Está defeituosa?** 
-Possivelmente. Teste em outro casquilho. Se continuar → defeituosa (troque em garantia).
+Possivelmente. Teste em outro casquilho. Se continuar → defeituosa (troque ao abrigo da garantia do fabricante).
 
 ---
 
@@ -455,11 +455,11 @@ A janela de chegada é confirmada por telefone e depende da situação operacion
 
 **💬 WhatsApp: [Clique aqui](https://wa.me/351932321892?text=Olá%2C%20a%20minha%20lâmpada%20não%20para%20de%20piscar.%20Podem%20ajudar%3F)**
 
-**✅ Garantias :**
+**✅ Garantias dos fabricantes**
 - eletricistas com experiência com 
 - Diagnóstico preciso com equipamento profissional
 - Arranjo rápida (30-90 minutos)
-- Materiais de qualidade (Philips, - Garantia de 2 anos no trabalho
+- Materiais de qualidade (Philips, - Os equipamentos e peças têm a garantia do fabricante.
 - Atendimento telefónico humano disponível 24h/24 e 7d/7.
 
 **Não ignore o problema. Lâmpada que pisca pode indicar perigo de incêndio.**

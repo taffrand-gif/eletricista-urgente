@@ -355,10 +355,10 @@ Neste guia completo, vou explicar:
 - Precisa passar cabos dentro de paredes/tetos
 - Instalação em altura (>3m)
 - Configuração de rede complexa
-- Quer garantia de instalação
+- Quer garantia do fabricante nos equipamentos e peças
 - Não tem experiência com eletricidade
 
-**Vantagem:** Instalação profissional, garantia, suporte técnico.
+**Vantagem:** Instalação profissional e suporte técnico.
 
 **Custo:** €200-800 (4-8 câmaras).
 
@@ -595,7 +595,7 @@ Neste guia completo, vou explicar:
 ✅ Passagem de cabos profissional 
 ✅ Formação de utilização 
 ✅ Suporte técnico 
-✅ Garantia 2 anos 
+✅ Garantia do fabricante
 
 **📞 Ligue já: [Contacto por telefone ou WhatsApp](tel:+351932321892)**
 
@@ -622,7 +622,7 @@ Um sistema de videovigilância:
 
 **Ligue JÁ: [Contacto por telefone ou WhatsApp](tel:+351932321892)**
 
-**eletricista com experiência • Avaliação grátis • Instalação profissional • Garantia 2 anos**
+**eletricista com experiência • Avaliação grátis • Instalação profissional • Garantia do fabricante**
 
 ---
 

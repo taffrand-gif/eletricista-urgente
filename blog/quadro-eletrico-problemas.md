@@ -235,7 +235,7 @@ TOTAL: 11-15 circuitos
 - Diferencial defeituoso → Substituir €60-120
 - Instalação antiga → Arranjar fugas €150-500
 
-**IMPORTANTE:** Diferencial que desarma está a PROTEGER você! Não desative!
+**IMPORTANTE:** Diferencial que desarma está a PROTEGER si! Não desative!
 
 ### 7. Quadro Sobreaquecido ()
 
@@ -277,7 +277,7 @@ TOTAL: 11-15 circuitos
 
 **Solução:** Identificar e etiquetar circuitos €40-80
 
-**DIY:** Pode fazer você mesmo:
+**DIY:** Pode fazer o próprio trabalho:
 1. Desligue 1 disjuntor de cada vez
 2. Verifique o que desligou
 3. Etiquete no quadro
@@ -398,7 +398,7 @@ TOTAL: 11-15 circuitos
 
 ## Manutenção Preventiva do Quadro
 
-### Inspeção Anual (Você Mesmo):
+### Inspeção Anual (o próprio trabalho):
 
 **O que verificar:**
 1. Quadro limpo (sem pó)
@@ -457,7 +457,7 @@ R: SIM! Sem diferencial = risco eletrocussão. Fusíveis = proteção inadequada
 - ✅ Inspeção completa do quadro €80-150
 - ✅ Substituição quadro completo €600-1.500
 
-- ✅ garantia por escrito em todos os serviços
+- ✅ Os equipamentos e peças têm a garantia do fabricante.
 
 💬 **WhatsApp:** [Emergência elétrica](https://wa.me/351932321892?text=Olá,%20tenho%20problema%20no%20quadro%20elétrico!)
 

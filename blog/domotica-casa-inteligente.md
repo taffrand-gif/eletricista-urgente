@@ -484,7 +484,7 @@ keywords: ["domótica", "casa inteligente", "automação", "smart home", "Trás-
 - Instalação profissional
 - Programação automações
 - Formação utilizador
-- Garantia 2 anos
+- Garantia do fabricante
 
 ## [Secção removida — testemunhos/exemplos inventados proibidos por R11]
 - Assistência técnica
@@ -513,7 +513,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 932 321 892**
 💬 **[WhatsApp](https://wa.me/351932321892?text=Domótica%20casa%20inteligente)**
 
-** garantida. Projeto personalizado sem compromisso.**
+** Projeto personalizado, com orçamento.**
 
 ---
 

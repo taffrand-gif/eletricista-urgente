@@ -290,7 +290,7 @@ priority: "HIGH DEMAND"
 
 | Urgência 24h | +€100-200 |
 
-> 💡 **Precisa de inspeção ou substituição?** eletricista com experiência: **[932 321 892](tel:+351932321892)** — Orçamento grátis, trabalho garantido.
+> 💡 **Precisa de inspeção ou substituição?** eletricista com experiência: **[932 321 892](tel:+351932321892)** — Orçamento grátis, trabalho.
 
 ## 🛡️ Segurança do Quadro Elétrico
 
@@ -434,7 +434,7 @@ O quadro elétrico é **essencial para segurança** da sua casa:
 ✅ Substituição de disjuntores 
 ✅ Instalação de quadros novos 
 
-✅ Garantia 2 anos no serviço 
+✅ Os equipamentos e peças têm a garantia do fabricante.
 ✅ Orçamento grátis sem compromisso 
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região
 

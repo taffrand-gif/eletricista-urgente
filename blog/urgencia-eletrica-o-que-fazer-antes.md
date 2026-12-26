@@ -206,7 +206,7 @@ Inundação atingiu tomadas/quadro.
 ### ❌ ERRO #2: Religar Disjuntor Repetidamente
 
 **Situação:**
-Disjuntor dispara, você religa, dispara novamente.
+O disjuntor dispara, é religado e volta a disparar.
 
 **NUNCA:**
 Religar mais de 2 vezes.
@@ -321,7 +321,7 @@ Esquecer avisar.
 **2. Preparar Documentação**
 - Fatura eletricidade (potência contratada)
 
-- Garantias aparelhos (se problema aparelho)
+- Garantia do fabricante dos aparelhos (se problema aparelho)
 
 **3. Anotar Informação**
 - Hora problema
@@ -352,7 +352,7 @@ Se sem luz, eletricista precisa ver.
 **Perguntar:**
 - O que causou problema
 - Como prevenir
-- Garantia arranjo
+- Garantia do fabricante nos equipamentos e peças
 
 ### Após Intervenção (15 min)
 
@@ -363,7 +363,7 @@ Se sem luz, eletricista precisa ver.
 
 **Receber:**
 - Fatura detalhada
-- Garantia por escrito
+- garantia do fabricante
 - Contacto follow-up
 
 **Testar:**
@@ -396,7 +396,7 @@ Se sem luz, eletricista precisa ver.
 - Problema rede EDP
 - Ligar 800 506 506 (EDP Distribuição)
 
-**Se só você SEM corrente:**
+**Se só a sua instalação estiver SEM corrente:**
 - Problema sua instalação
 - Ligar eletricista
 
@@ -495,7 +495,7 @@ Se sem luz, eletricista precisa ver.
 ✅ Atendimento 24h/7d/7 dias
 ✅ Equipamento completo
 ✅ Orçamento antes arranjar
-✅ garantia por escrito
+✅ garantia do fabricante
 
 **WhatsApp:** [Urgência AGORA](https://wa.me/351932321892?text=URGÊNCIA ELÉTRICA! Preciso ajuda imediata)
 
