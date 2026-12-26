@@ -369,8 +369,8 @@ Número certificação verificável em certificação.pt
 ### ✅ 15+ Anos Experiência
 Milhares instalações em Trás-os-Montes
 
-### ✅ Seguro RC 100.000€
-Cobertura completa danos
+### ✅ Seguro RC 50.000€
+Documentação a pedido
 
 ### ✅ Preços Transparentes
 Orçamento escrito detalhado, sem surpresas
