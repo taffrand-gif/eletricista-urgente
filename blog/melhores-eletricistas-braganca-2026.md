@@ -233,7 +233,7 @@ Saber se pode deixar chaves
 
 **Porquê suspeito:**
 - Risco desaparecer com dinheiro
-- Sem Os equipamentos e peças têm a garantia do fabricante. feito
+- Sem garantia do trabalho realizado
 - Sinal má gestão financeira
 
 **Aceitável:** 30-50% sinal, resto após conclusão
