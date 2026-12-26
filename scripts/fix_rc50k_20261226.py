@@ -30,6 +30,7 @@ RULES = [
     ("✅ Garantia 5 anos", "✅ Garantia do fabricante nos equipamentos e peças"),
     ("✅ 5 anos material + mão obra", "✅ Garantia do fabricante nos equipamentos e peças"),
     ("</h3>\n<p>Material + mão obra</p>", "</h3>\n<p>Documentação a pedido</p>"),
+    ("Sem Os equipamentos e peças têm a garantia do fabricante. feito", "Sem garantia do trabalho realizado"),
 ]
 BANNED = re.compile(r"RC 100\.000€|Garantia 5 anos|garantia 5 anos", re.I)
 
