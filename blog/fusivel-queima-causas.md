@@ -15,7 +15,7 @@ priority: "HIGH DEMAND"
 
 ## ⚠️ AVISO DE SEGURANÇA CRÍTICO
 
-**Fusível que queima está a PROTEGER você!**
+**Fusível que queima está a PROTEGER si!**
 
 **NUNCA faça isto:**
 - Usar arame em vez de fusível
@@ -420,7 +420,7 @@ Fase e neutro tocam-se diretamente, corrente dispara, fusível queima instantane
 
 **1. Usar arame em vez de fusível**
 - Fios queimam sem proteção
-- Incêndio garantido
+- Incêndio
 - **CRIME:** Pode ser processado
 
 **2. Usar fusível maior**
@@ -481,7 +481,7 @@ R: NUNCA! Fusível protege fios. Fusível maior = fios queimam = incêndio. Use 
 R: Desligue aparelhos, coloque fusível novo, ligue aparelhos 1 a 1. Quando queimar = identificou culpado. Se queima sem aparelhos, chame eletricista: 932 321 892
 
 **P: Posso usar arame em vez de fusível?**
-R: NUNCA! Arame não protege - fios queimam, incêndio garantido. Crime punível por lei. Use sempre fusível correto.
+R: NUNCA! Arame não protege - fios queimam, incêndio. Crime punível por lei. Use sempre fusível correto.
 
 **P: Vale a pena fazer upgrade para disjuntores?**
 R: SIM! Investimento €400-800 compensa em 2-3 anos. Mais seguro, conveniente, valoriza imóvel. Obrigatório por normas atuais.
@@ -503,7 +503,7 @@ R: Diagnóstico €60-120, upgrade quadro €400-1.200. : **932 321 892**
 - ✅ Arranjar curto-circuito €100-500
 - ✅ Quadro elétrico moderno completo
 
-- ✅ garantia por escrito
+- ✅ garantia do fabricante
 
 💬 **WhatsApp:** [Emergência elétrica](https://wa.me/351932321892?text=URGENTE:%20Fusível%20queima%20constantemente!)
 

@@ -191,7 +191,7 @@ O código IP indica a proteção contra sólidos e líquidos:
 
 ## 💰 Custos: DIY vs Profissional
 
-### Opção DIY (Faça Você Mesmo)
+### Opção DIY (Faça o próprio trabalho)
 
 **Materiais:** €80-180
 - Tomada IP65: €15-35
@@ -226,7 +226,7 @@ O código IP indica a proteção contra sólidos e líquidos:
 ✅ Instalação conforme normas 
 ✅ Testes de segurança 
 
-✅ Garantia 2 anos 
+✅ Garantia do fabricante
 
 **Tempo de instalação:** 1-2 horas
 
@@ -333,7 +333,7 @@ A instalação de tomada no exterior requer **cuidados especiais de segurança**
 ✅ **Altura mínima 60cm** (120cm em jardim) 
 
 **DIY:** Possível se tiver experiência, mas sem certificado (€130-300) 
-**Profissional:** Recomendado, com certificado e garantia (€120-300)
+**Profissional:** Recomendado, com fatura e garantia do fabricante (sob orçamento)
 
 ### 🚨 Precisa de eletricista com experiência em Trás-os-Montes?
 
@@ -345,7 +345,7 @@ A instalação de tomada no exterior requer **cuidados especiais de segurança**
 ✅ Instalação conforme normas RTIEBT 
 
 ✅ Materiais de qualidade (IP65) 
-✅ Garantia 2 anos no serviço 
+✅ Os equipamentos e peças têm a garantia do fabricante.
 ✅  
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região
 

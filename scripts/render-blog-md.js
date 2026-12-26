@@ -14,12 +14,37 @@ const OUT_OF_HOURS_TEXT = '100 €/h + 50 € de deslocação à noite, aos fins
 const PRICE_TERMS = 'Valores com IVA incluído (TTC). Cada hora iniciada é devida.';
 const ARRIVAL_TEXT = 'A janela de chegada é confirmada por telefone e depende da situação operacional.';
 const BATCH_LIMIT = 95;
-
 function die(message) {
   console.error(message);
   process.exitCode = 1;
 }
-
+function normalizeWarrantyPayment(source) {
+  if (Array.isArray(source)) return source.map(normalizeWarrantyPayment);
+  if (source && typeof source === 'object') {
+    return Object.fromEntries(Object.entries(source).map(([key, value]) => [key, normalizeWarrantyPayment(value)]));
+  }
+  if (typeof source !== 'string') return source;
+  source = source.replace(/\bmultibanco\b/gi, 'Multibanco');
+  source = source.replace(/\bpre[çc]os fixos\b/gi, 'Preços publicados');
+  source = source.replace(/\bResposta rápida\b/gi, 'Atendimento telefónico');
+  source = source.replace(/Sim, 2 anos garantia e fatura com NIF\. MB Way e cartão aceites\./g,
+    'Sim, fatura com NIF. Aceitamos dinheiro, Multibanco, MB Way, transferência bancária e cartão. A garantia dos equipamentos e peças é a do fabricante.');
+  source = source.replace(/\b(?:garantia escrita|garantia por escrito)\b/gi, 'garantia do fabricante');
+  source = source.replace(/\bgarantia\b[^.;<>\n]{0,120}\b(?:m[ãa]o[\s-]*de[\s-]*obra|trabalho|serviço|arranjo|instalação|actuação|atuação)\b[^.;<>\n]{0,120}/gi,
+    'Os equipamentos e peças têm a garantia do fabricante.');
+  const attribute = (match, lead, number, unit, tail, offset, whole) => {
+    const prefix = whole.slice(Math.max(0, offset - 220), offset);
+    const following = whole.slice(offset + match.length, offset + match.length + 140);
+    const productContext = /Philips|Osram|Ledvance|Plexo|Kidde/i.test(prefix.slice(-150) + ' ' + following.split(/[.;<>\n]/, 1)[0]);
+    return productContext ? `garantia do fabricante (${number} ${unit.toLowerCase()})` : 'garantia do fabricante';
+  };
+  source = source.replace(/\bgarantia\b(?:\s*(?:[:\-–—]\s*)?(?:mínim[ao]|de|no)?\s*)(\d+(?:\s*[-–]\s*\d+)?)\s*(anos?|meses?)[^.;<>\n]{0,70}/gi,
+    attribute);
+  source = source.replace(/\b(\d+(?:\s*[-–]\s*\d+)?)\s*(anos?|meses?)\s+garantia\b/gi,
+    (match, number, unit, offset, whole) => /Philips|Osram|Ledvance|Plexo|Kidde/i.test(whole.slice(Math.max(0, offset - 220), offset).slice(-150))
+      ? `garantia do fabricante (${number} ${unit.toLowerCase()})` : 'garantia do fabricante');
+  return source;
+}
 function parseArgs(argv) {
   const args = { source: 'blog', outDir: 'blog', dryRun: false };
   for (let i = 0; i < argv.length; i += 1) {
@@ -215,6 +240,7 @@ const CONFORMITY_RULES = [
   ['NAP plomberie/placeholder téléphone', /(?:\b928\s*484\s*451\b|tel:\+351\*{2,})/i],
   ['contenu plomberie hors métier', /\b(?:canalizador|canalização|desentupimento|autoclismo)\b/i],
   ['délai de réponse chiffré', /(?:resposta(?:\s+m[ée]dia)?|chegada|chegar|técnic[oa]|demoram?)[^\n.]{0,45}\b\d+(?:[.,]\d+)?\s*(?:min(?:uto)?s?|h(?:oras?)?)\b|atendimento[^\n.]{0,45}\b\d+(?:[.,]\d+)?\s*(?:min(?:uto)?s?|horas?)(?!\s*(?:por\s+dia|\/\s*(?:7|24)\b))\b/i],
+  ['promesse de garantie commerciale', /\bgarantia\s+(?:escrita|por escrito)\b|\bgarantia\b[^.;<>\n]{0,120}\b(?:m[ãa]o[\s-]*de[\s-]*obra|trabalho|serviço|arranjo|instalação)\b[^.;<>\n]{0,120}|\b\d+\s+(?:anos?|meses?)\s+garantia\b(?![^\n]{0,80}fabricante)/i],
   ['promesse R145', /\b(?:resposta prioritária|resposta rápida|resposta garantida|mediante confirmação|a confirmar por telefone|chegada em minutos)\b/i],
   ['témoignage ou exemple inventé', /(?:^|\n)#{2,4}\s+(?:testemunhos?|exemplos? reais?|casos reais?|dados de \d+\+?\s*interven[çc][õo]es?|com base na nossa experi[êe]ncia)\b|\b(?:dados de )?\d+\+?\s+intervenções\b|\b(?:Maria|João|Ana)\s+[A-Z]\./im],
   ['statistique terrain non sourcée', /\b\d+(?:[.,]\d+)?\s*%\s+(?:dos|das|de)\s+casos\b|\b(?:casos|problemas) que (?:vemos|resolvemos)\b/i],
@@ -396,7 +422,7 @@ function jsonLd(value) {
 }
 
 function renderPage(parsed, repoRoot) {
-  const { data: frontmatter, body: rawBody } = parsed;
+  const { data: frontmatter, body: rawBody } = normalizeWarrantyPayment(parsed);
   if (!frontmatter.title) throw new Error('frontmatter title manquant');
   if (!frontmatter.date) throw new Error('frontmatter date manquant');
   const { h1, body } = bodyWithoutH1(rawBody);
@@ -492,7 +518,7 @@ function main() {
   const blocked = [];
   for (const file of files) {
     try {
-      const source = fs.readFileSync(file, 'utf8');
+      const source = normalizeWarrantyPayment(fs.readFileSync(file, 'utf8'));
       const findings = auditConformity(source);
       if (findings.length) {
         blocked.push({ file, findings });
@@ -532,4 +558,4 @@ function main() {
 
 if (require.main === module) main();
 
-module.exports = { auditConformity, markdownToHtml, parseFrontmatter, renderPage, extractFaq };
+module.exports = { auditConformity, normalizeWarrantyPayment, markdownToHtml, parseFrontmatter, renderPage, extractFaq };

@@ -161,7 +161,7 @@ Chamar um eletricista ao domingo custa mais por várias razões legítimas:
 ✅ Diagnóstico profissional com equipamento
 ✅ Tempo de trabalho efetivo
 ✅ Conhecimento técnico com experiência
-✅ garantia por escrito no arranjo
+✅ garantia do fabricante no arranjo
 ✅ Limpeza após intervenção
 
 ### Deslocação Inclui:
@@ -191,8 +191,8 @@ Chamar um eletricista ao domingo custa mais por várias razões legítimas:
 ### 5. Trabalham feriados?
 **Sim, 365 dias/ano.** Feriados têm o mesmo preço que domingos (sob orçamento horário normal, sob orçamento noturno).
 
-### 6. Dão garantia nos arranjos ao domingo?
-**Sim, 12 meses.** Mesma garantia que dias úteis. Se problema voltar, arranjamos gratuitamente. Conheça [como escolher o melhor eletricista](https://eletricista-urgente.pt/blog/melhores-eletricistas-braganca-2026).
+### 6. Que garantia têm os equipamentos e peças?
+Os equipamentos e peças têm a garantia do fabricante. Conheça [como escolher o melhor eletricista](https://eletricista-urgente.pt/blog/melhores-eletricistas-braganca-2026).
 
 ### 7. Posso agendar para domingo de manhã?
 **Sim.** Pode ligar sábado à noite ou domingo de manhã cedo para agendar hora específica.
@@ -264,7 +264,7 @@ Chamar um eletricista ao domingo custa mais por várias razões legítimas:
 ✅ Orçamento gratuito por telefone
 ✅ 
 ✅ Preços transparentes sem surpresas
-✅ garantia por escrito
+✅ garantia do fabricante
 
 **WhatsApp:** [Clique para enviar mensagem](https://wa.me/351932321892?text=Olá, preciso de eletricista urgente ao domingo)
 

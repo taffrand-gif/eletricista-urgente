@@ -440,7 +440,7 @@ Instalar uma ventoinha de teto é um **investimento inteligente** que proporcion
 - **Escolha tamanho adequado** (área da divisão)
 - **Verifique estrutura do teto** (suporta peso?)
 - **Motor DC** mais eficiente (se orçamento permitir)
-- **Instalação profissional** recomendada (segurança + garantia)
+- **Instalação profissional** recomendada (segurança + garantia do fabricante)
 - **Manutenção anual** (limpeza, verificação)
 
 ### Quer Instalar Ventoinha de Teto?
@@ -451,7 +451,7 @@ Instalar uma ventoinha de teto é um **investimento inteligente** que proporcion
 - Consultoria (escolha modelo adequado)
 - Instalação profissional certificada
 - Reforço estrutural (se necessário)
-- Garantia de 2 anos no trabalho
+- Os equipamentos e peças têm a garantia do fabricante.
 
 **Cobertura:**
 - Bragança e arredores
@@ -460,12 +460,12 @@ Instalar uma ventoinha de teto é um **investimento inteligente** que proporcion
 
 **💬 WhatsApp: [Clique aqui](https://wa.me/351932321892?text=Olá%2C%20quero%20instalar%20uma%20ventoinha%20de%20teto.%20Podem%20ajudar%3F)**
 
-**✅ Garantias :**
+**✅ Garantias dos fabricantes**
 - eletricistas com experiência com 
 - Verificação estrutural do teto
 - Instalação conforme normas de segurança
 - Teste completo de funcionamento
-- Garantia de 2 anos no trabalho
+- Os equipamentos e peças têm a garantia do fabricante.
 - Orçamento transparente sem surpresas
 
 **Refresque a sua casa com eficiência. Instalação profissional garante segurança e durabilidade.**

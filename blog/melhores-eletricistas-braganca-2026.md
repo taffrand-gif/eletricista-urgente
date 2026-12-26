@@ -110,18 +110,18 @@ Pedir apólice seguro (nome, validade, valor)
 
 **Red flag:** Chega só com chave fendas e alicate
 
-### 7. Garantia Trabalho
+### 7. Os equipamentos e peças têm a garantia do fabricante.
 
-**Mínimo aceitável:** 12 meses
+**Equipamentos e peças:** garantia do fabricante
 
-**Ideal:** 24-60 meses
+**Equipamentos e peças:** garantia do fabricante
 
 **O que deve cobrir:**
 - Mão de obra
 - Material instalado
 - Defeitos instalação
 
-**Por escrito:** Sempre exigir garantia escrita
+**Por escrito:** Exigir a garantia do fabricante nos equipamentos e peças
 
 **Red flag:** "Não dou garantia, faço bem à primeira"
 
@@ -203,8 +203,8 @@ Ideal: "Vinculativo, só muda se aprovar extras"
 **9. Dá garantia? Quanto tempo?**
 Mínimo: 12 meses
 
-**10. Garantia cobre o quê exatamente?**
-Ideal: Material + mão obra
+**10. O que cobre a garantia do fabricante?**
+Ideal: Material
 
 ## [Secção removida — testemunhos/exemplos inventados proibidos por R11]
 **11. Quanto tempo demora o trabalho?**
@@ -233,7 +233,7 @@ Saber se pode deixar chaves
 
 **Porquê suspeito:**
 - Risco desaparecer com dinheiro
-- Sem garantia trabalho feito
+- Sem Os equipamentos e peças têm a garantia do fabricante. feito
 - Sinal má gestão financeira
 
 **Aceitável:** 30-50% sinal, resto após conclusão
@@ -302,9 +302,9 @@ Saber se pode deixar chaves
 - [ ] Verificou reviews online (Google, Facebook)
 - [ ] Pediu referências clientes anteriores
 - [ ] Confirmou seguro responsabilidade civil
-- [ ] Clarificou garantia (tempo e cobertura)
+- [ ] Clarificou a garantia do fabricante nos equipamentos e peças
 - [ ] Acordou prazo execução
-- [ ] Definiu forma pagamento (não 100% adiantado)
+- [ ] Definiu a forma de pagamento
 
 ## [Secção removida — testemunhos/exemplos inventados proibidos por R11]
 - [ ] Eletricista chegou hora marcada
@@ -315,7 +315,7 @@ Saber se pode deixar chaves
 ## [Secção removida — testemunhos/exemplos inventados proibidos por R11]
 - [ ] Recebeu fatura detalhada
 
-- [ ] Recebeu garantia por escrito
+- [ ] Recebeu informação sobre a garantia do fabricante nos equipamentos e peças
 - [ ] Trabalho testado e funcional
 - [ ] Área limpa
 
@@ -357,7 +357,7 @@ Saber se pode deixar chaves
 **Sim, mas deve avisar.** Subcontratado deve ter mesma certificação e qualidade.
 
 ### 6. E se não ficar satisfeito com trabalho?
-**Comunicar imediatamente.** Eletricista profissional corrige sem custo (dentro garantia).
+**Comunicar imediatamente.** Eletricista profissional corrige sem custo (dentro da garantia do fabricante).
 
 ### 7. Devo pagar antes ou depois?
 **Sinal 30-50%, resto após conclusão.** Nunca 100% adiantado.
@@ -384,7 +384,7 @@ A janela de chegada é confirmada por telefone.
 ### ✅ Equipamento Profissional
 Megger, multímetro, detetor cabos
 
-### ✅ Limpeza Garantida
+### ✅ Limpeza
 Proteções + limpeza após trabalho
 
 ### ✅ Comunicação Clara
@@ -403,7 +403,7 @@ Explicamos tudo em português simples
 ✅ Orçamento gratuito sem compromisso
 
 ✅ 15+ anos experiência
-✅ Garantia 5 anos
+✅ Garantia do fabricante
 ✅ Preços transparentes
 ✅ Reviews 4.9/5
 

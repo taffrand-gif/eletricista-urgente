@@ -298,7 +298,7 @@ Mecanismo de proteção infantil está bloqueado ou rígido.
 
 ## 💰 Custos de Arranjo
 
-### Soluções DIY (Faça Você Mesmo)
+### Soluções DIY (Faça o próprio trabalho)
 
 | Solução | Custo | Dificuldade | Risco |
 |---------|-------|-------------|-------|
@@ -313,7 +313,7 @@ Mecanismo de proteção infantil está bloqueado ou rígido.
 
 Cada caso tem diagnóstico próprio. Para avarias variáveis (curto-circuito, cabo partido, certificação DGEG), emitimos **orçamento por escrito após diagnóstico** — **sem surpresas na fatura**. Mão de obra: **70 €/h**; deslocação de 30 € em dias úteis (09:00–18:00); noite, domingo e feriado: 100 €/h + 50 €.
 
-> 💡 **Tomada não funciona?** Eletricista com experiência em Trás-os-Montes: **[932 321 892](tel:+351932321892)** — diagnóstico rápido, arranjo com garantia escrita.
+> 💡 **Tomada não funciona?** Eletricista com experiência em Trás-os-Montes: **[932 321 892](tel:+351932321892)** — diagnóstico rápido, arranjo com fatura e garantia do fabricante nos equipamentos e peças.
 
 ## 🔍 Diagnóstico Completo Passo a Passo
 
@@ -463,7 +463,7 @@ Na maioria dos casos, tomada que não funciona tem **causa identificável e solu
 - Sinais de queimadura ou cheiro
 - Várias tomadas não funcionam
 - Não tem experiência com eletricidade
-- Quer garantia profissional
+- Quer garantia do fabricante nos equipamentos e peças
 
 **SEGURANÇA:**
 ⚠️ SEMPRE desligue o disjuntor antes de trabalhar 
@@ -481,7 +481,7 @@ Na maioria dos casos, tomada que não funciona tem **causa identificável e solu
 ✅ Diagnóstico rápido Atendimento prioritário 
 ✅ Arranjo imediata 
 ✅ Materiais de qualidade em stock 
-✅ Garantia 1 ano no serviço 
+✅ Os equipamentos e peças têm a garantia do fabricante.
 ✅ Preços transparentes 
 ✅  
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região

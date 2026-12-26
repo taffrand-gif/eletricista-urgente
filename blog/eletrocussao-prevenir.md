@@ -10,7 +10,7 @@ keywords: ["eletrocussão", "choque elétrico", "segurança elétrica", "disjunt
 
 # Eletrocussão Prevenir: Segurança Elétrica Casa e Trabalho
 
-**Medo choques elétricos? Crianças em casa? Quer segurança máxima?** Eletrocussão **mata 10-20 pessoas/ano Portugal** - prevenível 90% casos. Disjuntor diferencial 30mA obrigatório, não mexer quadro elétrico, água longe eletricidade, tomadas protegidas. Neste guia crítico segurança, explicamos riscos eletrocussão, prevenção eficaz, primeiros socorros, normas e como garantir instalação 100% segura.
+**Medo choques elétricos? Crianças em casa? Quer segurança máxima?** Eletrocussão **mata 10-20 pessoas/ano Portugal** - prevenível 90% casos. Disjuntor diferencial 30mA obrigatório, não mexer quadro elétrico, água longe eletricidade, tomadas protegidas. Neste guia crítico segurança, explicamos riscos eletrocussão, prevenção eficaz, primeiros socorros, normas e como prevenir acidentes elétricos.
 
 ## ⚡ O Que É Eletrocussão
 
@@ -274,7 +274,7 @@ keywords: ["eletrocussão", "choque elétrico", "segurança elétrica", "disjunt
 
 **NUNCA tocar vítima diretamente**:
 - Ainda pode estar energizada
-- Você também leva choque
+- Pode também sofrer um choque elétrico
 - **Desligar corrente primeiro**
 
 **Ações**:
@@ -486,7 +486,7 @@ keywords: ["eletrocussão", "choque elétrico", "segurança elétrica", "disjunt
 - Terra normalizada
 - Tomadas segurança
 - Certificado conformidade
-- Garantia 2 anos
+- Garantia do fabricante
 
 ## [Secção removida — testemunhos/exemplos inventados proibidos por R11]
 - Teste disjuntor diferencial

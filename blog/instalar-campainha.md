@@ -472,12 +472,12 @@ Instalar uma campainha é **simples e acessível**, especialmente modelos sem fi
 
 **💬 WhatsApp: [Clique aqui](https://wa.me/351932321892?text=Olá%2C%20quero%20instalar%20uma%20campainha.%20Podem%20ajudar%3F)**
 
-**✅ Garantias :**
+**✅ Garantias dos fabricantes**
 - eletricistas com experiência com 
 - Instalação rápida (30 min a 3 horas)
 - Materiais de qualidade
 - Teste completo
-- Garantia de 1 ano no trabalho
+- Os equipamentos e peças têm a garantia do fabricante.
 - Orçamento transparente
 
 **Nunca mais perca visitas. Instale campainha hoje.**

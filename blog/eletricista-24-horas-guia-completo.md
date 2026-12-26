@@ -260,7 +260,7 @@ Avaria elétrica no meio da noite? Sem corrente num domingo? Este guia completo 
 
 ### PASSO 1: Ligação (atendimento prioritário)
 
-**Você liga:** 932 321 892
+**Ligue para:** 932 321 892
 
 **Atendemos:** Atendimento prioritário, pessoa real
 
@@ -292,7 +292,7 @@ Avaria elétrica no meio da noite? Sem corrente num domingo? Este guia completo 
 - Material estimado: 20-50€
 - **Total estimado: 100-300€**
 
-**Você decide:** Aceita ou não
+**Decide:** Aceita ou não
 
 **Duração:** 1-2 minutos
 
@@ -304,7 +304,7 @@ Avaria elétrica no meio da noite? Sem corrente num domingo? Este guia completo 
 - SMS com hora prevista
 - Contacto direto técnico
 
-**Você recebe SMS:**
+**Recebe uma SMS:**
 "João a caminho. Chegada prevista 22h35. Viatura XX-00-XX. Tel: 932 321 892"
 
 ### PASSO 5: Chegada e Diagnóstico
@@ -315,7 +315,7 @@ Avaria elétrica no meio da noite? Sem corrente num domingo? Este guia completo 
 - Confirma orçamento exato
 - Explica o que vai fazer
 
-**Você aprova:** Preço final antes de começar
+**Aprova:** Preço final antes de começar
 
 **Duração diagnóstico:** 10-20 minutos
 
@@ -333,7 +333,7 @@ Avaria elétrica no meio da noite? Sem corrente num domingo? Este guia completo 
 
 **Recebe:**
 - Fatura detalhada
-- garantia por escrito
+- garantia do fabricante
 - Conselhos prevenção
 - Contacto follow-up
 
@@ -395,11 +395,11 @@ Avaria elétrica no meio da noite? Sem corrente num domingo? Este guia completo 
 ### 5. Posso agendar para hora específica?
 **Sim**, mas urgências reais têm prioridade. Se agendar 10h e houver urgência às 9h30, pode atrasar 30-60 min.
 
-### 6. Dão garantia em arranjos noturnos?
-**Sim, 12 meses** igual a dias úteis. Se problema voltar, arranjamos grátis.
+### 6. Que garantia têm os equipamentos e peças?
+Os equipamentos e peças têm a garantia do fabricante.
 
 ### 7. Aceitam cartão de crédito?
-**Não no local**, mas aceitamos MB Way (instantâneo) ou transferência bancária.
+**Sim.** Pagamento em dinheiro, Multibanco, MB Way, transferência bancária ou cartão. Fatura com NIF.
 
 ## Artigos Relacionados
 
@@ -416,7 +416,7 @@ Avaria elétrica no meio da noite? Sem corrente num domingo? Este guia completo 
 ✅ Resposta  por telefone
 ✅ Equipamento completo na viatura
 ✅ Preços transparentes
-✅ garantia por escrito
+✅ garantia do fabricante
 ✅ Atendimento 24h/7d/7 dias
 
 **WhatsApp:** [Urgência elétrica](https://wa.me/351932321892?text=Urgência elétrica! Preciso ajuda)

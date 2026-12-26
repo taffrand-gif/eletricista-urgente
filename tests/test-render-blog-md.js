@@ -8,7 +8,7 @@ const { execFileSync, spawnSync } = require('node:child_process');
 
 const repo = path.resolve(__dirname, '..');
 const script = path.join(repo, 'scripts', 'render-blog-md.js');
-const { auditConformity } = require(script);
+const { auditConformity, normalizeWarrantyPayment } = require(script);
 const fixture = path.join(repo, 'tests', 'fixtures', 'blog-safe.md');
 const unsafeFixture = path.join(repo, 'tests', 'fixtures', 'blog-unsafe.md');
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'eu-blog-render-'));
@@ -42,6 +42,18 @@ try {
   assert.match(html, /"@type":"Service"/);
   assert.match(html, /"@type":"FAQPage"/);
   assert.match(html, /"@type":"HowTo"/);
+  const paymentSource = 'Sim, 2 anos garantia e fatura com NIF. MB Way e cartão aceites.';
+  const payment = normalizeWarrantyPayment(paymentSource);
+  assert.match(payment, /Aceitamos dinheiro, Multibanco, MB Way, transferência bancária e cartão/);
+  assert.match(payment, /A garantia dos equipamentos e peças é a do fabricante/);
+  assert.equal(normalizeWarrantyPayment(payment), payment, 'warranty/payment normalization must be idempotent');
+  assert.match(normalizeWarrantyPayment('Philips: 5 anos garantia.'), /garantia do fabricante \(5 anos\)/);
+  assert.match(normalizeWarrantyPayment('Osram: 3 anos garantia.'), /garantia do fabricante \(3 anos\)/);
+  assert.match(normalizeWarrantyPayment('Garantia de 2 anos no serviço.'), /Os equipamentos e peças têm a garantia do fabricante/);
+  for (const forbidden of ['garantia escrita', 'garantia por escrito', 'garantia de 2 anos mão de obra', '2 anos garantia']) {
+    assert.ok(auditConformity(forbidden).some((f) => f.label === 'promesse de garantie commerciale'), `must reject: ${forbidden}`);
+  }
+  assert.ok(!auditConformity('Os equipamentos e peças têm a garantia do fabricante.').length);
   assert.doesNotMatch(html, /Relatos de intervenção verificados/);
   assert.doesNotMatch(html, /Maria S\.|exemplo real|relatório técnico|certificad[oa] em|resposta prioritária/i);
 
