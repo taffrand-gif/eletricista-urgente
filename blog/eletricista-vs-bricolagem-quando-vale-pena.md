@@ -454,7 +454,7 @@ Custo profissional (50-200€) é SEMPRE menor que:
 
 **Contacto: 321 892**
 
-✅ Seguro RC 100.000€
+✅ Seguro RC 50.000€
 ✅ 15+ anos experiência
 ✅ Preços transparentes
 ✅ Garantia do fabricante

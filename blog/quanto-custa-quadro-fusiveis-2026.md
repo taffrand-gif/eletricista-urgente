@@ -92,7 +92,7 @@ Quadros com fusíveis não cumprem RTIEBT (Regras Técnicas Instalações Elétr
 ✅ Limpeza área trabalho
 
 **Garantia do fabricante:**
-✅ 5 anos material + mão obra
+✅ Garantia do fabricante nos equipamentos e peças
 ✅ 10 anos quadro (fabricante)
 
 ## Antes e Depois: O Que Muda
