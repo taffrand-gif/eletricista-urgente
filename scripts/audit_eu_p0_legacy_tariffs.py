@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Audit the EU P0 116-page pilot for legacy fixed travel fees and tariffs.
+"""Audit the EU P0 108-source pilot for legacy fixed travel fees and tariffs.
 
 Scans each page as raw HTML, body-visible text, head metadata, text-bearing
 attributes, and JSON-LD strings. With --base-url, the same layers are scanned
@@ -25,7 +25,7 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_MANIFEST = ROOT / "tests" / "fixtures" / "eu-p0-116-pages.csv"
-PILOT_SIZE = 116
+PILOT_SIZE = 108
 
 # The legacy amounts are old travel/exit fees. The amount may come before or
 # after the fee term, with spaces, punctuation, plural nouns, or a currency word.

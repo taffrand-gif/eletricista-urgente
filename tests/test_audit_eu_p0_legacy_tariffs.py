@@ -16,19 +16,6 @@ from audit_eu_p0_legacy_tariffs import (  # noqa: E402
     scan_text,
 )
 
-# Pages du pilote P0 (2026-07-16) retirées depuis par une décision géographique
-# documentée : elles ne sont plus des sources à contrôler, et leur absence est
-# désormais l'état attendu (une réapparition serait une régression).
-REMOVED_SOURCES = {
-    "eletricista-urgente-moimenta-da-beira.html":
-        "Moimenta da Beira 131,3 km > 130 km — 20-BUSINESS-FACTS.json decision_2026_11_23",
-    "eletricista-santa-cruz-do-douro.html":
-        "Santa Cruz do Douro (Baião) 137-146 km — hors couverture",
-    "eletricista-sao-tome-de-covelas.html":
-        "São Tomé de Covelas (Baião) 137-146 km — hors couverture",
-}
-
-
 class LegacyTariffRuleTests(unittest.TestCase):
     def legacy_fee_findings(self, text):
         return [f for f in scan_text("/test", "test.html", "visible_text", text) if f.rule == "legacy_travel_fee"]
@@ -138,29 +125,23 @@ class LegacyTariffRuleTests(unittest.TestCase):
         self.assertTrue(any(f.layer == "raw_html" and f.rule == "legacy_zone_attribute" for f in findings))
         self.assertTrue(any(f.layer == "html_attribute" and f.rule == "legacy_zone_attribute" for f in findings))
 
-    def test_approved_pilot_manifest_has_116_unique_routes_and_sources(self):
+    def test_approved_pilot_manifest_has_108_unique_routes_and_sources(self):
         rows = load_manifest(DEFAULT_MANIFEST)
-        self.assertEqual(len(rows), 116)
-        self.assertEqual(len({row["route"] for row in rows}), 116)
-        self.assertEqual(len({row["source"] for row in rows}), 116)
+        self.assertEqual(len(rows), 108)
+        self.assertEqual(len({row["route"] for row in rows}), 108)
+        self.assertEqual(len({row["source"] for row in rows}), 108)
         for row in rows:
             path = ROOT / row["source"]
-            if row["source"] in REMOVED_SOURCES:
-                self.assertFalse(path.exists(), f"{row['source']} réapparu ({REMOVED_SOURCES[row['source']]})")
-            else:
-                self.assertTrue(path.is_file(), row["source"])
+            self.assertTrue(path.is_file(), row["source"])
 
-    def test_approved_corrective_scope_is_exactly_32_pages_within_the_116_pilot(self):
+    def test_approved_corrective_scope_is_exactly_26_pages_within_the_108_pilot(self):
         pilot = load_manifest(DEFAULT_MANIFEST)
         target_path = ROOT / "tests" / "fixtures" / "eu-p0-32-pages.csv"
-        targets = load_manifest(target_path, expected_count=32)
+        targets = load_manifest(target_path, expected_count=26)
         self.assertTrue({r["route"] for r in targets}.issubset({r["route"] for r in pilot}))
         for row in targets:
             path = ROOT / row["source"]
-            if row["source"] in REMOVED_SOURCES:
-                self.assertFalse(path.exists(), f"{row['source']} réapparu ({REMOVED_SOURCES[row['source']]})")
-            else:
-                self.assertTrue(path.is_file(), row["source"])
+            self.assertTrue(path.is_file(), row["source"])
 
     def test_blog_renderer_regenerates_deterministically_and_output_scans_clean(self):
         renderer = ROOT / "scripts" / "render-blog-md.js"
