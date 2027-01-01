@@ -6,6 +6,8 @@ date: "2026-03-04"
 lastmod: "2026-09-10"
 author: ""
 excerpt: "Tomada não funciona em Trás-os-Montes? 8 causas (disjuntor, tomada queimada, cabo partido) e arranjo a 70 €/h, com orçamento por escrito antes da intervenção."
+metaTitle: "Tomada não funciona: 8 causas e o que verificar"
+metaDescription: "Tomada não funciona? Verifique o disjuntor, a ficha e as ligações, conheça as 8 causas e saiba quando pedir ajuda a um eletricista."
 keywords: ["tomada não funciona", "tomada sem corrente", "tomada queimada", "arranjar tomada", "eletricista Bragança", "tomada avariada", "tomada não funciona Trás-os-Montes"]
 priority: "HIGH DEMAND"
 description: "Tomada não funciona em Trás-os-Montes? 8 causas (disjuntor, tomada queimada, cabo partido) e arranjo a 70 €/h, com orçamento por escrito antes da intervenção."

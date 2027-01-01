@@ -5,6 +5,8 @@ category: "Guias Técnicos"
 date: "2026-03-04"
 author: ""
 excerpt: "Precisa escolher cabo elétrico? Descubra os tipos (H05VV-F, H07RN-F, etc.), secções (1,5mm², 2,5mm², 4mm²) e aplicações. Guia completo com tabelas e recomendações."
+metaTitle: "Tipos de cabos: qual usar em cada casa?"
+metaDescription: "Tipos de cabos: compare a secção e o uso de H05VV-F, H07RN-F e cobre em tomadas, iluminação e exteriores. Saiba como escolher com segurança."
 keywords: ["tipos cabos elétricos", "cabo H05VV-F", "secção cabo", "escolher cabo", "eletricista Bragança", "cabo elétrico casa"]
 priority: "TRENDING"
 ---

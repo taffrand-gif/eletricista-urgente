@@ -46,12 +46,13 @@ function normalizeWarrantyPayment(source) {
   return source;
 }
 function parseArgs(argv) {
-  const args = { source: 'blog', outDir: 'blog', dryRun: false };
+  const args = { source: 'blog', outDir: 'blog', dryRun: false, metadataOnly: false };
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
     if (arg === '--source') args.source = argv[++i];
     else if (arg === '--out-dir') args.outDir = argv[++i];
     else if (arg === '--dry-run') args.dryRun = true;
+    else if (arg === '--metadata-only') args.metadataOnly = true;
     else if (arg === '--help') args.help = true;
     else throw new Error(`Argument inconnu: ${arg}`);
   }
@@ -63,6 +64,7 @@ function help() {
   console.log(`Usage: node scripts/render-blog-md.js [options]\n\n` +
     `  --source <fichier|dossier>  Source Markdown (défaut: blog)\n` +
     `  --out-dir <dossier>        Sortie HTML (défaut: blog)\n` +
+    `  --metadata-only            Patche title/meta/OG sur le HTML existant\n` +
     `  --dry-run                  Valide sans écrire\n\n` +
     `Le renderer refuse tout contenu contraire à AGENTS.md. Un dossier de plus de ` +
     `${BATCH_LIMIT} sources est refusé afin de respecter R15.`);
@@ -421,6 +423,60 @@ function jsonLd(value) {
   return `<script type="application/ld+json">${JSON.stringify(value).replace(/<\//g, '<\\/')}</script>`;
 }
 
+function metadataValues(frontmatter, title, answer) {
+  const metaTitle = stripMarkdown(frontmatter.metaTitle || title);
+  const metaDescription = String(frontmatter.metaDescription || (answer.length <= 160 ? answer : `${answer.slice(0, 156).replace(/\s+\S*$/, '')}…`));
+  if (frontmatter.metaTitle && (metaTitle.length < 25 || metaTitle.length > 60)) {
+    throw new Error(`metaTitle: 25-60 caractères attendus, trouvé ${metaTitle.length}`);
+  }
+  if (frontmatter.metaDescription && (metaDescription.length < 120 || metaDescription.length > 155)) {
+    throw new Error(`metaDescription: 120-155 caractères attendus, trouvé ${metaDescription.length}`);
+  }
+  return { metaTitle, metaDescription };
+}
+
+function htmlAttribute(tag, name) {
+  const key = name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const match = tag.match(new RegExp(`\\b${key}\\s*=\\s*(?:"([^"]*)"|'([^']*)')`, 'i'));
+  return match ? (match[1] ?? match[2]) : null;
+}
+
+function patchMetadata(source, metaTitle, metaDescription) {
+  const end = source.lastIndexOf('</head>');
+  if (end < 0) throw new Error('</head> absent');
+  let head = source.slice(0, end);
+  const titleTags = head.match(/<title\b[^>]*>[\s\S]*?<\/title>/gi) || [];
+  if (titleTags.length !== 1) throw new Error(`title: 1 attendu, trouvé ${titleTags.length}`);
+  head = head.replace(titleTags[0], `<title>${escapeHtml(metaTitle)}</title>`);
+  const tags = head.match(/<meta\b[^>]*>/gi) || [];
+  const values = { description: metaDescription, 'og:title': metaTitle, 'og:description': metaDescription };
+  for (const [name, value] of Object.entries(values)) {
+    const matches = tags.filter((tag) => (htmlAttribute(tag, 'name') || htmlAttribute(tag, 'property')) === name);
+    if (matches.length !== 1 || htmlAttribute(matches[0], 'content') === null) {
+      throw new Error(`meta ${name}: 1 balise avec content attendue`);
+    }
+    const tag = matches[0];
+    const updated = tag.replace(/\bcontent\s*=\s*(?:"[^"]*"|'[^']*')/i, (attr) => {
+      const quote = attr.includes('"') ? '"' : "'";
+      return `content=${quote}${escapeHtml(value)}${quote}`;
+    });
+    head = head.replace(tag, updated);
+  }
+  return head + source.slice(end);
+}
+
+function renderMetadata(parsed, outDir) {
+  const { data: frontmatter } = normalizeWarrantyPayment(parsed);
+  if (!frontmatter.title || !frontmatter.date) throw new Error('frontmatter title/date manquant');
+  if (!frontmatter.metaTitle || !frontmatter.metaDescription) throw new Error('metaTitle/metaDescription requis');
+  const title = stripMarkdown(frontmatter.title);
+  const { metaTitle, metaDescription } = metadataValues(frontmatter, title, '');
+  const slug = slugify(frontmatter.slug || path.basename(frontmatter.__source, '.md'));
+  if (!slug) throw new Error('slug vide');
+  const target = path.join(outDir, `${slug}.html`);
+  return { slug, html: patchMetadata(fs.readFileSync(target, 'utf8'), metaTitle, metaDescription) };
+}
+
 function renderPage(parsed, repoRoot) {
   const { data: frontmatter, body: rawBody } = normalizeWarrantyPayment(parsed);
   if (!frontmatter.title) throw new Error('frontmatter title manquant');
@@ -439,17 +495,17 @@ function renderPage(parsed, repoRoot) {
   const canonical = `${DOMAIN}/blog/${slug}`;
   const schemas = makeSchemas({ title, description: answer, slug, date: String(frontmatter.date), faq, howTo, repoRoot });
   const articleHtml = markdownToHtml(body);
-  const metaDescription = answer.length <= 160 ? answer : `${answer.slice(0, 156).replace(/\s+\S*$/, '')}…`;
+  const { metaTitle, metaDescription } = metadataValues(frontmatter, title, answer);
 
   return { slug, html: `<!DOCTYPE html>
 <html lang="pt-PT">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${escapeHtml(frontmatter.metaTitle || title)}</title>
+  <title>${escapeHtml(metaTitle)}</title>
   <meta name="description" content="${escapeHtml(metaDescription)}">
   <link rel="canonical" href="${canonical}">
-  <meta property="og:title" content="${escapeHtml(title)}">
+  <meta property="og:title" content="${escapeHtml(metaTitle)}">
   <meta property="og:description" content="${escapeHtml(metaDescription)}">
   <meta property="og:type" content="article">
   <meta property="og:url" content="${canonical}">
@@ -518,6 +574,12 @@ function main() {
   const blocked = [];
   for (const file of files) {
     try {
+      if (args.metadataOnly) {
+        const parsed = parseFrontmatter(fs.readFileSync(file, 'utf8'));
+        parsed.data.__source = file;
+        rendered.push({ file, ...renderMetadata(parsed, outDir) });
+        continue;
+      }
       const source = normalizeWarrantyPayment(fs.readFileSync(file, 'utf8'));
       const findings = auditConformity(source);
       if (findings.length) {

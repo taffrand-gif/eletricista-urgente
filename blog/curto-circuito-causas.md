@@ -5,6 +5,8 @@ category: "Segurança Elétrica"
 date: "2026-03-04"
 author: ""
 excerpt: "Curto-circuito em casa? Descubra as 10 causas principais, como prevenir e agir em emergência. Guia completo de segurança elétrica para Trás-os-Montes."
+metaTitle: "Curto circuito na tomada o que fazer: 10 causas"
+metaDescription: "Curto circuito na tomada o que fazer? Desligue o circuito se for seguro, veja as 10 causas e os passos de prevenção antes de voltar a ligar."
 keywords: "curto circuito, disjuntor desarma, problema eletrico, incendio eletrico, eletricista braganca, seguranca eletrica"
 priority: "CRITICAL"
 ---

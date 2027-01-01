@@ -5,6 +5,8 @@ category: "Segurança Elétrica"
 date: "2026-03-04"
 author: ""
 excerpt: "Usar extensão elétrica errado causa 30% dos incêndios domésticos! Descubra as 10 regras de segurança, potência máxima (2.300W), quando NÃO usar e como escolher extensão certificada em Trás-os-Montes."
+metaTitle: "Extensão com fusível para que serve: regras e segurança"
+metaDescription: "Extensão com fusível para que serve? Entenda a proteção do fusível, a potência máxima e a secção do cabo. Veja as 10 regras de segurança em casa."
 keywords: ["extensão elétrica", "extensão segura", "tripla elétrica", "sobrecarga elétrica", "incêndio elétrico", "eletricista Trás-os-Montes", "extensão certificada", "segurança elétrica"]
 priority: "HIGH DEMAND"
 ---
