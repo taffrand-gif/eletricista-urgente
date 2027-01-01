@@ -1466,6 +1466,7 @@
     }
   ],
   "redirects": [
+    {"source": "/", "has": [{"type": "host", "value": "www.eletricista-urgente.pt"}], "destination": "https://eletricista-urgente.pt/", "statusCode": 301},
     {"source": "/blog/curto-circuito", "destination": "/blog/curto-circuito-causas", "statusCode": 301},
     {"source": "/blog/curto-circuito.html", "destination": "/blog/curto-circuito-causas", "statusCode": 301},
     {"source": "/blog/alarme-incendio-obrigatorio", "statusCode": 410, "destination": "/"},
