@@ -1,0 +1,217 @@
+{
+ "site": "eletricista-urgente",
+ "version": "20270101",
+ "root": ".",
+ "phone": "+351932321892",
+ "phone_fmt": "+351 932 321 892",
+ "wa": "351932321892",
+ "pages": {
+  "/": {
+   "direct": "Sem luz, curto-circuito ou disjuntor a disparar? A Norte Reparos atende pedidos de eletricista urgente em Trás-os-Montes com atendimento telefónico 24h/24. O orçamento é escrito antes da intervenção: 70 €/hora TTC em dias úteis, 100 €/hora fora do horário.",
+   "faqs": [
+    {
+     "q": "Como descrever uma avaria elétrica urgente ao telefone?",
+     "a": "Diga a localidade e a morada, descreva o que aconteceu (sem luz na casa toda, disjuntor a disparar, cheiro a queimado) e indique desde quando. Se houver fumo ou chamas, desligue o quadro e ligue o 112 primeiro. Com estes dados, a equipa confirma a chegada por telefone e apresenta o orçamento por escrito antes de intervir."
+    }
+   ]
+  },
+  "blog/cabo-eletrico-tipos": {
+   "direct": "Os cabos elétricos dividem-se sobretudo em flexíveis (H05VV-F) e rígidos (H07V-U ou H07V-K), consoante o isolamento e o uso. Em casa, a secção decide: 1,5 mm² para iluminação, 2,5 mm² para tomadas e 4 mm² ou mais para circuitos potentes.",
+   "faqs": [
+    {
+     "q": "Qual a diferença entre cabo flexível e rígido?",
+     "a": "O cabo flexível é formado por muitos fios finos, o que lhe dá mais elasticidade, e usa-se em aparelhos, extensões e ligações onde o cabo se move. O cabo rígido (condutor de um só fio) é indicado para instalações fixas em tubos ou roços na parede, nas secções de 1,5 mm² para iluminação e 2,5 mm² para tomadas. A escolha depende do uso, do local e da norma."
+    }
+   ]
+  },
+  "blog/curto-circuito-causas": {
+   "direct": "Perante um curto-circuito, corte primeiro a energia do circuito no quadro e não volte a ligar. Não toque em fios descobertos nem use água. Se houver fumo, chamas ou cheiro forte, desligue o quadro geral e chame ajuda.",
+   "faqs": [
+    {
+     "q": "O que fazer se a tomada entra em curto-circuito?",
+     "a": "Desligue o disjuntor ou o diferencial que protege esse circuito e retire a ficha com as mãos secas. Não volte a usar a tomada até um eletricista a abrir e verificar os bornes, os fios e a caixa. Se houver cheiro a queimado, fumo ou marcas de queimadura na parede, mantenha o circuito desligado e peça intervenção urgente."
+    }
+   ]
+  },
+  "blog/disjuntor-dispara-noite-causas-solucoes": {
+   "direct": "Quando o disjuntor dispara à noite, as causas mais frequentes são termoacumulador, aquecimento ou outros aparelhos que arrancam em simultâneo, além de ligações soltas e diferenciais sensíveis à humidade. Não rearme várias vezes seguidas: a causa tem de ser encontrada.",
+   "faqs": [
+    {
+     "q": "Porque é que o quadro elétrico dispara mais à noite?",
+     "a": "À noite costumam ligar-se ao mesmo tempo os aparelhos de maior consumo, como o termoacumulador, o aquecimento e o forno, o que pode ultrapassar a potência de um circuito ou a potência contratada. Também é quando a casa está mais ocupada. Se o diferencial dispara só à noite, pode haver uma fuga agravada pela humidade. Evite rearmar repetidamente: um eletricista localiza a causa."
+    }
+   ]
+  },
+  "blog/eletricista-urgente-braganca-24h-premium": {
+   "direct": "Em Bragança, um eletricista urgente trata de falta de luz, curtos-circuitos e disjuntores a disparar. A Norte Reparos tem atendimento telefónico 24h/24. A deslocação custa 30 € em dias úteis e 50 € fora do horário útil, com orçamento por escrito antes.",
+   "faqs": [
+    {
+     "q": "Como pedir um eletricista urgente em Bragança?",
+     "a": "Ligue ou envie WhatsApp para a Norte Reparos e indique a localidade dentro do concelho de Bragança, o que aconteceu e desde quando. Se for falta de luz na casa toda, diga se os vizinhos também estão sem energia, porque pode ser uma avaria na rede. A hora de chegada é confirmada por telefone e o orçamento é escrito antes da intervenção."
+    }
+   ]
+  },
+  "blog/extensao-eletrica-segura": {
+   "direct": "Uma extensão elétrica só é segura dentro do limite de potência indicado pelo fabricante, sem ficar enrolada e sem ligações permanentes. Nunca ligue um aquecedor ou aparelho de grande potência a uma extensão. Se a extensão aquece, desligue-a logo.",
+   "faqs": [
+    {
+     "q": "Posso ligar um aquecedor a uma extensão elétrica?",
+     "a": "Não é recomendável. Um aquecedor de grande potência, ligado junto com outros aparelhos, pode ultrapassar a capacidade da extensão e aquecer o cabo até derreter o isolamento. É uma das causas frequentes de incêndio em casa. Se a extensão aquecer ao toque ou cheirar a queimado, desligue-a imediatamente e não a volte a usar. Uma tomada fixa no circuito certo é sempre mais segura."
+    }
+   ]
+  },
+  "blog/fusivel-queima-causas": {
+   "direct": "Um fusível que queima indica que o circuito foi acima da corrente que ele protege. Desligue o circuito, descubra a causa (sobrecarga, aparelho com defeito ou curto-circuito) e troque o fusível por outro do mesmo valor. Nunca use arame nem um fusível maior.",
+   "faqs": [
+    {
+     "q": "Posso usar um fusível de valor maior para parar de queimar?",
+     "a": "Não. Um fusível maior deixa passar mais corrente do que os fios suportam, que podem aquecer, derreter o isolamento e provocar incêndio. O fusível deve ser trocado por outro com a mesma corrente indicada. Se queima sempre, o problema é a sobrecarga ou uma avaria no circuito, e não o fusível. Nunca se usa arame no lugar de um fusível. Em quadros antigos, vale a pena avaliar a troca por disjuntores."
+    }
+   ]
+  },
+  "blog/instalar-campainha": {
+   "direct": "Para ligar uma campainha com fios, um transformador baixa os 230 V para 8–24 V e alimenta o botão e o toca-campainhas. Um fio leva a tensão do transformador ao botão e outro regressa ao toca-campainhas. Corte a energia antes.",
+   "faqs": [
+    {
+     "q": "Como ligar uma campainha com transformador de 12 V?",
+     "a": "O transformador é ligado a 230 V (fase e neutro) e reduz a tensão para o circuito da campainha, normalmente entre 8 e 24 V. Da saída do transformador sai um fio até ao botão e outro do botão até ao toca-campainhas, que depois fecha o circuito pelo outro fio. Confirme na embalagem o valor do transformador e a tensão da campainha. Corte a energia antes de ligar o transformador."
+    }
+   ]
+  },
+  "blog/instalar-detetor-fumo": {
+   "direct": "O detetor de fumo deve ficar no teto ou no alto da parede, longe de cozinhas, casas de banho e vapor. Teste-o todas as semanas pelo botão e troque a bateria quando apitar periodicamente. Assim, ganha tempo para sair de casa.",
+   "faqs": [
+    {
+     "q": "Porque é que o detetor de fumo apita sem fogo?",
+     "a": "Um apito sem fogo pode ser uma bateria fraca, poeira acumulada na câmara de deteção, vapor de cozinha ou de duche, ou fumo de cozinha por perto. Teste a bateria com o botão de teste e limpe o detetor com aspiração suave. Se o apito for de um bipe curto a cada minuto, costuma ser a bateria. Siga o manual do fabricante antes de o retirar."
+    }
+   ]
+  },
+  "blog/instalar-tomada-extra": {
+   "direct": "Para instalar uma tomada extra, confirme se o circuito tem capacidade e neutro e terra na caixa. Depois, corte a energia, puxe o cabo de 2,5 mm² e ligue a nova tomada em paralelo com a existente. Não exceda a carga do circuito.",
+   "faqs": [
+    {
+     "q": "Posso colocar três tomadas no mesmo ponto?",
+     "a": "Pode ter várias tomadas ligadas no mesmo circuito, em série, desde que não ultrapasse a capacidade do cabo e do disjuntor. Mas três tomadas no mesmo ponto de parede, ligadas a um adaptador ou a fichas múltiplas, sobrecarregam esse ponto. O correto é distribuir as tomadas na parede, todas ligadas a partir da mesma ligação, com cabo de 2,5 mm², e verificar a potência total do circuito."
+    }
+   ]
+  },
+  "blog/interruptor-nao-funciona-arranjar": {
+   "direct": "Um interruptor que não liga a luz pode ter várias causas: lâmpada queimada, interruptor defeituoso, disjuntor desarmado ou um fio solto num borne. Antes de chamar eletricista, confirme a lâmpada e o disjuntor. Se o interruptor aquece ou faz faíscas, corte a energia.",
+   "faqs": [
+    {
+     "q": "Quanto tempo dura um interruptor de luz?",
+     "a": "Um interruptor dura muitos anos, mas perde fiabilidade com o uso intenso, com calor, humidade e ligações mal apertadas. Os sinais de fim de vida são o estalo forte, a faísca, o calor no plástico e a luz que já não liga. Quando um interruptor começa a dar problemas, substituí-lo por um modelo de boa qualidade é mais barato e seguro do que insistir."
+    }
+   ]
+  },
+  "blog/interruptor-nao-funciona": {
+   "direct": "Se o interruptor não liga a luz, troque primeiro a lâmpada por uma que sabe estar boa e confirme que o disjuntor está ligado. Se nada mudar, o problema está no interruptor, num fio ou no circuito e pede um eletricista.",
+   "faqs": [
+    {
+     "q": "Interruptor a fazer faíscas ao ligar, é normal?",
+     "a": "Uma pequena faísca muito leve dentro do interruptor pode acontecer, mas uma faísca visível na caixa, um estalo forte ou cheiro a queimado não são normais. Indicam ligações soltas ou um interruptor em fim de vida. Corte a energia do circuito e chame um eletricista para verificar os bornes e o estado do interruptor antes de voltar a usá-lo."
+    }
+   ]
+  },
+  "blog/lampada-pisca": {
+   "direct": "Uma lâmpada que pisca pode ser a própria lâmpada, um mau contacto no casquilho, o interruptor ou um dimmer incompatível com LED. Teste primeiro a lâmpada noutro casquilho. Se o problema continuar, a causa está na instalação e deve ser verificada.",
+   "faqs": [
+    {
+     "q": "Posso usar lâmpada LED num dimmer antigo?",
+     "a": "Não é recomendável. Os dimmers antigos foram feitos para lâmpadas incandescentes e podem não funcionar bem com LED, que pisca, apaga-se ou aquece o dimmer. Alguns dimmers modernos são indicados para LED, mas mesmo esses exigem lâmpadas reguláveis. Confirme na embalagem os dois elementos ou peça a substituição do dimmer por um compatível."
+    }
+   ]
+  },
+  "blog/ligar-placa-inducao": {
+   "direct": "Ligar uma placa de indução exige um circuito dedicado, com cabo adequado à potência da placa e disjuntor próprio, e ligação à terra. Muitas placas pedem 16 A, mas algumas pedem mais. Uma tomada normal não serve. A certificação é obrigatória.",
+   "faqs": [
+    {
+     "q": "Preciso de corrente trifásica para ligar uma placa de indução?",
+     "a": "Não necessariamente. Muitas placas funcionam em monofásico, com ligação de 230 V entre fase e neutro, se o circuito tiver a secção e o disjuntor adequados. Outras podem ligar-se a 400 V entre duas fases ou em trifásico, conforme o modelo. O que é sempre necessário é um circuito dedicado, com cabo e disjuntor certos e terra, conforme o esquema do fabricante."
+    }
+   ]
+  },
+  "blog/luz-pisca-causas-resolver": {
+   "direct": "Quando a luz pisca em toda a casa, as causas mais prováveis são uma lâmpada solta no casquilho, um contacto defeituoso, uma sobrecarga ou uma ligação fraca num borne. Se acontece em várias divisões, peça um diagnóstico: pode estar em causa o circuito.",
+   "faqs": [
+    {
+     "q": "O que significa uma luz que pisca de forma regular?",
+     "a": "Uma luz que pisca sempre com o mesmo ritmo costuma indicar uma lâmpada ou um driver LED com defeito, e não a instalação. Se piscar só nessa lâmpada, troque-a primeiro. Se o ritmo for irregular ou acontecer em várias lâmpadas ao mesmo tempo, a causa pode estar num contacto solto ou no circuito, e deve ser verificada."
+    }
+   ]
+  },
+  "blog/quadro-eletrico-antigo-modernizar": {
+   "direct": "Um quadro elétrico antigo deve ser modernizado quando não tem diferencial, quando os disjuntores disparam com frequência, quando o quadro aquece ou quando a casa foi ampliada. A modernização inclui quadro novo, diferenciais e identificação de circuitos, conforme a norma em vigor.",
+   "faqs": [
+    {
+     "q": "Vale a pena modernizar o quadro elétrico de uma casa antiga?",
+     "a": "Sim, sobretudo quando o quadro não tem diferencial ou tem fusíveis. Um quadro moderno com diferenciais de 30 mA protege as pessoas contra fugas de corrente, os disjuntores protegem os cabos e os circuitos ficam identificados. É uma segurança que vale a pena em casas com muitos anos. A modernização deve ser feita por um eletricista e com certificação."
+    }
+   ]
+  },
+  "blog/sem-luz-casa-toda": {
+   "direct": "Se a casa ficou toda sem luz, veja primeiro se os vizinhos também estão sem energia: se sim, é avaria na rede e deve ligar para a distribuidora. Se só a sua casa está às escuras, veja o disjuntor geral e o diferencial.",
+   "faqs": [
+    {
+     "q": "Como saber se a falta de luz é da minha casa ou da rua?",
+     "a": "Veja as luzes dos vizinhos ou pergunte-lhes. Se estiverem também às escuras, a avaria é na rede pública e o contacto é a distribuidora de energia. Se os vizinhos têm luz, o problema está na sua instalação: verifique o quadro, o disjuntor geral e o diferencial. Se nada parece desarmado, um eletricista tem de medir a entrada de energia."
+    }
+   ]
+  },
+  "blog/tomada-faisca-perigo": {
+   "direct": "Uma tomada a fazer faíscas é um perigo real: desligue o disjuntor desse circuito e não a volte a usar. A causa mais comum é um contacto solto entre a ficha e a tomada, ou um borne mal apertado, que aquece e queima.",
+   "faqs": [
+    {
+     "q": "Devo substituir todas as tomadas de uma casa com 30 anos?",
+     "a": "Não é obrigatório trocar todas, mas vale a pena inspecionar as que aquecem, fazem faíscas ou já não seguram bem a ficha. Em casas antigas, o mais importante é verificar a terra, os diferenciais do quadro e o estado dos bornes. Uma verificação por eletricista mostra o que está em risco antes de haver um problema sério."
+    }
+   ]
+  },
+  "blog/tomada-nao-funciona": {
+   "direct": "Se uma tomada não funciona, teste outro aparelho que sabe estar bom e veja se o disjuntor desse circuito está ligado. Se nada funciona, o problema está na tomada, na ligação ou no cabo e deve ser verificado por um eletricista.",
+   "faqs": [
+    {
+     "q": "Tomada funciona mas o aparelho não liga, porquê?",
+     "a": "Se a tomada alimenta outro aparelho sem problema, a causa está provavelmente no aparelho, na ficha, no cabo ou no fusível interno desse aparelho. Experimente outro aparelho na mesma tomada para confirmar. Se a tomada funciona com outros aparelhos, a instalação está bem e o eletricista deve ser chamado para o aparelho, ou para um diagnóstico se houver dúvidas."
+    }
+   ]
+  },
+  "concelhos/armamar": {
+   "direct": "Em Armamar, a Norte Reparos faz eletricista urgente com atendimento telefónico 24h/24. A deslocação custa 30 € em dias úteis (09:00–18:00) e 50 € à noite, fins de semana e feriados, e a mão de obra custa 70 €/hora TTC em dias úteis.",
+   "faqs": [
+    {
+     "q": "As freguesias de Armamar pagam o mesmo preço?",
+     "a": "Sim. Em toda a área de Armamar, incluindo Fontelo, Folgosa, Vacalar e São Cosmado, a deslocação é única, de 30 € nos dias úteis das 09:00 às 18:00, e de 50 € à noite, aos fins de semana e feriados. A mão de obra custa 70 €/hora TTC em dias úteis e 100 €/hora fora desse horário. Valores TTC, IVA incluído, com orçamento escrito antes da intervenção."
+    }
+   ]
+  },
+  "concelhos/chaves": {
+   "direct": "Em Chaves, a Norte Reparos responde a pedidos de eletricista urgente com atendimento telefónico 24h/24. A deslocação é de 30 € em dias úteis (09:00–18:00) e de 50 € à noite, fins de semana e feriados. O orçamento é escrito antes.",
+   "faqs": [
+    {
+     "q": "Passam fatura de um serviço de eletricista urgente em Chaves?",
+     "a": "Sim. A Norte Reparos emite fatura para todos os serviços, com os valores TTC, IVA incluído. O orçamento é escrito antes de qualquer intervenção e indica a mão de obra e a deslocação, com os materiais quando existam. Para receber a fatura, basta indicar o NIF no primeiro contacto por telefone ou WhatsApp."
+    }
+   ]
+  },
+  "villages/lamego-penude": {
+   "direct": "Em Penude, no concelho de Lamego, a Norte Reparos faz eletricista urgente, com atendimento telefónico 24h/24. A deslocação é confirmada por telefone no primeiro contacto e o orçamento é escrito antes da intervenção, com os valores TTC, IVA incluído.",
+   "faqs": [
+    {
+     "q": "Como marcar um eletricista urgente em Penude?",
+     "a": "Ligue ou envie WhatsApp para a Norte Reparos e indique que é em Penude, no concelho de Lamego, com a morada e o que aconteceu. A hora de chegada e a deslocação são confirmadas por telefone, conforme a situação. O orçamento é escrito antes da intervenção, com valores TTC, IVA incluído. Para curtos-circuitos ou falta de luz, descreva primeiro a situação."
+    }
+   ]
+  },
+  "villages/mirandela-vila-nova-das-patas": {
+   "direct": "Em Vila Nova das Patas, no concelho de Mirandela, a Norte Reparos faz eletricista urgente com atendimento telefónico 24h/24. Ligue ou envie WhatsApp, indique a morada e a avaria, e confirme a deslocação e o orçamento escrito antes da intervenção.",
+   "faqs": [
+    {
+     "q": "Como pedir um eletricista urgente em Vila Nova das Patas?",
+     "a": "Ligue ou envie WhatsApp para a Norte Reparos e indique que é em Vila Nova das Patas, no concelho de Mirandela, com a morada e a descrição da avaria. A deslocação é confirmada por telefone e o orçamento é escrito antes da intervenção, com valores TTC, IVA incluído. Se houver fumo, cheiro a queimado ou falta de luz total, desligue o quadro e explique ao telefone."
+    }
+   ]
+  }
+ }
+}
