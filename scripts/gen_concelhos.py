@@ -19,7 +19,7 @@ DATA = os.path.join(REPO, "data")
 OUT = os.path.join(REPO, "concelhos")
 BASE = "https://eletricista-urgente.pt"
 TEL = "+351 932 321 892"
-TEL_RAW = "932321892"
+TEL_RAW = "+351932321892"
 HUB = "Macedo de Cavaleiros"
 
 def page(c, locs):
