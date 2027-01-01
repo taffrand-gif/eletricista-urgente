@@ -5,6 +5,8 @@ category: "Modernização Elétrica"
 date: "2026-03-04"
 author: ""
 excerpt: "Quadro elétrico com  é perigoso! Descubra os 8 sinais de que precisa modernizar, benefícios (segurança +90%, disjuntor diferencial), custos em Trás-os-Montes (€300-800)."
+metaTitle: "Quadro de luz antigo: 8 sinais e o que pedir"
+metaDescription: "Quadro de luz antigo? Conheça os 8 sinais de que precisa modernizar, as proteções em falta e o que pedir no orçamento por escrito."
 
 priority: "HIGH DEMAND"
 ---

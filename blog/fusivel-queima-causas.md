@@ -5,6 +5,8 @@ category: "Problemas Elétricos"
 date: "2026-03-04"
 author: ""
 excerpt: "Fusível queima constantemente? Descubra as 10 causas principais e como substituir com segurança. Guia completo para Trás-os-Montes."
+metaTitle: "Fusível queimado como resolver: causas e segurança"
+metaDescription: "Fusível queimado como resolver? Desligue a corrente e confira a lâmpada, o contacto e o equipamento. Veja as 10 causas antes de trocar o fusível."
 keywords: "fusivel queima, fusivel salta, trocar fusivel, quadro eletrico, eletricista braganca, sobrecarga eletrica"
 priority: "HIGH DEMAND"
 ---

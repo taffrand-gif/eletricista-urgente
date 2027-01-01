@@ -5,6 +5,8 @@ category: "Problemas Elétricos"
 date: "2026-03-04"
 author: ""
 excerpt: "Lâmpada a piscar ou tremulicar? Descubra as 7 causas principais (lâmpada defeituosa 40%, mau contacto 25%, problema no interruptor 15%) e como resolver. Guia completo para Trás-os-Montes."
+metaTitle: "Luzes a piscar em casa? 7 causas e como verificar"
+metaDescription: "Luzes a piscar em casa? Confira a lâmpada LED, o contacto e o interruptor, e veja as 7 causas com passos seguros para encontrar a origem."
 keywords: ["lâmpada pisca", "luz tremula", "lâmpada intermitente", "eletricista Bragança", "problema iluminação", "luz pisca-pisca"]
 priority: "HIGH DEMAND"
 ---

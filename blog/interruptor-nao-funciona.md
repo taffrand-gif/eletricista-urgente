@@ -5,6 +5,8 @@ category: "Problemas Elétricos"
 date: "2026-03-04"
 author: ""
 excerpt: "Interruptor não liga a luz ou está partido? Descubra as 7 causas principais (desde lâmpada queimada até interruptor avariado) e como arranjar. Guia completo com segurança."
+metaTitle: "Interruptor nao liga a luz: 7 causas e como testar"
+metaDescription: "Interruptor nao liga a luz? Verifique a lâmpada, o disjuntor e as ligações. Distinga as 7 causas e saiba quando chamar eletricista."
 keywords: ["interruptor não funciona", "interruptor avariado", "luz não acende", "trocar interruptor", "eletricista Bragança", "arranjar interruptor"]
 priority: "HIGH DEMAND"
 ---
