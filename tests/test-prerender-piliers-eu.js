@@ -9,7 +9,7 @@ const { execFileSync } = require('node:child_process');
 
 const repo = path.resolve(__dirname, '..');
 const sourceScript = path.join(repo, 'scripts', 'prerender-piliers-eu.mjs');
-const trackingSource = path.join(repo, 'eletricista-urgente-braganca.html');
+const trackingSource = path.join(repo, 'concelhos', 'braganca.html');
 const outputs = [
   { file: 'eletricista-urgente-braganca.html', route: '/eletricista-urgente-braganca' },
   { file: 'eletricista-urgente-macedo-de-cavaleiros.html', route: '/eletricista-urgente-macedo-de-cavaleiros' },
@@ -20,13 +20,14 @@ const digest = (value) => crypto.createHash('sha256').update(value).digest('hex'
 
 try {
   fs.mkdirSync(path.join(tmp, 'scripts'), { recursive: true });
+  fs.mkdirSync(path.join(tmp, 'concelhos'), { recursive: true });
   fs.copyFileSync(sourceScript, path.join(tmp, 'scripts', 'prerender-piliers-eu.mjs'));
-  fs.copyFileSync(trackingSource, path.join(tmp, 'eletricista-urgente-braganca.html'));
+  fs.copyFileSync(trackingSource, path.join(tmp, 'concelhos', 'braganca.html'));
 
   execFileSync('git', ['init', '-q'], { cwd: tmp });
   execFileSync('git', ['config', 'user.name', 'EU generator test'], { cwd: tmp });
   execFileSync('git', ['config', 'user.email', 'eu-generator-test@example.invalid'], { cwd: tmp });
-  execFileSync('git', ['add', 'eletricista-urgente-braganca.html', 'scripts/prerender-piliers-eu.mjs'], { cwd: tmp });
+  execFileSync('git', ['add', 'concelhos/braganca.html', 'scripts/prerender-piliers-eu.mjs'], { cwd: tmp });
   execFileSync('git', ['commit', '-q', '-m', 'temporary generator test fixture'], { cwd: tmp });
 
   const run = () => execFileSync(process.execPath, [path.join(tmp, 'scripts', 'prerender-piliers-eu.mjs')], {
